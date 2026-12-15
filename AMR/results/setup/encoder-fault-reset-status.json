@@ -1,0 +1,16 @@
+{
+  "battery_disconnected_last_confirmed": true,
+  "latched_encoder_fault_reset": true,
+  "underlying_powered_issue_fixed": false,
+  "evidence": "During left turn, left counts97 to44 then stopped with PWM46 while right continued. Manual left forward and backward counts respond. Intermittent stall/drive/encoder failure not isolated.",
+  "no_firmware_timeout_patch_justified_for_this_incident": true,
+  "fault_clear_log": "encoder-inspected-clear-20261212-120914.json",
+  "post_check": "encoder-post-clear-20261212-120914.json",
+  "final_state": "DISARMED",
+  "final_fault": "NONE",
+  "final_session": 0,
+  "outputs_zero": true,
+  "bridge_stopped": true,
+  "PWM_increase_uploaded": false,
+  "next_gate": "Inspect left drivetrain, reverse-drive wiring/driver and encoder connections with motor battery disconnected. No powered retry or upload performed."
+}

@@ -1,0 +1,19 @@
+<root BTCPP_format="4" main_tree_to_execute="Navigate">
+  <BehaviorTree ID="Navigate">
+    <ReactiveSequence>
+      <DriveAvailable/>
+    <RecoveryNode number_of_retries="12" name="WaitForClearRoute">
+      <PipelineSequence>
+        <RateController hz="3.0">
+          <ComputePathToPose goal="{goal}" path="{path}" planner_id="GridBased" error_code_id="{compute_path_error_code}"/>
+        </RateController>
+        <FollowPath path="{path}" controller_id="FollowPath" error_code_id="{follow_path_error_code}"/>
+      </PipelineSequence>
+      <ReactiveFallback>
+        <GoalUpdated/>
+        <Wait wait_duration="1.0"/>
+      </ReactiveFallback>
+    </RecoveryNode>
+    </ReactiveSequence>
+  </BehaviorTree>
+</root>

@@ -1,0 +1,105 @@
+[INFO] [1797245704.725113206] [controller_server]: 
+	controller_server lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797245704.729299736] [controller_server]: Creating controller server
+[INFO] [1797245704.741742364] [local_costmap.local_costmap]: 
+	local_costmap lifecycle node launched. 
+	Waiting on external lifecycle transitions to activate
+	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[INFO] [1797245704.742763220] [local_costmap.local_costmap]: Creating Costmap
+[INFO] [1797245704.887262874] [controller_server]: Configuring controller interface
+[INFO] [1797245704.887452254] [controller_server]: getting progress checker plugins..
+[INFO] [1797245704.887719364] [controller_server]: getting goal checker plugins..
+[INFO] [1797245704.887918025] [controller_server]: Controller frequency set to 12.0000Hz
+[INFO] [1797245704.888115598] [local_costmap.local_costmap]: Configuring
+[INFO] [1797245704.903162319] [local_costmap.local_costmap]: Using plugin "obstacles"
+[INFO] [1797245704.912370952] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[INFO] [1797245704.918223697] [local_costmap.local_costmap]: Initialized plugin "obstacles"
+[INFO] [1797245704.918332020] [local_costmap.local_costmap]: Using plugin "inflation"
+[INFO] [1797245704.918897025] [local_costmap.local_costmap]: Initialized plugin "inflation"
+[INFO] [1797245704.956349618] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[INFO] [1797245704.956792348] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[INFO] [1797245704.957584271] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[INFO] [1797245704.957923063] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[INFO] [1797245704.963249812] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[INFO] [1797245704.964054759] [controller_server]: Setting transform_tolerance to 0.300000
+[INFO] [1797245704.981567075] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[INFO] [1797245704.982052878] [controller_server]: Critic plugin initialized
+[INFO] [1797245704.982206834] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[INFO] [1797245704.982537401] [controller_server]: Critic plugin initialized
+[INFO] [1797245704.982677565] [controller_server]: Using critic "ObstacleFootprint" (dwb_critics::ObstacleFootprintCritic)
+[INFO] [1797245704.982833248] [controller_server]: Critic plugin initialized
+[INFO] [1797245704.982953763] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[INFO] [1797245704.983117447] [controller_server]: Critic plugin initialized
+[INFO] [1797245704.983246602] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[INFO] [1797245704.983584370] [controller_server]: Critic plugin initialized
+[INFO] [1797245704.983705013] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[INFO] [1797245704.984091326] [controller_server]: Critic plugin initialized
+[INFO] [1797245704.984235809] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[INFO] [1797245704.984474535] [controller_server]: Critic plugin initialized
+[INFO] [1797245704.984625963] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[INFO] [1797245704.984889841] [controller_server]: Critic plugin initialized
+[INFO] [1797245704.984937618] [controller_server]: Controller Server has FollowPath  controllers available.
+[INFO] [1797245705.605810709] [controller_server]: Activating
+[INFO] [1797245705.606279904] [local_costmap.local_costmap]: Activating
+[INFO] [1797245705.606353569] [local_costmap.local_costmap]: Checking transform
+[INFO] [1797245705.607342937] [local_costmap.local_costmap]: start
+[INFO] [1797245705.760695853] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[INFO] [1797245706.449208293] [controller_server]: Received a goal, begin computing control effort.
+[INFO] [1797245706.867744242] [controller_server]: Passing new path to controller.
+[INFO] [1797245707.201059724] [controller_server]: Passing new path to controller.
+[INFO] [1797245707.451072511] [controller_server]: Passing new path to controller.
+[INFO] [1797245707.867695743] [controller_server]: Passing new path to controller.
+[INFO] [1797245708.117323785] [controller_server]: Passing new path to controller.
+[INFO] [1797245708.451076396] [controller_server]: Passing new path to controller.
+[INFO] [1797245708.867719786] [controller_server]: Passing new path to controller.
+[INFO] [1797245709.117700316] [controller_server]: Passing new path to controller.
+[INFO] [1797245709.451034804] [controller_server]: Passing new path to controller.
+[INFO] [1797245709.867706642] [controller_server]: Passing new path to controller.
+[INFO] [1797245710.117737637] [controller_server]: Passing new path to controller.
+[INFO] [1797245710.451095644] [controller_server]: Passing new path to controller.
+[INFO] [1797245710.867722648] [controller_server]: Passing new path to controller.
+[INFO] [1797245711.117711401] [controller_server]: Passing new path to controller.
+[INFO] [1797245711.451059168] [controller_server]: Passing new path to controller.
+[INFO] [1797245711.867736028] [controller_server]: Passing new path to controller.
+[INFO] [1797245712.201095026] [controller_server]: Passing new path to controller.
+[INFO] [1797245712.451056417] [controller_server]: Passing new path to controller.
+[INFO] [1797245712.867731932] [controller_server]: Passing new path to controller.
+[INFO] [1797245713.117706603] [controller_server]: Passing new path to controller.
+[INFO] [1797245713.451091968] [controller_server]: Passing new path to controller.
+[INFO] [1797245713.867345424] [controller_server]: Passing new path to controller.
+[INFO] [1797245714.117697960] [controller_server]: Passing new path to controller.
+[INFO] [1797245714.451056988] [controller_server]: Passing new path to controller.
+[INFO] [1797245714.867752629] [controller_server]: Passing new path to controller.
+[INFO] [1797245715.117707042] [controller_server]: Passing new path to controller.
+[INFO] [1797245715.451095350] [controller_server]: Passing new path to controller.
+[INFO] [1797245715.867744461] [controller_server]: Passing new path to controller.
+[INFO] [1797245716.117708282] [controller_server]: Passing new path to controller.
+[INFO] [1797245716.451054284] [controller_server]: Passing new path to controller.
+[INFO] [1797245716.867719874] [controller_server]: Passing new path to controller.
+[INFO] [1797245717.117693390] [controller_server]: Passing new path to controller.
+[INFO] [1797245717.450672439] [controller_server]: Passing new path to controller.
+[INFO] [1797245717.867709493] [controller_server]: Passing new path to controller.
+[INFO] [1797245718.117705761] [controller_server]: Passing new path to controller.
+[INFO] [1797245718.451044721] [controller_server]: Passing new path to controller.
+[INFO] [1797245718.867825192] [controller_server]: Passing new path to controller.
+[INFO] [1797245719.117704273] [controller_server]: Passing new path to controller.
+[INFO] [1797245719.450688984] [controller_server]: Passing new path to controller.
+[INFO] [1797245719.867741716] [controller_server]: Passing new path to controller.
+[INFO] [1797245720.117702974] [controller_server]: Passing new path to controller.
+[INFO] [1797245720.451080589] [controller_server]: Passing new path to controller.
+[INFO] [1797245720.867738783] [controller_server]: Passing new path to controller.
+[INFO] [1797245721.117711529] [controller_server]: Passing new path to controller.
+[INFO] [1797245721.450668621] [controller_server]: Cancellation was successful. Stopping the robot.
+[INFO] [1797245721.451084407] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[INFO] [1797245721.955638710] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[INFO] [1797245721.956373991] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[INFO] [1797245721.956744016] [controller_server]: Deactivating
+[INFO] [1797245721.956981269] [local_costmap.local_costmap]: Deactivating
+[INFO] [1797245721.983130715] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1797245721.993652146] [controller_server]: Cleaning up
+[INFO] [1797245721.995007058] [local_costmap.local_costmap]: Cleaning up
+[INFO] [1797245722.034432463] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[INFO] [1797245722.052173231] [local_costmap.local_costmap]: Destroying
+[INFO] [1797245722.067167887] [controller_server]: Destroying

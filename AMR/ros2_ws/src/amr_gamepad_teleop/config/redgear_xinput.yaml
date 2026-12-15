@@ -1,0 +1,6 @@
+amr_gamepad:
+  ros__parameters:
+    device_path: /dev/input/by-id/usb-D_Redgear_3E529650-joystick
+    enable_commands: false
+    mapping_verified: false
+    monitor_seconds: 0.0

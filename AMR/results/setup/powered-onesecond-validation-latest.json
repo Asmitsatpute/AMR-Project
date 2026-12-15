@@ -1,0 +1,42 @@
+{
+  "single_powered_attempt_completed": true,
+  "command_and_stop_path_passed": true,
+  "max_requested_linear_m_s": 0.05,
+  "host_command_window_s": 1.0,
+  "host_stop_after_first_forward_ms": 1000.0552960009372,
+  "observed_WHEELS_to_STOP_ms": 967.7130750005745,
+  "WHEELS_count": 7,
+  "max_observed_PWM": {
+    "left": 20.0,
+    "right": 20.0
+  },
+  "encoder_delta": {
+    "left_ticks": 27,
+    "right_ticks": 27
+  },
+  "encoder_wheel_rotation_deg": {
+    "left_ticks": 101.25,
+    "right_ticks": 101.25
+  },
+  "encoder_equivalent_arc_m": {
+    "left_ticks": 0.08835729338221293,
+    "right_ticks": 0.08835729338221293
+  },
+  "encoder_arc_is_not_measured_chassis_travel": true,
+  "max_feedback_receive_gap_ms": 76.71919999847887,
+  "final_state": "DISARMED",
+  "final_fault": "NONE",
+  "final_session": 0,
+  "targets_PWM_zero": true,
+  "test_children_stopped": true,
+  "visual_forward_and_stop_confirmation_pending": true,
+  "independent_physical_stopping_time_qualified": false,
+  "continuous_controller_driving_qualified": false,
+  "radio_loss_qualified": false,
+  "historical_stall_root_cause_proven": false,
+  "no_automatic_repeat": true,
+  "battery_last_report": "connected; disconnection requested, not yet confirmed",
+  "result_file": "/home/nvidia/AMR/results/setup/powered-onesecond-result-20261212-165951.json",
+  "events_file": "/home/nvidia/AMR/results/setup/powered-onesecond-events-20261212-165951.jsonl",
+  "next_gate": "Fresh motor-battery-disconnected confirmation and visual wheel direction/stop report. No continuous/floor driving authorized. Separate controller-specific powered test approval required."
+}

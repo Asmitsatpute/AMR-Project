@@ -1,0 +1,30 @@
+{
+  "single_increased_PWM_powered_forward_attempt_completed": true,
+  "command_and_STOP_passed": true,
+  "max_requested_linear_m_s": 0.05,
+  "host_command_window_s": 1.0,
+  "host_stop_after_first_forward_ms": 1000.127428000269,
+  "observed_WHEELS_to_STOP_ms": 862.4463950000063,
+  "max_observed_PWM": {
+    "left": 25.0,
+    "right": 25.0
+  },
+  "encoder_delta": {
+    "left_ticks": 31,
+    "right_ticks": 30
+  },
+  "max_feedback_receive_gap_ms": 74.06333900144091,
+  "final_state": "DISARMED",
+  "final_fault": "NONE",
+  "final_session": 0,
+  "targets_PWM_zero": true,
+  "test_children_stopped": true,
+  "visual_forward_and_stop_confirmation_pending": true,
+  "turning_fault_resolved": false,
+  "continuous_sticky_teleop_qualified": false,
+  "physical_stop_time_qualified": false,
+  "battery_last_report": "connected; disconnection requested, not yet confirmed",
+  "result_file": "/home/nvidia/AMR/results/setup/powered-onesecond-result-20261212-174614.json",
+  "events_file": "/home/nvidia/AMR/results/setup/powered-onesecond-events-20261212-174614.jsonl",
+  "next_gate": "Fresh battery-disconnected and visual stop confirmation. Turning drive/encoder issue remains unresolved; no automatic powered retry or continuous/floor driving."
+}

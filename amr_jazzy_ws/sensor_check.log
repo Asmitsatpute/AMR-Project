@@ -1,0 +1,7 @@
+encoder_ticks 120 20.0 Hz
+imu/data_raw 120 20.0 Hz
+odom 119 19.83 Hz
+encoder pairs [(0, 0)]
+linear_acceleration mean [1.45395, -0.95675, 10.79746] norm 10.9369 distinct 120
+angular_velocity mean [0.01645, 0.06483, -0.0054] norm 0.0671 distinct 120
+geometry_msgs.msg.Pose(position=geometry_msgs.msg.Point(x=0.0, y=0.0, z=0.0), orientation=geometry_msgs.msg.Quaternion(x=0.0, y=0.0, z=0.0, w=1.0))

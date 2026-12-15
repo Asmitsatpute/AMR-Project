@@ -1,0 +1,119 @@
+{
+  "read_only": true,
+  "completed_utc": "2026-12-12T10:27:50Z",
+  "live_events": 7391,
+  "all_axis_ranges_verified": true,
+  "all_button_press_release_edges_verified": true,
+  "axis_mapping": {
+    "left_x": 0,
+    "left_y": 1,
+    "left_trigger": 2,
+    "right_x": 3,
+    "right_y": 4,
+    "right_trigger": 5,
+    "dpad_x": 6,
+    "dpad_y": 7
+  },
+  "button_mapping": {
+    "A": 0,
+    "B": 1,
+    "X": 2,
+    "Y": 3,
+    "LB": 4,
+    "RB": 5,
+    "Back": 6,
+    "Start": 7,
+    "Home": 8,
+    "L3": 9,
+    "R3": 10
+  },
+  "axis_ranges_raw": [
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ]
+  ],
+  "button_values": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "source_events_files": [
+    "/home/nvidia/AMR/results/setup/gamepad-full-events-20261212-153838.jsonl",
+    "/home/nvidia/AMR/results/setup/gamepad-full-events-20261212-155547.jsonl"
+  ],
+  "robot_serial_opened": false,
+  "motor_commands_sent": false,
+  "battery_disconnection_confirmed": false,
+  "radio_loss_verified": false,
+  "next_gate": "Fresh explicit motor-battery-disconnected confirmation before live robot integration; powered movement not performed."
+}

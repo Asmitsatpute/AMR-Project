@@ -1,0 +1,17 @@
+{
+  "operator_approved": true,
+  "operator_requested_direct_physical_test": true,
+  "battery_connected_confirmed": true,
+  "raised_wheels_secured_clear_disconnect_ready_confirmed": true,
+  "controller_workflow_abandoned_before_motion": true,
+  "max_requested_linear_m_s": 0.05,
+  "command_window_s": 0.2,
+  "hard_realtime_stop_guaranteed": false,
+  "direct_run_started": true,
+  "automatic_repeat_allowed": false,
+  "guard_sha256": "8dcedaa0e160cfb6a41becff27c682c7c8b82a72ef8b7596d9d5346e1786f232",
+  "input_sha256": "583676cfb01d11df0dbf6637ce3e9b83f479d5dda5bd0f856d0d3a8c27475a77",
+  "approval_time_recorded_utc": "2026-12-12T11:10:37Z",
+  "attempt_completed": true,
+  "evidence": "physical-forward-validation-latest.json"
+}

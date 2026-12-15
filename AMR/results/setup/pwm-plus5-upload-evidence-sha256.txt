@@ -1,0 +1,5 @@
+4dd46e9c733ff0611e39d0fa7f0239821de88aba6846c08b85822ed6bfda30d5  /home/nvidia/AMR/results/setup/pwm-plus5-upload-validation.json
+fc60448e27a26ffca45fe26ac7112cc739f1a6e5525c16f6d84735b45154500f  /home/nvidia/AMR/results/setup/pwm-plus5-upload.log
+1ab4d998311489c1abb5ce106058300ee57ad50ce880d4cfd0b2eb7334f0fb5c  /home/nvidia/AMR/results/setup/pwm-plus5-upload-acm.log
+f331d79b244e23cf2e6e6d327b14b55095450b1e11544508b401ac35fcc86b45  /home/nvidia/AMR/results/setup/pwm-plus5-postupload-passive.json
+022a5c49fc27349f68eb2a0fe4fb83ac75be06a4e1fea259b09179823206bb4f  /home/nvidia/AMR/results/setup/pwm-plus5-upload-source.json

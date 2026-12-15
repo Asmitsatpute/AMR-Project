@@ -1,0 +1,1482 @@
+[INFO] [launch]: All log files can be found below /home/nvidia/.ros/log/2026-12-14-18-35-28-676408-nvidia-16132
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [16149]
+[INFO] [static_transform_publisher-2]: process started with pid [16150]
+[INFO] [bridge-3]: process started with pid [16151]
+[INFO] [ekf_node-4]: process started with pid [16152]
+[INFO] [rplidar_composition-5]: process started with pid [16153]
+[INFO] [map_server-6]: process started with pid [16154]
+[INFO] [amcl-7]: process started with pid [16155]
+[INFO] [controller_server-8]: process started with pid [16156]
+[INFO] [planner_server-9]: process started with pid [16157]
+[INFO] [behavior_server-10]: process started with pid [16158]
+[INFO] [bt_navigator-11]: process started with pid [16161]
+[INFO] [lifecycle_manager-12]: process started with pid [16164]
+[static_transform_publisher-2] [INFO] [1797253529.030094565] [laser_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.122500', '0.000000', '0.245000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_link' to 'laser_link'
+[static_transform_publisher-1] [INFO] [1797253529.072968103] [imu_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-1] from 'base_link' to 'imu_link'
+[amcl-7] [INFO] [1797253529.165589816] [amcl]: 
+[amcl-7] 	amcl lifecycle node launched. 
+[amcl-7] 	Waiting on external lifecycle transitions to activate
+[amcl-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-7] [INFO] [1797253529.166833885] [amcl]: Creating
+[planner_server-9] [INFO] [1797253529.207642305] [planner_server]: 
+[planner_server-9] 	planner_server lifecycle node launched. 
+[planner_server-9] 	Waiting on external lifecycle transitions to activate
+[planner_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-9] [INFO] [1797253529.209868804] [planner_server]: Creating
+[behavior_server-10] [INFO] [1797253529.246086495] [behavior_server]: 
+[behavior_server-10] 	behavior_server lifecycle node launched. 
+[behavior_server-10] 	Waiting on external lifecycle transitions to activate
+[behavior_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-12] [INFO] [1797253529.260720212] [dynamic_manager]: Creating
+[map_server-6] [INFO] [1797253529.303203914] [map_server]: 
+[map_server-6] 	map_server lifecycle node launched. 
+[map_server-6] 	Waiting on external lifecycle transitions to activate
+[map_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-6] [INFO] [1797253529.303633783] [map_server]: Creating
+[lifecycle_manager-12] [INFO] [1797253529.304226441] [dynamic_manager]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[bt_navigator-11] [INFO] [1797253529.304816410] [bt_navigator]: 
+[bt_navigator-11] 	bt_navigator lifecycle node launched. 
+[bt_navigator-11] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-11] [INFO] [1797253529.309360322] [bt_navigator]: Creating
+[planner_server-9] [INFO] [1797253529.316433366] [global_costmap.global_costmap]: 
+[planner_server-9] 	global_costmap lifecycle node launched. 
+[planner_server-9] 	Waiting on external lifecycle transitions to activate
+[planner_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-9] [INFO] [1797253529.318759195] [global_costmap.global_costmap]: Creating Costmap
+[rplidar_composition-5] [INFO] [1797253529.514962629] [rplidar_node]: RPLIDAR running on ROS 2 package rplidar_ros. SDK Version: '1.12.0'
+[controller_server-8] [INFO] [1797253529.574308147] [controller_server]: 
+[controller_server-8] 	controller_server lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-8] [INFO] [1797253529.580904409] [controller_server]: Creating controller server
+[controller_server-8] [INFO] [1797253529.682985988] [local_costmap.local_costmap]: 
+[controller_server-8] 	local_costmap lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-8] [INFO] [1797253529.684494930] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-12] [INFO] [1797253529.696039755] [dynamic_manager]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-12] [INFO] [1797253529.696242545] [dynamic_manager]: [34m[1mConfiguring map_server[0m[0m
+[map_server-6] [INFO] [1797253529.698319631] [map_server]: Configuring
+[map_server-6] [INFO] [1797253529.699285644] [map_io]: Loading yaml file: /home/nvidia/amr_dynamic_ws/maps/room2.yaml
+[map_server-6] [INFO] [1797253529.700650261] [map_io]: resolution: 0.05
+[map_server-6] [INFO] [1797253529.700704150] [map_io]: origin[0]: -7.825
+[map_server-6] [INFO] [1797253529.700715991] [map_io]: origin[1]: -14.055
+[map_server-6] [INFO] [1797253529.700722743] [map_io]: origin[2]: 0
+[map_server-6] [INFO] [1797253529.700729239] [map_io]: free_thresh: 0.196
+[map_server-6] [INFO] [1797253529.700735319] [map_io]: occupied_thresh: 0.65
+[map_server-6] [INFO] [1797253529.700747415] [map_io]: mode: trinary
+[map_server-6] [INFO] [1797253529.700759480] [map_io]: negate: 0
+[map_server-6] [INFO] [1797253529.701246854] [map_io]: Loading image_file: /home/nvidia/amr_dynamic_ws/maps/room2.pgm
+[map_server-6] [INFO] [1797253529.704222623] [map_io]: Read map /home/nvidia/amr_dynamic_ws/maps/room2.pgm: 218 X 309 map @ 0.05 m/cell
+[lifecycle_manager-12] [INFO] [1797253529.739591617] [dynamic_manager]: [34m[1mConfiguring amcl[0m[0m
+[amcl-7] [INFO] [1797253529.740665569] [amcl]: Configuring
+[amcl-7] [INFO] [1797253529.741067661] [amcl]: initTransforms
+[amcl-7] [INFO] [1797253529.773323793] [amcl]: initPubSub
+[amcl-7] [INFO] [1797253529.802556731] [amcl]: Subscribed to map topic.
+[lifecycle_manager-12] [INFO] [1797253529.819929667] [dynamic_manager]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-8] [INFO] [1797253529.820938529] [controller_server]: Configuring controller interface
+[controller_server-8] [INFO] [1797253529.821036932] [controller_server]: getting progress checker plugins..
+[controller_server-8] [INFO] [1797253529.821645430] [controller_server]: getting goal checker plugins..
+[controller_server-8] [INFO] [1797253529.822077475] [controller_server]: Controller frequency set to 12.0000Hz
+[controller_server-8] [INFO] [1797253529.822213767] [local_costmap.local_costmap]: Configuring
+[controller_server-8] [INFO] [1797253529.845015441] [local_costmap.local_costmap]: Using plugin "obstacles"
+[controller_server-8] [INFO] [1797253529.856028634] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-8] [INFO] [1797253529.868168069] [local_costmap.local_costmap]: Initialized plugin "obstacles"
+[controller_server-8] [INFO] [1797253529.868300809] [local_costmap.local_costmap]: Using plugin "inflation"
+[controller_server-8] [INFO] [1797253529.869693650] [local_costmap.local_costmap]: Initialized plugin "inflation"
+[controller_server-8] [INFO] [1797253529.931254787] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-8] [INFO] [1797253529.932188287] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-8] [INFO] [1797253529.933246046] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-8] [INFO] [1797253529.934217883] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-8] [INFO] [1797253529.939560763] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[controller_server-8] [INFO] [1797253529.942129864] [controller_server]: Setting transform_tolerance to 0.300000
+[controller_server-8] [INFO] [1797253529.975725556] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[controller_server-8] [INFO] [1797253529.977638126] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253529.978005016] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[controller_server-8] [INFO] [1797253529.978937812] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253529.979191612] [controller_server]: Using critic "ObstacleFootprint" (dwb_critics::ObstacleFootprintCritic)
+[controller_server-8] [INFO] [1797253529.979603720] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253529.980329470] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[controller_server-8] [INFO] [1797253529.981048531] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253529.981431871] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[controller_server-8] [INFO] [1797253529.982860106] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253529.983481596] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[controller_server-8] [INFO] [1797253529.984902759] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253529.985547418] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[controller_server-8] [INFO] [1797253529.986191597] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253529.986697884] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[controller_server-8] [INFO] [1797253529.987330063] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253529.987401937] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-12] [INFO] [1797253530.016292273] [dynamic_manager]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-9] [INFO] [1797253530.017383762] [planner_server]: Configuring
+[planner_server-9] [INFO] [1797253530.017539958] [global_costmap.global_costmap]: Configuring
+[planner_server-9] [INFO] [1797253530.043719525] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-9] [INFO] [1797253530.053515466] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-9] [INFO] [1797253530.058889290] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-9] [INFO] [1797253530.059003758] [global_costmap.global_costmap]: Using plugin "obstacles"
+[planner_server-9] [INFO] [1797253530.060406488] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-9] [INFO] [1797253530.071301597] [global_costmap.global_costmap]: Initialized plugin "obstacles"
+[planner_server-9] [INFO] [1797253530.071429761] [global_costmap.global_costmap]: Using plugin "inflation"
+[planner_server-9] [INFO] [1797253530.072840907] [global_costmap.global_costmap]: Initialized plugin "inflation"
+[planner_server-9] [INFO] [1797253530.127491597] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-9] [INFO] [1797253530.127654258] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1797253530.129068476] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-12] [INFO] [1797253530.167371733] [dynamic_manager]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-10] [INFO] [1797253530.168470614] [behavior_server]: Configuring
+[behavior_server-10] [INFO] [1797253530.190686862] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-10] [INFO] [1797253530.224641605] [behavior_server]: Configuring wait
+[lifecycle_manager-12] [INFO] [1797253530.252488805] [dynamic_manager]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-11] [INFO] [1797253530.253926160] [bt_navigator]: Configuring
+[bt_navigator-11] [INFO] [1797253530.312118236] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-11] [WARN] [1797253530.333255892] [bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-11] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[lifecycle_manager-12] [INFO] [1797253530.533056488] [dynamic_manager]: [34m[1mActivating map_server[0m[0m
+[map_server-6] [INFO] [1797253530.533862368] [map_server]: Activating
+[map_server-6] [INFO] [1797253530.535127974] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797253530.535908029] [amcl]: Received a 218 X 309 map @ 0.050 m/pix
+[planner_server-9] [INFO] [1797253530.537964027] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 218 X 309 at 0.050000 m/pix
+[lifecycle_manager-12] [INFO] [1797253530.655181674] [dynamic_manager]: Server map_server connected with bond.
+[lifecycle_manager-12] [INFO] [1797253530.655372944] [dynamic_manager]: [34m[1mActivating amcl[0m[0m
+[amcl-7] [INFO] [1797253530.656712216] [amcl]: Activating
+[amcl-7] [INFO] [1797253530.656867165] [amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1797253530.768275167] [dynamic_manager]: Server amcl connected with bond.
+[lifecycle_manager-12] [INFO] [1797253530.768444132] [dynamic_manager]: [34m[1mActivating controller_server[0m[0m
+[controller_server-8] [INFO] [1797253530.769683369] [controller_server]: Activating
+[controller_server-8] [INFO] [1797253530.769867375] [local_costmap.local_costmap]: Activating
+[controller_server-8] [INFO] [1797253530.769917680] [local_costmap.local_costmap]: Checking transform
+[controller_server-8] [INFO] [1797253530.770095669] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1797253531.270217465] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1797253531.770140086] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rplidar_composition-5] [INFO] [1797253532.032465942] [rplidar_node]: RPLIDAR S/N: 85AEFA89C7E19EC8BCE499F00E795670
+[rplidar_composition-5] [INFO] [1797253532.032842529] [rplidar_node]: Firmware Ver: 1.29
+[rplidar_composition-5] [INFO] [1797253532.032887875] [rplidar_node]: Hardware Rev: 7
+[rplidar_composition-5] [INFO] [1797253532.034344942] [rplidar_node]: RPLidar health status : '0'
+[rplidar_composition-5] [INFO] [1797253532.034416816] [rplidar_node]: Start
+[controller_server-8] [INFO] [1797253532.270299161] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rplidar_composition-5] [INFO] [1797253532.579324747] [rplidar_node]: current scan mode: Sensitivity, max_distance: 12.0 m, Point number: 7.9K , angle_compensate: 2, flip_x_axis 0
+[controller_server-8] [INFO] [1797253532.770420313] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1797253533.271179019] [local_costmap.local_costmap]: start
+[controller_server-8] [INFO] [1797253533.431590916] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1797253533.557409395] [dynamic_manager]: Server controller_server connected with bond.
+[lifecycle_manager-12] [INFO] [1797253533.557955395] [dynamic_manager]: [34m[1mActivating planner_server[0m[0m
+[planner_server-9] [INFO] [1797253533.560302761] [planner_server]: Activating
+[planner_server-9] [INFO] [1797253533.560646483] [global_costmap.global_costmap]: Activating
+[planner_server-9] [INFO] [1797253533.560743606] [global_costmap.global_costmap]: Checking transform
+[planner_server-9] [INFO] [1797253533.561069216] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797253533.922388587] [amcl]: createLaserObject
+[amcl-7] [WARN] [1797253533.982204998] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253534.061222686] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253534.561103154] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253535.061102602] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253535.561097055] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253536.022683128] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253536.061137365] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253536.561052709] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253537.061115705] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253537.561094088] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253538.061087288] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253538.188810396] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253538.561080069] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253539.061102387] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253539.561084029] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253540.061102025] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253540.289372613] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253540.561089969] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253541.061084313] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253541.561082431] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253542.061065796] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253542.388937241] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253542.561068008] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253543.061074891] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253543.561077933] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253544.061085134] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253544.489031752] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253544.561079788] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253545.061081579] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253545.561075847] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253546.061065954] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253546.561076476] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253546.589361159] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253547.061071093] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253547.561101838] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253548.061070084] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253548.561084153] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253548.689352647] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253549.061083437] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253549.561090016] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253550.061072657] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253550.561070913] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253550.788921029] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[amcl-7] [INFO] [1797253550.932268596] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797253550.933094956] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797253550.932617 but the latest data is at time 1797253550.887325, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797253550.933236752] [amcl]: Setting pose (1797253550.933232): 0.976 0.051 -1.580
+[planner_server-9] [INFO] [1797253551.061092209] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253551.561962137] [global_costmap.global_costmap]: start
+[planner_server-9] [INFO] [1797253551.821829685] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1797253551.830497847] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1797253551.955274108] [dynamic_manager]: Server planner_server connected with bond.
+[lifecycle_manager-12] [INFO] [1797253551.956038931] [dynamic_manager]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-10] [INFO] [1797253551.958406105] [behavior_server]: Activating
+[behavior_server-10] [INFO] [1797253551.958638720] [behavior_server]: Activating wait
+[behavior_server-10] [INFO] [1797253551.958782725] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1797253552.083313058] [dynamic_manager]: Server behavior_server connected with bond.
+[lifecycle_manager-12] [INFO] [1797253552.083643947] [dynamic_manager]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-11] [INFO] [1797253552.085652231] [bt_navigator]: Activating
+[bt_navigator-11] [INFO] [1797253552.173151157] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1797253552.294580054] [dynamic_manager]: Server bt_navigator connected with bond.
+[lifecycle_manager-12] [INFO] [1797253552.294949377] [dynamic_manager]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-12] [INFO] [1797253552.295031107] [dynamic_manager]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-11] [INFO] [1797253573.816699774] [bt_navigator]: Begin navigating from current location (0.99, 0.04) to (5.27, -9.78)
+[planner_server-9] [WARN] [1797253573.821196516] [planner_server]: GridBased plugin failed to plan from (0.99, 0.04) to (5.27, -9.78): "Goal Coordinates of(5.269005, -9.775376) was outside bounds"
+[planner_server-9] [WARN] [1797253573.821540846] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797253573.841382107] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797253574.842153152] [behavior_server]: wait completed successfully
+[planner_server-9] [WARN] [1797253574.858930130] [planner_server]: GridBased plugin failed to plan from (0.99, 0.04) to (5.27, -9.78): "Goal Coordinates of(5.269005, -9.775376) was outside bounds"
+[planner_server-9] [WARN] [1797253574.859090966] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797253574.878559896] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797253575.878984334] [behavior_server]: wait completed successfully
+[planner_server-9] [WARN] [1797253575.898926462] [planner_server]: GridBased plugin failed to plan from (0.99, 0.04) to (5.27, -9.78): "Goal Coordinates of(5.269005, -9.775376) was outside bounds"
+[planner_server-9] [WARN] [1797253575.899121123] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797253575.918514307] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797253576.919100568] [behavior_server]: wait completed successfully
+[planner_server-9] [WARN] [1797253576.940175658] [planner_server]: GridBased plugin failed to plan from (0.99, 0.04) to (5.27, -9.78): "Goal Coordinates of(5.269005, -9.775376) was outside bounds"
+[planner_server-9] [WARN] [1797253576.940509524] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797253576.958362661] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797253577.958959382] [behavior_server]: wait completed successfully
+[planner_server-9] [WARN] [1797253577.980116810] [planner_server]: GridBased plugin failed to plan from (0.99, 0.04) to (5.27, -9.78): "Goal Coordinates of(5.269005, -9.775376) was outside bounds"
+[planner_server-9] [WARN] [1797253577.980431859] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797253577.998631983] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797253578.999280029] [behavior_server]: wait completed successfully
+[planner_server-9] [WARN] [1797253579.020285132] [planner_server]: GridBased plugin failed to plan from (0.99, 0.04) to (5.27, -9.78): "Goal Coordinates of(5.269005, -9.775376) was outside bounds"
+[planner_server-9] [WARN] [1797253579.020579957] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797253579.038460999] [behavior_server]: Running wait
+[bt_navigator-11] [INFO] [1797253579.878000774] [bt_navigator]: Received goal preemption request
+[bt_navigator-11] [INFO] [1797253579.878599768] [bt_navigator]: Begin navigating from current location (0.99, 0.04) to (1.20, -4.04)
+[behavior_server-10] [INFO] [1797253580.038997837] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797253580.079882377] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [WARN] [1797253580.080053774] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[controller_server-8] [WARN] [1797253580.080095695] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-8] [INFO] [1797253580.497402340] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253580.830734911] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253581.164032504] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253581.580711161] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253581.914052178] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253582.247402955] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253582.664051625] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253582.997394721] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253583.330723000] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253583.747343250] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253584.080672200] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253584.414009725] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253584.830682744] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253585.164016428] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253585.497388385] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253585.830710100] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253586.247413676] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253586.580746846] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253586.914038415] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253587.330685251] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253587.664055125] [controller_server]: Passing new path to controller.
+[bt_navigator-11] [ERROR] [1797253587.990179727] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-11] [INFO] [1797253587.991564536] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-11] [INFO] [1797253587.992128521] [bt_navigator]: Goal canceled
+[controller_server-8] [INFO] [1797253587.997815890] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-8] [INFO] [1797253587.997956694] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-11] [INFO] [1797253607.590379678] [bt_navigator]: Begin navigating from current location (0.97, -1.66) to (0.86, -4.28)
+[controller_server-8] [INFO] [1797253607.612283109] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797253608.029934129] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253608.363295843] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253608.696615252] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253609.113273441] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253609.446587536] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253609.779946177] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253610.196606667] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253610.529914521] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253610.863281960] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253611.279922096] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253611.613356736] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797253611.712431756] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797253611.946596522] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253612.279927222] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797253612.378205898] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797253612.696598268] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797253612.878811709] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797253613.029932743] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253613.363254929] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797253613.461507108] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797253613.779924662] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253614.113282080] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253614.446616457] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797253614.711229318] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797253614.863287595] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253615.196596338] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253615.529922297] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253615.946589690] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253616.279933472] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253616.613289831] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253617.029920709] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253617.363258633] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253617.696607054] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253618.029921937] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253618.446579661] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253618.779940496] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253619.113247794] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253619.529989870] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253619.863259693] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253620.196604622] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253620.613283591] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253620.946595558] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253621.279928869] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253621.696603835] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253622.029928281] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253622.363272151] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253622.779941675] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253623.113298601] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253623.446602340] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253623.779915391] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253624.196628082] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253624.529920587] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253624.863255557] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253625.279962934] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253625.613294031] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253625.946576839] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253626.363274357] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253626.696603916] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253627.029926180] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253627.446595247] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253627.779918533] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253628.113281947] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253628.529934117] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253628.863268314] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253629.196605518] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253629.529930497] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253629.946584744] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253630.279929147] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253630.613250988] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253631.029912019] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253631.363270820] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253631.696615637] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253632.113258552] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253632.446581063] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253632.779946711] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253633.196606329] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253633.529913254] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253633.863260756] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253634.279941236] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253634.613275585] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253634.946573932] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253635.363302092] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253635.696617590] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253636.029904448] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253636.196897646] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797253636.221712232] [bt_navigator]: Goal succeeded
+[bt_navigator-11] [INFO] [1797253643.606326679] [bt_navigator]: Begin navigating from current location (1.05, -4.45) to (0.70, -0.66)
+[controller_server-8] [INFO] [1797253643.628498690] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797253644.046140207] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253644.379473518] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253644.712797708] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253645.129473306] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253645.462838200] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253645.796129396] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253646.212798752] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253646.546449669] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253646.879459640] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253647.296215780] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253647.629522078] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253647.962793111] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253648.379483647] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253648.712832505] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253649.046566046] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253649.462825368] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253649.796149775] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253650.129481447] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253650.546169580] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253650.879494658] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253651.212808247] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253651.546371347] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253651.962803215] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253652.296154563] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253652.629464343] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253653.046173208] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253653.379467466] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253653.712789724] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253654.129461755] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253654.462803564] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253654.796138142] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253655.212804026] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253655.546462196] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253655.879475418] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253656.296147477] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253656.629490244] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253656.962813010] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253657.296126335] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253657.712799960] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253658.046125253] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253658.379469361] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253658.796149512] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253659.129474227] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253659.462808126] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253659.879610807] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253660.212778012] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253660.546317100] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253660.962808378] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253661.296158179] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253661.629481642] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253662.046145692] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253662.379470211] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253662.712833482] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253663.046140784] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253663.462783294] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253663.796122723] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253664.129460680] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253664.547034096] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253664.879620318] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253665.212793981] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253665.629501353] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253665.962801707] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253666.296145709] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253666.712813367] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253667.046135256] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253667.379469304] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253667.796262692] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253668.129496545] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253668.462794783] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253668.796124093] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253669.212797379] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253669.546187395] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253669.879464351] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253670.296161923] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253670.629458047] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253670.962801403] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253671.379486942] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253671.712811192] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253672.046406331] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253672.462832180] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253672.796145773] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253673.129476294] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253673.546206055] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253673.879488317] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253674.212820149] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253674.546134860] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253674.962808169] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253675.296154111] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253675.629473525] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253676.046140400] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253676.379484229] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253676.712811001] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253677.129475666] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253677.462803653] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253677.796130265] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253678.212834033] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253678.546217733] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253678.879476116] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253679.296171691] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253679.629482075] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253679.962806059] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253680.296139547] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253680.712808206] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253681.046158462] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253681.379473644] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253681.796139326] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253682.129471628] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253682.462840410] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253682.879463401] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253683.212835318] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253683.546165922] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253683.962831376] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253684.296138586] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253684.629496581] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253685.046328887] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253685.379468571] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253685.712828101] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253686.129465167] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253686.462800503] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253686.796151679] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253687.129476551] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253687.546527386] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253687.879471158] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253688.212801820] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253688.214620561] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797253688.247548274] [bt_navigator]: Goal succeeded
+[bt_navigator-11] [INFO] [1797253728.279068832] [bt_navigator]: Begin navigating from current location (0.69, -0.47) to (1.00, -0.60)
+[controller_server-8] [INFO] [1797253728.301891703] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797253728.719600928] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253729.053017208] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253729.386273290] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253729.802955156] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253730.136270312] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253730.469590075] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253730.886272259] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253731.219594678] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253731.552916903] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253731.969575630] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253732.302924256] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253732.636285649] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253732.969612322] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253733.386278566] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253733.719627254] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253734.052915749] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253734.469604456] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253734.802927446] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253735.136271973] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253735.552947142] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253735.886356790] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253736.219602112] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253736.553006575] [controller_server]: Reached the goal!
+[controller_server-8] [INFO] [1797253736.561121371] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797253736.646197248] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797253736.670203705] [bt_navigator]: Goal succeeded
+[bt_navigator-11] [INFO] [1797253906.362518081] [bt_navigator]: Begin navigating from current location (1.12, -0.44) to (0.62, -0.36)
+[controller_server-8] [INFO] [1797253906.384495413] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797253906.803012188] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253907.136329860] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253907.469661996] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253907.886323422] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253908.219681478] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253908.552979628] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253908.969679869] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253909.302983139] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253909.636336554] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253910.052983097] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253910.386309758] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253910.719669668] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253911.136320178] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253911.469632982] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253911.803028060] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253912.219619239] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253912.552995468] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253912.886332656] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253913.302981756] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253913.636324511] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253913.969648866] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253914.302989508] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253914.719629070] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253915.053218520] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253915.386307410] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253915.802971420] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253916.136322558] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253916.469646430] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253916.886337959] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253917.219656487] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253917.552990919] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253917.969659823] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253918.302978445] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253918.636357102] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253919.052998260] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253919.386362227] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253919.719649648] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253920.136320917] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253920.469669555] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253920.802984688] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253921.136318573] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253921.553081620] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253921.886312461] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253922.053318085] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797253922.083604292] [bt_navigator]: Goal succeeded
+[amcl-7] [INFO] [1797254141.745315698] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797254141.745973477] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797254141.745691 but the latest data is at time 1797254141.716900, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797254141.746099080] [amcl]: Setting pose (1797254141.746090): 0.387 -0.366 -1.040
+[amcl-7] [INFO] [1797254147.173009773] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797254147.173639198] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797254147.173351 but the latest data is at time 1797254147.126712, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797254147.173740769] [amcl]: Setting pose (1797254147.173736): 0.447 -0.736 -1.440
+[amcl-7] [INFO] [1797254151.276484016] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797254151.277082689] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797254151.276817 but the latest data is at time 1797254151.226632, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797254151.277197604] [amcl]: Setting pose (1797254151.277191): 0.487 -0.572 -1.175
+[amcl-7] [INFO] [1797254156.046358628] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797254156.046967413] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797254156.046701 but the latest data is at time 1797254155.986858, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797254156.047065400] [amcl]: Setting pose (1797254156.047059): 0.362 -0.321 -1.261
+[amcl-7] [INFO] [1797254163.125660540] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797254163.126220140] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797254163.125978 but the latest data is at time 1797254163.087882, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797254163.126309166] [amcl]: Setting pose (1797254163.126304): 0.462 -0.503 -1.454
+[amcl-7] [INFO] [1797254169.589056727] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797254169.589721897] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797254169.589405 but the latest data is at time 1797254169.546831, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797254169.589812140] [amcl]: Setting pose (1797254169.589806): 0.530 -0.454 -1.426
+[bt_navigator-11] [INFO] [1797254270.144926188] [bt_navigator]: Begin navigating from current location (0.51, -0.41) to (1.12, -3.97)
+[controller_server-8] [INFO] [1797254270.168729828] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797254270.586898392] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254270.920214317] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254271.253539809] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254271.670214507] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254272.003549408] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254272.336885972] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254272.753528093] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254273.086905746] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254273.420213126] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254273.836918416] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254274.170231139] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254274.503555286] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254274.920204126] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254275.253555313] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254275.586871236] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254276.003553836] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254276.336891231] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254276.670212305] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254277.086906745] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254277.420215915] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254277.753548189] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254278.086899696] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254278.503554006] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254278.836905544] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254279.170206585] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254279.586905728] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254279.920221745] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254280.253549634] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254280.670206247] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254281.003548953] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797254281.268305297] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797254281.336917194] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797254281.353190768] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797254281.753553582] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254282.086892383] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254282.420213647] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254282.753540959] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254283.170230276] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254283.503553716] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254283.836875907] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254284.253552199] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254284.586921944] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254284.920208870] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254285.336886953] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254285.670239385] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254286.003544968] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254286.420211818] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254286.753536217] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254287.086886248] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254287.503561002] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254287.836881080] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254288.170202246] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254288.503550740] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254288.920202677] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254289.253538947] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254289.586905266] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254290.003562066] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254290.336869247] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254290.670210476] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254291.086882925] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254291.420227962] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254291.753563175] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254292.170202022] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254292.503567348] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254292.836871903] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254293.253538559] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254293.586881195] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254293.920227543] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254294.253530978] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254294.670208033] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254295.003557965] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254295.336903385] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254295.753541398] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254296.086904482] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254296.420206957] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254296.836938860] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254297.170229142] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254297.503548544] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254297.920222237] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254298.253557288] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254298.586877969] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254299.003555919] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254299.336890040] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254299.670218306] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254300.086891774] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254300.420202727] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254300.753565233] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254301.086862810] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254301.503538389] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254301.836894047] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254302.170232808] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254302.586886819] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254302.920202891] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254303.253556468] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254303.670266511] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254304.003580247] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254304.336876702] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254304.753559832] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254305.086890784] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254305.420221544] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254305.836881697] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254306.170189640] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254306.503552112] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254306.836910392] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254307.253532207] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254307.586898967] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254307.920184348] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254308.336876245] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254308.670208956] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254309.003557955] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254309.420193177] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254309.753556704] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254310.086886438] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254310.503571710] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254310.836897699] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254311.170227209] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254311.586900192] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254311.920227557] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254312.253561546] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254312.586878766] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254312.753724918] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797254312.776115366] [bt_navigator]: Goal succeeded
+[amcl-7] [INFO] [1797254926.886012012] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797254926.886648094] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797254926.886364 but the latest data is at time 1797254926.816979, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797254926.886762337] [amcl]: Setting pose (1797254926.886755): 1.165 -4.265 -0.900
+[amcl-7] [INFO] [1797254934.795183115] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797254934.795872925] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797254934.795524 but the latest data is at time 1797254934.777624, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797254934.795993697] [amcl]: Setting pose (1797254934.795985): 1.170 -4.172 -1.477
+[amcl-7] [INFO] [1797254939.514116844] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797254939.514756478] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797254939.514459 but the latest data is at time 1797254939.486601, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797254939.514853761] [amcl]: Setting pose (1797254939.514847): 1.165 -4.265 -1.591
+[amcl-7] [INFO] [1797254944.664390026] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797254944.665002394] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797254944.664747 but the latest data is at time 1797254944.636711, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797254944.665100253] [amcl]: Setting pose (1797254944.665093): 1.190 -4.243 -1.817
+[bt_navigator-11] [INFO] [1797254950.005474837] [bt_navigator]: Begin navigating from current location (1.21, -4.23) to (1.06, -0.65)
+[controller_server-8] [INFO] [1797254950.028261862] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797254950.446735751] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254950.780110759] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254951.113404933] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254951.530050867] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254951.863453076] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254952.196774099] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254952.613434625] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254952.946734239] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254953.280100254] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254953.696775981] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254954.030067147] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254954.363423850] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254954.780089560] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254955.113460664] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254955.446758229] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254955.863425732] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254956.196783939] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254956.530078048] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254956.863438655] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254957.280052748] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254957.613421867] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254957.946747593] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254958.363461176] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254958.696760694] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254959.030081876] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254959.446773186] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254959.780097632] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254960.113409949] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254960.530092843] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254960.863526764] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254961.196764327] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254961.613456981] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254961.946770195] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254962.280088336] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254962.613429966] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254963.030098236] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254963.363418297] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254963.696760151] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254964.113422148] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254964.446757057] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254964.780063230] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254965.196743756] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254965.530115754] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254965.863439239] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254966.280072435] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254966.613453554] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254966.946759151] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254967.363429595] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254967.696755736] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254968.030093127] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254968.363422777] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254968.780111312] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797254968.961227411] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797254969.113427585] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254969.446752788] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254969.863434700] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254970.196745022] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254970.530082833] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797254970.876860709] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797254970.946750922] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254971.280096158] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254971.613421042] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797254971.878093889] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797254972.030102347] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254972.363428287] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254972.696790357] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254973.113461935] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254973.446760291] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254973.780073848] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254974.196757619] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254974.530095497] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254974.863428223] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254975.196750997] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254975.613426866] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254975.946770280] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254976.280175265] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254976.696793533] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254977.030084563] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254977.363430667] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254977.780403953] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254978.113441858] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254978.446753145] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254978.863668703] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254979.196767537] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254979.530103210] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254979.863411203] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254980.280102915] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254980.613436893] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254980.946772471] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254981.363404503] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254981.696758034] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254982.030081900] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254982.446762894] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254982.780103049] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254983.113403652] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254983.530090343] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254983.863391522] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254984.196758239] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254984.613455491] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254984.946776831] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254985.280075291] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254985.696770463] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254986.030075292] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254986.363445146] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254986.780080606] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254987.113451741] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254987.446755514] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254987.780085848] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254988.196766431] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254988.530090333] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254988.863442909] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254989.280077027] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254989.613424515] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254989.946753474] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254990.363438346] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254990.696777611] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254991.030077578] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254991.363424971] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254991.780081395] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254992.113438965] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254992.446763894] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254992.863428960] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254993.196741473] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254993.530076195] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254993.946739117] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254994.280121137] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254994.613425138] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254995.030098334] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254995.363438113] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254995.696753988] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254996.113442897] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254996.446753044] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254996.780089880] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254997.196760453] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254997.530092585] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254997.863405549] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254998.196746482] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254998.613448257] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254998.946770886] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254999.280084555] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797254999.696774394] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255000.030079551] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255000.363422118] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255000.780082869] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255001.113448573] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255001.446758307] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255001.863444372] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255002.196782523] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255002.530070210] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255002.946749203] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255003.196920470] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797255003.226199798] [bt_navigator]: Goal succeeded
+[bt_navigator-11] [INFO] [1797255009.872285600] [bt_navigator]: Begin navigating from current location (1.14, -0.75) to (0.92, -6.44)
+[controller_server-8] [INFO] [1797255009.896353335] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255010.314718395] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255010.648040263] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255010.981404660] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255011.398247729] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255011.731417690] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255012.064722758] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255012.481403999] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255012.814718796] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255013.148045978] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255013.481379624] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255013.898041537] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255014.231381520] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255014.564712095] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255014.981381625] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255015.314727721] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255015.648028567] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255016.064728211] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255016.398049923] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255016.731396179] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255017.148046543] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255017.481389311] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255017.814739952] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255018.231391661] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255018.564736894] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255018.898045615] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255019.231403649] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255019.648052607] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255019.981386704] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255019.997817760] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255020.314718594] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255020.496200065] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [WARN] [1797255020.579521037] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255020.731438211] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255021.064708659] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255021.398055686] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255021.581486360] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255021.814746855] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255022.148032600] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255022.481376140] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255022.898080781] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255023.231364512] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255023.564727797] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255023.981400598] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255024.314743947] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255024.648037374] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255024.981385619] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255025.398053622] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255025.731406283] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255026.064710304] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255026.481389731] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255026.814734265] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255027.148031918] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255027.564728787] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255027.898052841] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255028.231398208] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255028.648051365] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255028.981405052] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255029.314720947] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255029.731400025] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255030.064719568] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255030.398051656] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255030.731390240] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255031.148045254] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255031.481386975] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255031.814694359] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255032.231370367] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255032.564732185] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255032.898047697] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255033.314719673] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255033.648055251] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255033.981381101] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255034.398051702] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255034.731392561] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255035.064734891] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255035.481405237] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255035.814718607] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255036.148044362] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255036.564727413] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255036.898052529] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255037.231406317] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255037.564708008] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255037.981384212] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255038.314724208] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255038.648022540] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255039.064737849] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255039.398236635] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255039.731393459] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255040.148030047] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255040.481380958] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255040.814685595] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255041.231381865] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255041.564728968] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255041.898060582] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255042.231392133] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255042.648043859] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255042.981399283] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255043.314737714] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255043.731372769] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255044.064715745] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255044.398063105] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255044.814754930] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255045.148063697] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255045.481375377] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255045.898030530] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255046.231435653] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255046.564722757] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255046.981399510] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255047.314735864] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255047.648064474] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255047.981392731] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255048.398046382] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255048.731369488] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255049.064723923] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255049.481404359] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255049.814759274] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255050.148040812] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255050.564729121] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255050.898060356] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255051.231399912] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255051.648043292] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255051.981360928] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255052.314714757] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255052.731405371] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255053.064718175] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255053.398037540] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255053.814795164] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255054.148044639] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255054.481374725] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255054.814699050] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255055.231367586] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255055.564720713] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255055.898039822] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255056.314742343] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255056.398193180] [controller_server]: Reached the goal!
+[bt_navigator-11] [INFO] [1797255056.423276849] [bt_navigator]: Goal succeeded
+[bt_navigator-11] [INFO] [1797255060.127588100] [bt_navigator]: Begin navigating from current location (1.01, -6.60) to (-2.06, -8.42)
+[controller_server-8] [INFO] [1797255060.150106613] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255060.568552607] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255060.901837446] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255061.235164400] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255061.651839308] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255061.985192757] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255062.318513567] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255062.735171643] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255063.068748428] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255063.401829456] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255063.818498157] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255064.151874009] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255064.485179427] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255064.901840417] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255065.235178156] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255065.568495896] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255065.985170422] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255066.318502338] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255066.651855951] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255067.068500590] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255067.401839067] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255067.735174855] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255068.068512628] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255068.485178485] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255068.818504482] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255069.151852528] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255069.568515025] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255069.901825406] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255070.235215885] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255070.651879183] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255070.985333409] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255071.318508363] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255071.735199438] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255072.068496348] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255072.401830764] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255072.735175451] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255073.151844895] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255073.485158222] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255073.818490590] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255074.235142594] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255074.568510291] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255074.901822659] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255075.318520329] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255075.320960105] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255075.321607770] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255075.350364080] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255076.351058294] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255076.389631919] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255076.806786209] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255077.140111891] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255077.473407460] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255077.890146348] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255078.223429085] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255078.556817681] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255078.973438071] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255079.306786570] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255079.640100157] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255080.056765285] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255080.390093560] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255080.723440908] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255081.140083188] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255081.473439433] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255081.806751837] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255082.223399814] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255082.556779707] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255082.890229075] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255083.306788922] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255083.640121488] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255083.973437700] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255084.306769274] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255084.390533403] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255084.391377105] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255084.410142432] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255085.411214942] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255085.450122976] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255085.868466136] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255086.201561224] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255086.534863774] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255086.951532330] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255087.284875009] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255087.618221977] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255088.034875622] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255088.368489445] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255088.701586326] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255089.118243556] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255089.451571516] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255089.784873491] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255090.201558371] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255090.534880955] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255090.868291286] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255091.284844770] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255091.618257310] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255091.951550902] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255092.284834286] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255092.701553632] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255093.034883930] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255093.368217972] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255093.452008214] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255093.452907022] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255093.470303801] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255094.470959354] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255094.509787771] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255094.927644107] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255095.261008039] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255095.594346979] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255096.010973972] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255096.274431484] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255096.344317968] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255096.677769807] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255097.094345760] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255097.427664059] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255097.760980055] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255098.094405462] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255098.511174669] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255098.844309093] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255099.177820678] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255099.594305782] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255099.775048888] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255099.927649588] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255100.260999538] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255100.278229209] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [WARN] [1797255100.606932124] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255100.677683368] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255101.010974085] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255101.344308131] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255101.761130493] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255102.094319128] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255102.427659927] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255102.511360888] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255102.512222479] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255102.530333421] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255103.530944826] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255103.570787894] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255103.989583270] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255104.322446457] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255104.655930589] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255105.072400784] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255105.252262044] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255105.405751952] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255105.739080625] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255106.155744425] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255106.489408307] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255106.822500365] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255107.156106165] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255107.572406405] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255107.905758631] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255108.239067912] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255108.337145926] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255108.656870273] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255108.989249577] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255109.087335816] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255109.322417191] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255109.504438414] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255109.739096899] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255110.004627846] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255110.072415237] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255110.405739143] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255110.822434659] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255111.155981356] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255111.489280175] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255111.905730789] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255112.239104042] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255112.572421965] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255112.905729488] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255113.322436847] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255113.655823412] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255113.989098551] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255114.253458206] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255114.405723892] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255114.739118202] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255115.072436511] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255115.489112830] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255115.822447843] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255116.156052688] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255116.572423175] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255116.905736140] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255117.239099283] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255117.655890230] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255117.753618444] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255117.989094681] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255118.322701159] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255118.739099489] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255119.072425639] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255119.405756718] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255119.739079733] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255120.156113056] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255120.489144448] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255120.822713998] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255121.239108937] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255121.572434897] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255121.905731992] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255122.322532286] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255122.656374388] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255122.989077516] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255123.405794673] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255123.739090809] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255123.741449880] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255123.742221516] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255123.770139278] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255124.770784764] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255124.810459764] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255125.227881485] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255125.561223447] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255125.894598658] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255126.311257959] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255126.644555025] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255126.977879099] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255127.394589730] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255127.727889932] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255128.061227640] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255128.477930847] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255128.811261290] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255129.144664760] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255129.477889313] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255129.894561992] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255130.227906005] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255130.561244834] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255130.977885801] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255131.311232790] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255131.644600900] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255132.061254156] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255132.394621146] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255132.727901254] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255132.811650061] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255132.812516548] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255132.830495551] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255133.831158042] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255133.870864052] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255134.289116808] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255134.622601754] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255134.956022219] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255135.372411598] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255135.705724668] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255136.039066252] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255136.455986941] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255136.789034789] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255137.122480888] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255137.539128547] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255137.872448114] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255138.205741538] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255138.622482192] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255138.956218571] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255139.289343830] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255139.705765916] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255140.039077197] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255140.372424702] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255140.789077003] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255141.122501471] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255141.456338814] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255141.789072192] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255142.205734254] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255142.539057344] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255142.872395891] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255143.289235718] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255143.622517111] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255143.955847690] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255144.372395607] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255144.635939763] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255144.705751946] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255145.039058653] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255145.456003796] [controller_server]: Passing new path to controller.
+[controller_server-8] [WARN] [1797255145.635834699] [controller_server]: Could not find a legal trajectory: No valid trajectories out of 197! 
+[controller_server-8] [INFO] [1797255145.789207493] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255146.122500407] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255146.455922702] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255146.872487644] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255147.205823824] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255147.539052482] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255147.956584202] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255148.289334768] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255148.622406014] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255149.039051887] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255149.372395845] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255149.705761275] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255150.122414318] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255150.456074476] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255150.789187548] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255151.205743533] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255151.539052962] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255151.872404569] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255152.205739408] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255152.622396964] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255152.956092100] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255153.289172533] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255153.705743399] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255154.039066110] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255154.372395414] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255154.539411067] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255154.540210416] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255154.560189505] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255155.561043999] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255155.599453400] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255156.017192618] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255156.350478850] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255156.683855995] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255157.100492401] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255157.433839499] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255157.767155107] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255158.183860636] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255158.517172917] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255158.850479181] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255159.267337483] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255159.600497056] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255159.933818618] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255160.267176596] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255160.683842605] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255161.017157799] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255161.350481826] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255161.767255838] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255162.100499159] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255162.433823186] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255162.850510156] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255163.183863016] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255163.517175907] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255163.600889676] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255163.601698082] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255163.620799388] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255164.621728904] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255164.660439433] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255165.079169403] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255165.412268178] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255165.745637135] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255166.162248938] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255166.495614152] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255166.828935588] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255167.245720676] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255167.579036225] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255167.912281244] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255168.246535730] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255168.662236598] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255168.995619317] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255169.328929523] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255169.745863960] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255170.078998673] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255170.412255118] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255170.828942861] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255171.162258668] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255171.495597739] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255171.912265834] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255172.245619306] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255172.579162095] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255172.662638899] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255172.663386663] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255172.680130211] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255173.680761203] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255173.720537617] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255174.139143493] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255174.472479045] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255174.805797414] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255175.222571017] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255175.556069039] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255175.889212651] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255176.305801290] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255176.639172909] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255176.972480749] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255177.389252498] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255177.722828091] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255178.056115131] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255178.472511543] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255178.805785848] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255179.139148283] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255179.556079685] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255179.889273028] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255180.222501828] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255180.556259635] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255180.972479499] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255181.305820431] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255181.639162450] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255181.723035522] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255181.723869880] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255181.740330476] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255182.741101836] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255182.780318332] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255183.198572747] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255183.531939088] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255183.865219347] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255184.281898010] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255184.615244255] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255184.948564675] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255185.365224618] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255185.698592752] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255186.031880308] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255186.448566268] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255186.781906913] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255187.115217383] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255187.531919663] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255187.865246421] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255188.198570811] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255188.615247300] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255188.948557194] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255189.281888177] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255189.698557817] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255190.031898113] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255190.365219432] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255190.698553007] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255190.782295292] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255190.783103217] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255190.800536416] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255191.801310219] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255191.839346332] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255192.257041697] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255192.590397002] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255192.923688369] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255193.340387677] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255193.673706373] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255194.007042094] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255194.423702073] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255194.757067683] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255195.090412045] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255195.507040279] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255195.840379649] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255196.173702506] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255196.507046773] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255196.923707425] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255197.257048811] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255197.590367413] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255198.007038594] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255198.340409710] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255198.673667767] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255199.090365797] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255199.423704593] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255199.757044316] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255199.840715912] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255199.841554974] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797255199.860395666] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797255200.861362542] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797255200.899444416] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797255201.317565558] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255201.650903330] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255201.984235726] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255202.400901181] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255202.734262891] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255203.067897631] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255203.484264807] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255203.817580467] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255204.150905152] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255204.567584081] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255204.900886654] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255205.234244364] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255205.567569241] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255205.984232202] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255206.317560376] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255206.650939335] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255207.067642234] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255207.400891270] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255207.734247893] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255208.150893511] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255208.484242902] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797255208.817575909] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797255208.901275250] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797255208.902002694] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[bt_navigator-11] [WARN] [1797255208.928375682] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-11] [ERROR] [1797255208.928943249] [bt_navigator]: Goal failed

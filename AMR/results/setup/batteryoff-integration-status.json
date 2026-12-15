@@ -1,0 +1,27 @@
+{
+  "battery_disconnected_confirmed": true,
+  "serial_permissions": "dialout added; Agent launched via sg dialout because SSH groups were stale",
+  "agent_running": true,
+  "effective_mcu_ros_domain": 0,
+  "initial_domain_173_no_data": true,
+  "robot_commands_sent": false,
+  "fault_cleared": false,
+  "calibration_requested": false,
+  "arm_requested": false,
+  "firmware_uploaded": false,
+  "state": "FAULT",
+  "fault": "IMU_MOUNT",
+  "fault_code": 17,
+  "outputs": {
+    "left_pwm": 0,
+    "right_pwm": 0,
+    "left_target": 0,
+    "right_target": 0
+  },
+  "first_fault_acceleration_norm_m_s2": 14.20257879315232,
+  "first_fault_z_ratio": 0.6576960519665409,
+  "current_acceleration_norm_g": 1.1127536983948347,
+  "current_z_ratio": 0.9908190513196443,
+  "evidence": "batteryoff-passive-20261212-103155.json",
+  "next_gate": "Keep motor battery disconnected; inspect IMU mounting/level/stationarity, then obtain explicit fault-clear/calibration authorization. No automatic fault clearing or threshold changes."
+}

@@ -1,0 +1,17 @@
+test_armed_readiness_requires_actual_zero_ack_and_health (__main__.self_test.<locals>.Tests.test_armed_readiness_requires_actual_zero_ack_and_health) ... ok
+test_clock_reversal_is_fail_closed (__main__.self_test.<locals>.Tests.test_clock_reversal_is_fail_closed) ... ok
+test_deadline_exact_and_no_replay (__main__.self_test.<locals>.Tests.test_deadline_exact_and_no_replay) ... ok
+test_failure_never_restarts (__main__.self_test.<locals>.Tests.test_failure_never_restarts) ... ok
+test_forward_cap_and_smaller_request (__main__.self_test.<locals>.Tests.test_forward_cap_and_smaller_request) ... ok
+test_no_automatic_pulse (__main__.self_test.<locals>.Tests.test_no_automatic_pulse) ... ok
+test_nonfinite_and_bad_lengths (__main__.self_test.<locals>.Tests.test_nonfinite_and_bad_lengths) ... ok
+test_not_ready_never_forwards (__main__.self_test.<locals>.Tests.test_not_ready_never_forwards) ... ok
+test_release_stops_early_without_rearm (__main__.self_test.<locals>.Tests.test_release_stops_early_without_rearm) ... ok
+test_reverse_and_other_axes_rejected (__main__.self_test.<locals>.Tests.test_reverse_and_other_axes_rejected) ... ok
+test_timer_stops_without_another_input (__main__.self_test.<locals>.Tests.test_timer_stops_without_another_input) ... ok
+test_verified_readiness_recovers_missed_idle_notice (__main__.self_test.<locals>.Tests.test_verified_readiness_recovers_missed_idle_notice) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.002s
+
+OK

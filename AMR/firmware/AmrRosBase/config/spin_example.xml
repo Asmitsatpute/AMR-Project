@@ -1,0 +1,13 @@
+<?xml version="1.0"?>
+<!-- REFERENCE ONLY. Not selected by any running navigator or launch file.
+     Requires a Nav2 behavior server, collision data/TF and a safe base adapter.
+     spin_angle is a blackboard input in radians: negative means clockwise.
+     10s is Nav2's default action allowance, NOT a universal robot safety rating.
+     This does not set1degree completion tolerance; inspect/configure the chosen
+     Spin behavior separately. The MCU local ANGLE mode is a different action.
+     Do not disable collision checks or automatically run this on the robot. -->
+<root BTCPP_format="4" main_tree_to_execute="SpinExample">
+  <BehaviorTree ID="SpinExample">
+    <Spin spin_dist="{spin_angle}" time_allowance="10.0"/>
+  </BehaviorTree>
+</root>

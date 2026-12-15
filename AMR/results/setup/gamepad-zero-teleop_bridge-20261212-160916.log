@@ -1,0 +1,15 @@
+[INFO] [1797071959.973625761] [amr_teleop_bridge]: WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup
+[INFO] [1797071960.540408146] [amr_teleop_bridge]: IDLE: session owned; no arming or motor command sent
+[INFO] [1797072002.712617319] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797072013.462361691] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797072013.611604697] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797072013.789729651] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797072017.362105654] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797072032.812972131] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797072032.961892078] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797072033.139665766] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797072036.512988974] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797072123.614314847] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797072123.761964967] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797072123.939669209] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797072127.112327187] [amr_teleop_bridge]: DISARMED: Explicit stop request

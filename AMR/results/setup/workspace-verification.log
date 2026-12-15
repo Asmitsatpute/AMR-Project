@@ -1,0 +1,33 @@
+PASS: default disabled, arm/zero/session/replay, bounded actions, no reversal, first fault, disconnect, heartbeat, timer wrap, PID limits, strict protocol
+PASS: control/calibration/stops, first-fault snapshot preserved/reset, configured1.5g mount predicate over1331 vectors plus threshold boundaries
+PASS: MPU scale/sign, identity/address detection, nonblocking init, sample rate, missing/short reads, armed reprobe suppression, wrap
+PASS: exact byte stream/chunk endings, IRQ-independent completion, ready/completion deadlines, frozen-clock poll bound, disabled UART, timer wrap, frame budget, null bounds
+PASS: full sketch startup/calibration, session/arming, GPIO both turn signs, replay watchdog, zero stop, I2C fault, telemetry, disarmed teardown
+PASS: full diagnostic build forces all outputsLOW across modes; one-shot UART fault latches without rearming
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.008s
+
+OK
+Starting >>> amr_base_ros
+Finished <<< amr_base_ros [5.52s]
+
+Summary: 1 package finished [7.04s]
+Starting >>> amr_base_ros
+
+----------------------------------------------------------------------
+Ran 0 tests in 0.000s
+
+NO TESTS RAN
+--- stderr: amr_base_ros
+
+----------------------------------------------------------------------
+Ran 0 tests in 0.000s
+
+NO TESTS RAN
+---
+Failed   <<< amr_base_ros [1.06s, exited with code 5]
+
+Summary: 0 packages finished [2.76s]
+  1 package failed: amr_base_ros
+  1 package had stderr output: amr_base_ros

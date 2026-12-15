@@ -1,0 +1,51 @@
+{
+  "read_only": true,
+  "running": true,
+  "elapsed_s": 399.23,
+  "live_events": 9,
+  "seconds_since_live_event": 366.661,
+  "usb_joystick_present": true,
+  "axes_raw": [
+    0,
+    0,
+    -32767,
+    0,
+    0,
+    -32767,
+    0,
+    0
+  ],
+  "buttons": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "LB_forward_seen": false,
+  "held_forward_started_s": null,
+  "longest_held_input_silence_s": 0.0,
+  "transitions": [
+    {
+      "elapsed_s": 24.097,
+      "kind": 1,
+      "index": 4,
+      "value": 1
+    },
+    {
+      "elapsed_s": 32.565,
+      "kind": 1,
+      "index": 4,
+      "value": 0
+    }
+  ],
+  "failure": null,
+  "events_file": "/home/nvidia/AMR/results/setup/gamepad-radio-loss-events-20261212-170812.jsonl",
+  "handset_off_on_operator_confirmation_required": true
+}

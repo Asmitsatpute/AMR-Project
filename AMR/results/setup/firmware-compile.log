@@ -1,0 +1,6 @@
+WARNING: library WDT claims to run on renesas architecture(s) and may be incompatible with your current board which runs on renesas_uno architecture(s).
+Library AmrMicroRosUsb has been declared precompiled:
+Precompiled library in "/home/nvidia/AMR/arduino/libraries/AmrMicroRosUsb/src/cortex-m4/-mfpu=fpv4-sp-d16--mfloat-abi=hard" not found
+Using precompiled library in /home/nvidia/AMR/arduino/libraries/AmrMicroRosUsb/src/cortex-m4
+Sketch uses 142392 bytes (54%) of program storage space. Maximum is 262144 bytes.
+Global variables use 23216 bytes (70%) of dynamic memory, leaving 9552 bytes for local variables. Maximum is 32768 bytes.

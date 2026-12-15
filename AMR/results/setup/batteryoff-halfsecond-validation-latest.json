@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "scope": "Battery-disconnected PWM generation and STOP test; not physical movement validation",
+  "battery_disconnected_confirmed": true,
+  "max_requested_linear_m_s": 0.05,
+  "command_window_s": 0.5,
+  "host_stop_after_first_forward_ms": 505.9382250001363,
+  "WHEELS_to_STOP_observed_ms": 418.1774089993269,
+  "WHEELS_count": 4,
+  "max_observed_PWM": {
+    "left": 20.0,
+    "right": 20.0
+  },
+  "encoder_delta": {
+    "left_ticks": 0,
+    "right_ticks": 0
+  },
+  "final_state": "DISARMED",
+  "final_fault": "NONE",
+  "final_session": 0,
+  "controls_stopped": true,
+  "test_result": "/home/nvidia/AMR/results/setup/batteryoff-halfsecond-result-20261212-165328.json",
+  "events": "/home/nvidia/AMR/results/setup/batteryoff-halfsecond-events-20261212-165328.jsonl",
+  "physical_motion_validated": false,
+  "next_gate": "Fresh authorization and battery-connected confirmation for one 0.5-second secured wheels-raised forward test at unchanged 0.05 m/s request cap. Do not run continuous/floor driving."
+}

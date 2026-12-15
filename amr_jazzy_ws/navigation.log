@@ -1,0 +1,174 @@
+[INFO] [launch]: All log files can be found below /home/nvidia/.ros/log/2026-12-14-10-39-05-286667-nvidia-11584
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [bridge-1]: process started with pid [11588]
+[INFO] [ekf_node-2]: process started with pid [11589]
+[INFO] [rplidar_composition-3]: process started with pid [11590]
+[INFO] [static_transform_publisher-4]: process started with pid [11591]
+[INFO] [static_transform_publisher-5]: process started with pid [11592]
+[INFO] [map_server-6]: process started with pid [11593]
+[INFO] [amcl-7]: process started with pid [11594]
+[INFO] [controller_server-8]: process started with pid [11595]
+[INFO] [planner_server-9]: process started with pid [11600]
+[INFO] [bt_navigator-10]: process started with pid [11603]
+[INFO] [lifecycle_manager-11]: process started with pid [11604]
+[static_transform_publisher-5] [INFO] [1797224945.648893313] [laser_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'laser_link'
+[bt_navigator-10] [INFO] [1797224945.705170916] [bt_navigator]: 
+[bt_navigator-10] 	bt_navigator lifecycle node launched. 
+[bt_navigator-10] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-10] [INFO] [1797224945.713927513] [bt_navigator]: Creating
+[static_transform_publisher-4] [INFO] [1797224945.718289923] [imu_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-4] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-4] from 'base_link' to 'imu_link'
+[rplidar_composition-3] [INFO] [1797224945.728250010] [rplidar_node]: RPLIDAR running on ROS 2 package rplidar_ros. SDK Version: '1.12.0'
+[amcl-7] [INFO] [1797224945.750284270] [amcl]: 
+[amcl-7] 	amcl lifecycle node launched. 
+[amcl-7] 	Waiting on external lifecycle transitions to activate
+[amcl-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-7] [INFO] [1797224945.751534001] [amcl]: Creating
+[lifecycle_manager-11] [INFO] [1797224945.818679245] [navigation_manager]: Creating
+[lifecycle_manager-11] [INFO] [1797224945.864861497] [navigation_manager]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[controller_server-8] [INFO] [1797224945.892500825] [controller_server]: 
+[controller_server-8] 	controller_server lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-6] [INFO] [1797224945.899243497] [map_server]: 
+[map_server-6] 	map_server lifecycle node launched. 
+[map_server-6] 	Waiting on external lifecycle transitions to activate
+[map_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-6] [INFO] [1797224945.900356715] [map_server]: Creating
+[controller_server-8] [INFO] [1797224945.903387827] [controller_server]: Creating controller server
+[planner_server-9] [INFO] [1797224945.923933826] [planner_server]: 
+[planner_server-9] 	planner_server lifecycle node launched. 
+[planner_server-9] 	Waiting on external lifecycle transitions to activate
+[planner_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-9] [INFO] [1797224945.927411019] [planner_server]: Creating
+[lifecycle_manager-11] [INFO] [1797224945.946700439] [navigation_manager]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-11] [INFO] [1797224945.946898520] [navigation_manager]: [34m[1mConfiguring map_server[0m[0m
+[map_server-6] [INFO] [1797224945.948848604] [map_server]: Configuring
+[map_server-6] [INFO] [1797224945.949095549] [map_io]: Loading yaml file: /home/nvidia/amr_jazzy_ws/maps/stationary.yaml
+[map_server-6] [INFO] [1797224945.949886943] [map_io]: resolution: 0.05
+[map_server-6] [INFO] [1797224945.949927679] [map_io]: origin[0]: -2.296
+[map_server-6] [INFO] [1797224945.949935935] [map_io]: origin[1]: -1.008
+[map_server-6] [INFO] [1797224945.949941759] [map_io]: origin[2]: 0
+[map_server-6] [INFO] [1797224945.949948127] [map_io]: free_thresh: 0.196
+[map_server-6] [INFO] [1797224945.949953919] [map_io]: occupied_thresh: 0.65
+[map_server-6] [INFO] [1797224945.949966303] [map_io]: mode: trinary
+[map_server-6] [INFO] [1797224945.949977695] [map_io]: negate: 0
+[map_server-6] [INFO] [1797224945.951860068] [map_io]: Loading image_file: /home/nvidia/amr_jazzy_ws/maps/stationary.pgm
+[map_server-6] [INFO] [1797224945.954130665] [map_io]: Read map /home/nvidia/amr_jazzy_ws/maps/stationary.pgm: 116 X 114 map @ 0.05 m/cell
+[planner_server-9] [INFO] [1797224946.000395733] [global_costmap.global_costmap]: 
+[planner_server-9] 	global_costmap lifecycle node launched. 
+[planner_server-9] 	Waiting on external lifecycle transitions to activate
+[planner_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-9] [INFO] [1797224946.002419865] [global_costmap.global_costmap]: Creating Costmap
+[lifecycle_manager-11] [INFO] [1797224946.017272192] [navigation_manager]: [34m[1mConfiguring amcl[0m[0m
+[amcl-7] [INFO] [1797224946.018384835] [amcl]: Configuring
+[amcl-7] [INFO] [1797224946.018688451] [amcl]: initTransforms
+[controller_server-8] [INFO] [1797224946.027593179] [local_costmap.local_costmap]: 
+[controller_server-8] 	local_costmap lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-8] [INFO] [1797224946.029019230] [local_costmap.local_costmap]: Creating Costmap
+[amcl-7] [INFO] [1797224946.052465180] [amcl]: initPubSub
+[amcl-7] [INFO] [1797224946.074750038] [amcl]: Subscribed to map topic.
+[lifecycle_manager-11] [INFO] [1797224946.083312876] [navigation_manager]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-8] [INFO] [1797224946.084342799] [controller_server]: Configuring controller interface
+[controller_server-8] [INFO] [1797224946.084435503] [controller_server]: getting progress checker plugins..
+[controller_server-8] [INFO] [1797224946.084908113] [controller_server]: getting goal checker plugins..
+[controller_server-8] [INFO] [1797224946.085286930] [controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-8] [INFO] [1797224946.085419890] [local_costmap.local_costmap]: Configuring
+[controller_server-8] [INFO] [1797224946.108383534] [local_costmap.local_costmap]: Using plugin "obstacles"
+[controller_server-8] [INFO] [1797224946.120420013] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-8] [INFO] [1797224946.130831689] [local_costmap.local_costmap]: Initialized plugin "obstacles"
+[controller_server-8] [INFO] [1797224946.130988777] [local_costmap.local_costmap]: Using plugin "inflation"
+[controller_server-8] [INFO] [1797224946.132687757] [local_costmap.local_costmap]: Initialized plugin "inflation"
+[controller_server-8] [INFO] [1797224946.188628128] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-8] [INFO] [1797224946.189860003] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-8] [INFO] [1797224946.191237446] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-8] [INFO] [1797224946.192476490] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-8] [INFO] [1797224946.195154769] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1797224946.209467478] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-11] [INFO] [1797224946.231237487] [navigation_manager]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-9] [INFO] [1797224946.232152017] [planner_server]: Configuring
+[planner_server-9] [INFO] [1797224946.232294450] [global_costmap.global_costmap]: Configuring
+[planner_server-9] [INFO] [1797224946.252611175] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-9] [INFO] [1797224946.263056674] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-9] [INFO] [1797224946.268868113] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-9] [INFO] [1797224946.269002706] [global_costmap.global_costmap]: Using plugin "obstacles"
+[planner_server-9] [INFO] [1797224946.269985108] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-9] [INFO] [1797224946.278732619] [global_costmap.global_costmap]: Initialized plugin "obstacles"
+[planner_server-9] [INFO] [1797224946.278864268] [global_costmap.global_costmap]: Using plugin "inflation"
+[planner_server-9] [INFO] [1797224946.280157103] [global_costmap.global_costmap]: Initialized plugin "inflation"
+[planner_server-9] [INFO] [1797224946.332086711] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-9] [INFO] [1797224946.332251831] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1797224946.333556250] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-11] [INFO] [1797224946.359440926] [navigation_manager]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-10] [INFO] [1797224946.360362977] [bt_navigator]: Configuring
+[bt_navigator-10] [INFO] [1797224946.381453592] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-10] [WARN] [1797224946.393598999] [bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-10] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[lifecycle_manager-11] [INFO] [1797224946.562647889] [navigation_manager]: [34m[1mActivating map_server[0m[0m
+[map_server-6] [INFO] [1797224946.563287411] [map_server]: Activating
+[map_server-6] [INFO] [1797224946.563914101] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797224946.564603606] [amcl]: Received a 116 X 114 map @ 0.050 m/pix
+[planner_server-9] [INFO] [1797224946.564658263] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 116 X 114 at 0.050000 m/pix
+[lifecycle_manager-11] [INFO] [1797224946.681136455] [navigation_manager]: Server map_server connected with bond.
+[lifecycle_manager-11] [INFO] [1797224946.681315016] [navigation_manager]: [34m[1mActivating amcl[0m[0m
+[amcl-7] [INFO] [1797224946.682328682] [amcl]: Activating
+[amcl-7] [INFO] [1797224946.682473643] [amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1797224946.797297687] [navigation_manager]: Server amcl connected with bond.
+[lifecycle_manager-11] [INFO] [1797224946.797485751] [navigation_manager]: [34m[1mActivating controller_server[0m[0m
+[controller_server-8] [INFO] [1797224946.799897085] [controller_server]: Activating
+[controller_server-8] [INFO] [1797224946.800099358] [local_costmap.local_costmap]: Activating
+[controller_server-8] [INFO] [1797224946.800141854] [local_costmap.local_costmap]: Checking transform
+[controller_server-8] [INFO] [1797224946.800289919] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1797224947.301369392] [local_costmap.local_costmap]: start
+[controller_server-8] [INFO] [1797224947.507452677] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1797224947.507782950] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1797224947.628108354] [navigation_manager]: Server controller_server connected with bond.
+[lifecycle_manager-11] [INFO] [1797224947.628433827] [navigation_manager]: [34m[1mActivating planner_server[0m[0m
+[planner_server-9] [INFO] [1797224947.630921098] [planner_server]: Activating
+[planner_server-9] [INFO] [1797224947.631269835] [global_costmap.global_costmap]: Activating
+[planner_server-9] [INFO] [1797224947.631361004] [global_costmap.global_costmap]: Checking transform
+[planner_server-9] [INFO] [1797224947.631692749] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797224948.131879673] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[rplidar_composition-3] [INFO] [1797224948.249956656] [rplidar_node]: RPLIDAR S/N: 85AEFA89C7E19EC8BCE499F00E795670
+[rplidar_composition-3] [INFO] [1797224948.250355377] [rplidar_node]: Firmware Ver: 1.29
+[rplidar_composition-3] [INFO] [1797224948.250392881] [rplidar_node]: Hardware Rev: 7
+[rplidar_composition-3] [INFO] [1797224948.251863318] [rplidar_node]: RPLidar health status : '0'
+[rplidar_composition-3] [INFO] [1797224948.251935286] [rplidar_node]: Start
+[planner_server-9] [INFO] [1797224948.631718060] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[rplidar_composition-3] [INFO] [1797224948.796073814] [rplidar_node]: current scan mode: Sensitivity, max_distance: 12.0 m, Point number: 7.9K , angle_compensate: 2, flip_x_axis 0
+[planner_server-9] [INFO] [1797224949.131712836] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797224949.631710084] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797224950.131727527] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797224950.271894483] [amcl]: createLaserObject
+[amcl-7] [WARN] [1797224950.298884824] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797224950.631747859] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797224951.131705761] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797224951.631665974] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797224952.131645103] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797224952.438490867] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797224952.631776816] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797224953.131728754] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797224953.631786428] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797224954.131768648] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797224954.292248049] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797224954.293065492] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797224954.292602 but the latest data is at time 1797224954.265724, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797224954.293191477] [amcl]: Setting pose (1797224954.293184): 0.000 0.000 0.000
+[planner_server-9] [INFO] [1797224954.631845915] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1797224954.565578 but the earliest data is at time 1797224954.858901, when looking up transform from frame [base_link] to frame [map]
+[planner_server-9] [INFO] [1797224955.132572948] [global_costmap.global_costmap]: start
+[planner_server-9] [INFO] [1797224956.139659219] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1797224956.146032181] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1797224956.262777290] [navigation_manager]: Server planner_server connected with bond.
+[lifecycle_manager-11] [INFO] [1797224956.263116171] [navigation_manager]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-10] [INFO] [1797224956.265057430] [bt_navigator]: Activating
+[bt_navigator-10] [INFO] [1797224956.329774578] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1797224956.442204751] [navigation_manager]: Server bt_navigator connected with bond.
+[lifecycle_manager-11] [INFO] [1797224956.442525681] [navigation_manager]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-11] [INFO] [1797224956.442590609] [navigation_manager]: [34m[1mCreating bond timer...[0m[0m

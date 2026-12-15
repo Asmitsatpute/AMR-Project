@@ -1,0 +1,46 @@
+[
+  {
+    "host_monotonic": 7856.555248905,
+    "event": "WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup"
+  },
+  {
+    "host_monotonic": 7856.656082261,
+    "feedback": {
+      "time_ms": 307285.0,
+      "token": 486465269,
+      "session": 0,
+      "sequence": 0,
+      "state": 4.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 0,
+      "right_ticks": 0,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": 1.2211,
+      "rate_rad_s": 0.00133,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 7856.749209337,
+    "command": "V1 486465269 3086124125 0 HELLO"
+  },
+  {
+    "host_monotonic": 7856.799210561,
+    "event": "IDLE: session owned; no arming or motor command sent"
+  },
+  {
+    "host_monotonic": 8431.046133748,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 8431.261332494,
+    "command": "V1 486465269 3086124125 1 RELEASE"
+  }
+]

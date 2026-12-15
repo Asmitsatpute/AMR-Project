@@ -1,0 +1,12 @@
+[INFO] [1797077856.555595353] [amr_teleop_bridge]: WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup
+[INFO] [1797077857.421893312] [amr_teleop_bridge]: IDLE: session owned; no arming or motor command sent
+[INFO] [1797077947.929090129] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797077948.079896784] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797077948.271624914] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797077949.486200156] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797077949.490074881] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797077955.007218750] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797077955.009657405] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797077955.012610794] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797077955.015837501] [amr_teleop_bridge]: DISARMED: Explicit stop request
+Teleop log: /home/nvidia/AMR/results/setup/sticky-operator-bridge-20261212-121734.json

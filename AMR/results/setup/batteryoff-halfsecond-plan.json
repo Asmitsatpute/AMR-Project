@@ -1,0 +1,13 @@
+{
+  "operator_approved_battery_off_test": true,
+  "motor_battery_disconnected_confirmed": true,
+  "secured_raised_wheels_previously_confirmed": true,
+  "requested_linear_cap_m_s": 0.05,
+  "host_command_window_s": 0.5,
+  "attempt_started": true,
+  "automatic_repeat_allowed": false,
+  "guard_sha256": "59c2cb16c632b63123a9a23fa1e654b1e8c6c5d8617e71c04f07999644a24286",
+  "input_sha256": "2758bdcb645722f50884564431cbd7270feb2c3f75203475207edbc034e43f3e",
+  "created_utc": "2026-12-12T11:15:42Z",
+  "scope": "Battery-off PWM generation and STOP validation only; not powered movement."
+}

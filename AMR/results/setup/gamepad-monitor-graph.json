@@ -1,0 +1,30 @@
+{
+  "node": "/amr_gamepad",
+  "publishers": [
+    [
+      "/amr/gamepad/joy",
+      [
+        "sensor_msgs/msg/Joy"
+      ]
+    ],
+    [
+      "/amr/gamepad/status",
+      [
+        "std_msgs/msg/String"
+      ]
+    ],
+    [
+      "/parameter_events",
+      [
+        "rcl_interfaces/msg/ParameterEvent"
+      ]
+    ],
+    [
+      "/rosout",
+      [
+        "rcl_interfaces/msg/Log"
+      ]
+    ]
+  ],
+  "no_robot_command_publishers": true
+}

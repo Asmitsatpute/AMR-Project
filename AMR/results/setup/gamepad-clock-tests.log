@@ -1,0 +1,32 @@
+Starting >>> amr_base_ros
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /home/nvidia/AMR/ros2_ws/build/amr_base_ros/.pytest_cache
+rootdir: /home/nvidia/AMR/ros2_ws/src/amr_base_ros
+plugins: ament-xmllint-0.17.5, ament-copyright-0.17.5, ament-flake8-0.17.5, ament-pep257-0.17.5, launch-testing-3.4.13, launch-testing-ros-0.26.13, ament-lint-0.17.5, cov-4.1.0, colcon-core-0.21.3
+collected 6 items
+
+test/test_entrypoints.py ......                                          [100%]
+
+-- generated xml file: /home/nvidia/AMR/ros2_ws/build/amr_base_ros/pytest.xml --
+============================== 6 passed in 0.08s ===============================
+Finished <<< amr_base_ros [1.98s]
+Starting >>> amr_gamepad_teleop
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /home/nvidia/AMR/ros2_ws/build/amr_gamepad_teleop/.pytest_cache
+rootdir: /home/nvidia/AMR/ros2_ws/src/amr_gamepad_teleop
+plugins: ament-xmllint-0.17.5, ament-copyright-0.17.5, ament-flake8-0.17.5, ament-pep257-0.17.5, launch-testing-3.4.13, launch-testing-ros-0.26.13, ament-lint-0.17.5, cov-4.1.0, colcon-core-0.21.3
+collected 52 items
+
+test/test_bridge_ros_args.py ..                                          [  3%]
+test/test_joystick.py .................                                  [ 36%]
+test/test_launch.py .                                                    [ 38%]
+test/test_node_watchdog.py ..                                            [ 42%]
+test/test_policy.py ..............................                       [100%]
+
+- generated xml file: /home/nvidia/AMR/ros2_ws/build/amr_gamepad_teleop/pytest.xml -
+============================== 52 passed in 1.28s ==============================
+Finished <<< amr_gamepad_teleop [3.35s]
+
+Summary: 2 packages finished [5.98s]

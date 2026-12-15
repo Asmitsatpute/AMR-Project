@@ -1,0 +1,6 @@
+9482cb834f2138449a8f0103bf48ee787d46ef2d9482746678aa1550d190a763  /home/nvidia/AMR/results/setup/powered-halfsecond-validation-latest.json
+4ac135f197c3342084376ff314f7558aa53be0fedbccb9c0cec2aad1dcbd7442  /home/nvidia/AMR/results/setup/powered-halfsecond-result-20261212-165545.json
+8b9401b603be0ca6cac00414604f93175e0032fcad5a8a67d1ceee2f16c33434  /home/nvidia/AMR/results/setup/powered-halfsecond-events-20261212-165545.jsonl
+429e8715559e47cc75b89ab06671810d050f11a87c4e2126452dc91589b21cf1  /home/nvidia/AMR/results/setup/powered-halfsecond-plan.json
+5a19ffabc099c5a5b0a58d85f24a38d29c4b5f2a13fc84d0dac1751927d5e9a7  /home/nvidia/AMR/results/setup/powered_halfsecond_check.py
+0a210c60683f601889624baef709dda6a03773bf800b964ca653013551c644ef  /home/nvidia/AMR/results/setup/direct_forward_halfsecond_input.py

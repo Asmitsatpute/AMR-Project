@@ -1,0 +1,49 @@
+{
+  "operator_approved": true,
+  "source_only": false,
+  "uploaded": true,
+  "powered_tested": false,
+  "linear_PWM": {
+    "old": [
+      20,
+      35
+    ],
+    "new": [
+      25,
+      40
+    ]
+  },
+  "angular_PWM": {
+    "old": [
+      45,
+      60
+    ],
+    "new": [
+      50,
+      65
+    ]
+  },
+  "changed_files": [
+    "firmware/AmrRosBase/AngleControl.h",
+    "firmware/AmrRosBase/BaseSafety.h",
+    "firmware/AmrRosBase/README.md",
+    "firmware/AmrRosBase/tests/test_angle.cpp",
+    "firmware/AmrRosBase/tests/test_safety.cpp",
+    "firmware/AmrRosBase/tests/test_sketch.cpp"
+  ],
+  "baseline_tests_passed": true,
+  "regression_failed_before_fix": true,
+  "native_suites_passed": 6,
+  "python_tests_passed": 9,
+  "compile_passed": true,
+  "flash_bytes": 142400,
+  "global_bytes": 23216,
+  "artifact_build_dir": "arduino/build/AmrRosBase-pwm-plus5",
+  "backup": "/home/nvidia/AMR/backups/before-pwm-plus5-20261212-115541.tar.gz",
+  "laptop_source_unchanged": true,
+  "MCU_still_previous_PWM_limits": false,
+  "encoder_fault_not_fixed_or_cleared": true,
+  "manual_check_both_encoder_counters_changed": true,
+  "next_gate": "Battery-off isolated wheel/encoder check. No upload or powered retry authorized.",
+  "upload_evidence": "pwm-plus5-upload-validation.json"
+}

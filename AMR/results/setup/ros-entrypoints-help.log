@@ -1,0 +1,44 @@
+usage: teleop_bridge.py [-h] [--cmd-topic CMD_TOPIC]
+                        [--input-timeout INPUT_TIMEOUT] [--log LOG]
+
+ROS2 Twist to AmrRosBase adapter. Explicit arm; no automatic calibration,
+clear or rearm.
+
+options:
+  -h, --help            show this help message and exit
+  --cmd-topic CMD_TOPIC
+  --input-timeout INPUT_TIMEOUT
+  --log LOG
+usage: watch_data.py [-h] {encoders,imu}
+
+Read-only named encoder or IMU display. Does not publish or claim ownership.
+
+positional arguments:
+  {encoders,imu}
+
+options:
+  -h, --help      show this help message and exit
+usage: base_check.py [-h] [--calibrate | --clear-fault | --stop]
+                     [--battery-disconnected] [--seconds SECONDS] [--log LOG]
+
+Monitor by default. Optional battery-OFF calibration/explicit fault clear.
+Never arms.
+
+options:
+  -h, --help            show this help message and exit
+  --calibrate
+  --clear-fault         Acknowledge an INSPECTED fault; never arms
+  --stop                Send STOP only; never claims ownership
+  --battery-disconnected
+  --seconds SECONDS
+  --log LOG
+usage: imu_stationary_check.py [-h] [--battery-disconnected]
+                               [--seconds SECONDS]
+
+Read-only battery-OFF IMU evidence capture. Does not normalize/calibrate or
+move hardware.
+
+options:
+  -h, --help            show this help message and exit
+  --battery-disconnected
+  --seconds SECONDS

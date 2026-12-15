@@ -1,0 +1,288 @@
+{
+  "elapsed_s": 11.36,
+  "phase": "STOPPING",
+  "started": 9198.449517984,
+  "deadline": 9199.449517984,
+  "reason": "Controller returned zero before deadline",
+  "failures": [],
+  "policy_failure": "",
+  "forwarded_requests": [
+    {
+      "monotonic": 9198.449517984,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.469356537,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.489408985,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.509416023,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.529323442,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.549535798,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.570240359,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.589575635,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.609485103,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.629347305,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.649497676,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.669409255,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.689434342,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.709455429,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.729463331,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.749440448,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.769306939,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.789447965,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.809794532,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.829857668,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.850285773,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.869314737,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.889326896,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.90946901,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.929366797,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.949906842,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.969429771,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9198.989331974,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.009495241,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.029297153,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.049363873,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.069489315,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.089440159,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.109478846,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.129351993,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.149397656,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.16944524,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.189408629,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.20939413,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.229332687,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.249489393,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.269279369,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.28935937,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.309432458,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.329625965,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.349472455,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.369365922,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.389412321,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.409415584,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 9199.429542369,
+      "linear_x": 0.05
+    }
+  ],
+  "stop_requested_at": 9199.44957328,
+  "mapper": {
+    "mode": "explicit-operator-single-pulse",
+    "state": "FORWARD",
+    "reason": "",
+    "device_failed": false,
+    "linear_request": 0.05
+  },
+  "bridge": "DISARMED: Explicit stop request",
+  "feedback": {
+    "time_ms": 9177326.0,
+    "token": 3509385721,
+    "session": 0,
+    "sequence": 0,
+    "state": 4.0,
+    "mode": 0.0,
+    "fault": 0.0,
+    "left_ticks": 57,
+    "right_ticks": 42,
+    "left_rad_s": 0.0,
+    "right_rad_s": 0.0,
+    "left_target": 0.0,
+    "right_target": 0.0,
+    "left_pwm": 0.0,
+    "right_pwm": 0.0,
+    "yaw_deg": 61.8387,
+    "rate_rad_s": 0.00101,
+    "heading_fresh": 1.0,
+    "command_age_ms": 0.0
+  },
+  "status": {
+    "time_ms": 9177180.0,
+    "token": 3509385721,
+    "state": 4.0,
+    "fault": 0.0,
+    "calibrated": 1.0,
+    "healthy": 1.0,
+    "session": 0,
+    "rejected": 0.0,
+    "max_service_ms": 32.0,
+    "max_sample_ms": 40.0,
+    "reset_bits": 0.0,
+    "first_fault": 17.0,
+    "detail": 3.0,
+    "previous_state": 2.0,
+    "fault_ms": 3317574.0,
+    "fault_session": 0.0,
+    "fault_sequence": 0.0,
+    "watchdog_ms": 2796.0,
+    "fault_left_target": 0.0,
+    "fault_right_target": 0.0,
+    "fault_left_ticks": -1.0,
+    "fault_right_ticks": -17.0,
+    "fault_left_speed": 0.0,
+    "fault_right_speed": 0.0,
+    "fault_left_pwm": 0.0,
+    "fault_right_pwm": 0.0,
+    "command_age_ms": 0.0,
+    "sensor_age_ms": 1.0,
+    "sample_interval_ms": 20.0,
+    "ax": -0.50757,
+    "ay": -10.68652,
+    "az": 9.34098,
+    "gx": 0.01825,
+    "gy": 0.07181,
+    "gz": 0.07128
+  },
+  "events_file": "/home/nvidia/AMR/results/setup/powered-onesecond-events-20261212-165951.jsonl",
+  "result_file": "/home/nvidia/AMR/results/setup/powered-onesecond-result-20261212-165951.json",
+  "children_stopped": true,
+  "passed_command_and_stop_check": true,
+  "pwm_nonzero_observed": true,
+  "encoder_delta": {
+    "left_ticks": 27,
+    "right_ticks": 27
+  },
+  "physical_stopping_time_qualified": false
+}

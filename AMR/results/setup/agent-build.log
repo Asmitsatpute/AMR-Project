@@ -1,0 +1,79 @@
+Cloning into 'src/micro-ROS-Agent'...
+HEAD is now at 7c93232 Revert "Fix 'microxrcedds_agent' name and dependency (backport #279) (#281)" (#284)
+Cloning into 'src/micro_ros_msgs'...
+HEAD is now at b1ef852 Update maintainers (#20) (#23)
+Starting >>> micro_ros_msgs
+--- stderr: micro_ros_msgs
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    UAGENT_BUILD_EXECUTABLE
+    UAGENT_P2P_PROFILE
+
+
+---
+Finished <<< micro_ros_msgs [34.1s]
+Starting >>> micro_ros_setup
+--- stderr: micro_ros_setup
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    UAGENT_BUILD_EXECUTABLE
+    UAGENT_P2P_PROFILE
+
+
+---
+Finished <<< micro_ros_setup [3.28s]
+Starting >>> micro_ros_agent
+--- stderr: micro_ros_agent
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    BUILD_TESTING
+    UAGENT_BUILD_EXECUTABLE
+    UAGENT_P2P_PROFILE
+
+
+Cloning into 'xrceagent'...
+HEAD is now at 7362281 Release v2.4.3
+Cloning into 'spdlog'...
+HEAD is now at eb322062 Bump version to 1.9.2
+---
+Finished <<< micro_ros_agent [5min 47s]
+
+Summary: 3 packages finished [6min 25s]
+  3 packages had stderr output: micro_ros_agent micro_ros_msgs micro_ros_setup
+install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent: ELF 64-bit LSB pie executable, ARM aarch64, version 1 (GNU/Linux), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=46075c23aef60e1efe3060edf192c634b1944425, for GNU/Linux 3.7.0, not stripped
+	linux-vdso.so.1 (0x0000ffff88b8f000)
+	librmw_fastrtps_shared_cpp.so => /opt/ros/jazzy/lib/librmw_fastrtps_shared_cpp.so (0x0000ffff88a40000)
+	libmicro_ros_msgs__rosidl_typesupport_cpp.so => /home/nvidia/AMR/micro_ros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_typesupport_cpp.so (0x0000ffff88a10000)
+	libmicroxrcedds_agent.so.2.4 => /home/nvidia/AMR/micro_ros_ws/install/micro_ros_agent/lib/libmicroxrcedds_agent.so.2.4 (0x0000ffff88740000)
+	libfastrtps.so.2.14 => /opt/ros/jazzy/lib/libfastrtps.so.2.14 (0x0000ffff87e10000)
+	librmw_dds_common.so => /opt/ros/jazzy/lib/librmw_dds_common.so (0x0000ffff87dd0000)
+	librmw_dds_common__rosidl_typesupport_cpp.so => /opt/ros/jazzy/lib/librmw_dds_common__rosidl_typesupport_cpp.so (0x0000ffff87da0000)
+	librmw.so => /opt/ros/jazzy/lib/librmw.so (0x0000ffff87d70000)
+	librosidl_runtime_c.so => /opt/ros/jazzy/lib/librosidl_runtime_c.so (0x0000ffff87d30000)
+	librcutils.so => /opt/ros/jazzy/lib/librcutils.so (0x0000ffff87cf0000)
+	libfastcdr.so.2 => /opt/ros/jazzy/lib/libfastcdr.so.2 (0x0000ffff87cb0000)
+	libstdc++.so.6 => /lib/aarch64-linux-gnu/libstdc++.so.6 (0x0000ffff87a00000)
+	libgcc_s.so.1 => /lib/aarch64-linux-gnu/libgcc_s.so.1 (0x0000ffff879c0000)
+	libc.so.6 => /lib/aarch64-linux-gnu/libc.so.6 (0x0000ffff87800000)
+	/lib/ld-linux-aarch64.so.1 (0x0000ffff88b40000)
+	librosidl_typesupport_introspection_cpp.so => /opt/ros/jazzy/lib/librosidl_typesupport_introspection_cpp.so (0x0000ffff877d0000)
+	libtracetools.so => /opt/ros/jazzy/lib/libtracetools.so (0x0000ffff87790000)
+	librosidl_typesupport_introspection_c.so => /opt/ros/jazzy/lib/librosidl_typesupport_introspection_c.so (0x0000ffff87760000)
+	libmicro_ros_msgs__rosidl_generator_c.so => /home/nvidia/AMR/micro_ros_ws/install/micro_ros_msgs/lib/libmicro_ros_msgs__rosidl_generator_c.so (0x0000ffff87730000)
+	librosidl_typesupport_cpp.so => /opt/ros/jazzy/lib/librosidl_typesupport_cpp.so (0x0000ffff87700000)
+	libtinyxml2.so.10 => /lib/aarch64-linux-gnu/libtinyxml2.so.10 (0x0000ffff876c0000)
+	libssl.so.3 => /lib/aarch64-linux-gnu/libssl.so.3 (0x0000ffff875f0000)
+	libcrypto.so.3 => /lib/aarch64-linux-gnu/libcrypto.so.3 (0x0000ffff87160000)
+	libm.so.6 => /lib/aarch64-linux-gnu/libm.so.6 (0x0000ffff870b0000)
+	librmw_dds_common__rosidl_generator_c.so => /opt/ros/jazzy/lib/librmw_dds_common__rosidl_generator_c.so (0x0000ffff87080000)
+	liblttng-ust.so.1 => /lib/aarch64-linux-gnu/liblttng-ust.so.1 (0x0000ffff86fe0000)
+	librcpputils.so => /opt/ros/jazzy/lib/librcpputils.so (0x0000ffff86fb0000)
+	libnuma.so.1 => /lib/aarch64-linux-gnu/libnuma.so.1 (0x0000ffff86f80000)
+	liblttng-ust-common.so.1 => /lib/aarch64-linux-gnu/liblttng-ust-common.so.1 (0x0000ffff86f50000)
+	liblttng-ust-tracepoint.so.1 => /lib/aarch64-linux-gnu/liblttng-ust-tracepoint.so.1 (0x0000ffff86f10000)
+src/micro-ROS-Agent 7c932329ad5591ef23942ef1962534258c16b000
+src/micro_ros_msgs b1ef85201e5545d3e07b73f4628bb15836062573
+src/micro_ros_setup b8830062d221a8b4cb5ad470b47abafdf7a9496f

@@ -1,0 +1,48 @@
+[INFO] [launch]: All log files can be found below /home/nvidia/.ros/log/2026-12-14-11-21-32-395211-nvidia-13414
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [bridge-1]: process started with pid [13431]
+[INFO] [ekf_node-2]: process started with pid [13432]
+[INFO] [rplidar_composition-3]: process started with pid [13433]
+[INFO] [static_transform_publisher-4]: process started with pid [13434]
+[INFO] [static_transform_publisher-5]: process started with pid [13435]
+[INFO] [async_slam_toolbox_node-6]: process started with pid [13436]
+[rplidar_composition-3] [INFO] [1797227493.091714048] [rplidar_node]: RPLIDAR running on ROS 2 package rplidar_ros. SDK Version: '1.12.0'
+[static_transform_publisher-4] [INFO] [1797227493.098589849] [imu_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-4] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-4] from 'base_link' to 'imu_link'
+[static_transform_publisher-5] [INFO] [1797227493.167897508] [laser_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.122500', '0.000000', '0.245000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'laser_link'
+[async_slam_toolbox_node-6] [INFO] [1797227493.262787448] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-6] [INFO] [1797227493.283250814] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[async_slam_toolbox_node-6] [INFO] [1797227493.345263203] [slam_toolbox]: Activating
+[rplidar_composition-3] [INFO] [1797227495.615926704] [rplidar_node]: RPLIDAR S/N: 85AEFA89C7E19EC8BCE499F00E795670
+[rplidar_composition-3] [INFO] [1797227495.616374526] [rplidar_node]: Firmware Ver: 1.29
+[rplidar_composition-3] [INFO] [1797227495.616411455] [rplidar_node]: Hardware Rev: 7
+[rplidar_composition-3] [INFO] [1797227495.618346044] [rplidar_node]: RPLidar health status : '0'
+[rplidar_composition-3] [INFO] [1797227495.618591140] [rplidar_node]: Start
+[rplidar_composition-3] [INFO] [1797227496.165663635] [rplidar_node]: current scan mode: Sensitivity, max_distance: 12.0 m, Point number: 7.9K , angle_compensate: 2, flip_x_axis 0
+[async_slam_toolbox_node-6] Registering sensor: [Custom Described Lidar]
+[bridge-1] Traceback (most recent call last):
+[bridge-1]   File "/home/nvidia/amr_jazzy_ws/install/amr_serial/lib/amr_serial/bridge", line 128, in <module>
+[bridge-1]     main()
+[bridge-1]   File "/home/nvidia/amr_jazzy_ws/install/amr_serial/lib/amr_serial/bridge", line 118, in main
+[bridge-1]     rclpy.spin(node)
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[bridge-1]     executor.spin_once()
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[bridge-1]     self._spin_once_impl(timeout_sec)
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[bridge-1]     handler, entity, node = self.wait_for_ready_callbacks(
+[bridge-1]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[bridge-1]     return next(self._cb_iter)
+[bridge-1]            ^^^^^^^^^^^^^^^^^^^
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+[bridge-1]     raise ExternalShutdownException()
+[bridge-1] rclpy.executors.ExternalShutdownException
+[async_slam_toolbox_node-6] [INFO] [1797227977.903552769] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797227977.767 for reason 'discarding message because the queue is full'
+[ERROR] [bridge-1]: process has died [pid 13431, exit code 1, cmd '/home/nvidia/amr_jazzy_ws/install/amr_serial/lib/amr_serial/bridge --ros-args --params-file /home/nvidia/amr_jazzy_ws/gyro.yaml -r odom:=wheel/odom -r cmd_vel:=/unused_test_input'].

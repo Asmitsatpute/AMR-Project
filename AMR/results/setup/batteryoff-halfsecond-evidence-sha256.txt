@@ -1,0 +1,5 @@
+4fd93f2451ea93572a5c6244ccb03bd9cba24c19eae2493b6e9a0f9a182e09c2  /home/nvidia/AMR/results/setup/batteryoff-halfsecond-validation-latest.json
+21b6d7004e326b48df2e95b0368cedf7c43026a2a72f3bae3a29b273b5a55358  /home/nvidia/AMR/results/setup/batteryoff-halfsecond-result-20261212-165328.json
+5220b665ce1f9452fb1fca06e6f4621ebae10ed24d19ed8643670229880dec8b  /home/nvidia/AMR/results/setup/batteryoff-halfsecond-events-20261212-165328.jsonl
+e44e8879ce7b125556ecf32d26e7569e332f73cb0fa36c0fd4af71dc998dc55f  /home/nvidia/AMR/results/setup/batteryoff_halfsecond_check.py
+0a210c60683f601889624baef709dda6a03773bf800b964ca653013551c644ef  /home/nvidia/AMR/results/setup/direct_forward_halfsecond_input.py

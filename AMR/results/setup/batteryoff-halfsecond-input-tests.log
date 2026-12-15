@@ -1,0 +1,10 @@
+test_arm_timeout_and_no_retry (__main__.self_test.<locals>.Tests.test_arm_timeout_and_no_retry) ... ok
+test_no_idle_session_never_arms (__main__.self_test.<locals>.Tests.test_no_idle_session_never_arms) ... ok
+test_no_motion_before_status_or_arm (__main__.self_test.<locals>.Tests.test_no_motion_before_status_or_arm) ... ok
+test_one_forward_pulse_and_no_repeat (__main__.self_test.<locals>.Tests.test_one_forward_pulse_and_no_repeat) ... ok
+test_rejection_and_session_change_stop (__main__.self_test.<locals>.Tests.test_rejection_and_session_change_stop) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.001s
+
+OK

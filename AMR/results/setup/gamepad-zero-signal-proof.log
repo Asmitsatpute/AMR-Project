@@ -1,0 +1,3 @@
+nohup_parent_SIGINT 1
+original_child_SIGINT 1
+restored_child_SIGINT <built-in function default_int_handler>

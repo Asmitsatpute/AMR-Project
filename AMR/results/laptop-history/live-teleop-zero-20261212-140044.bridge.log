@@ -1,0 +1,10 @@
+[INFO] [1797064245.238283974] [amr_teleop_bridge]: WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup
+[INFO] [1797064245.832874112] [amr_teleop_bridge]: IDLE: session owned; no arming or motor command sent
+[INFO] [1797064245.878684918] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797064246.088215710] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797064246.382639684] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797064246.882558665] [amr_teleop_bridge]: DISARMED: Teleop input stale; last target will not be replayed
+[INFO] [1797064247.255152386] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797064247.465503734] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797064248.273054989] [amr_teleop_bridge]: DISARMED: Telemetry stale; MCU watchdog remains backup
+Teleop log: /home/llawliet/Arduino/AmrRosBase/results/teleop-20261212-140049.json

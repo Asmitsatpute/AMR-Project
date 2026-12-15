@@ -1,0 +1,42 @@
+[INFO] [launch]: All log files can be found below /home/nvidia/.ros/log/2026-12-14-12-22-19-497558-nvidia-8255
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [bridge-1]: process started with pid [8332]
+[INFO] [ekf_node-2]: process started with pid [8333]
+[INFO] [rplidar_composition-3]: process started with pid [8334]
+[INFO] [static_transform_publisher-4]: process started with pid [8335]
+[INFO] [static_transform_publisher-5]: process started with pid [8336]
+[INFO] [async_slam_toolbox_node-6]: process started with pid [8337]
+[rplidar_composition-3] [INFO] [1797231141.302433050] [rplidar_node]: RPLIDAR running on ROS 2 package rplidar_ros. SDK Version: '1.12.0'
+[static_transform_publisher-5] [INFO] [1797231141.332355306] [laser_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.122500', '0.000000', '0.245000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'laser_link'
+[static_transform_publisher-4] [INFO] [1797231141.332355274] [imu_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-4] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-4] from 'base_link' to 'imu_link'
+[rplidar_composition-3] [INFO] [1797231143.825154563] [rplidar_node]: RPLIDAR S/N: 85AEFA89C7E19EC8BCE499F00E795670
+[rplidar_composition-3] [INFO] [1797231143.825342950] [rplidar_node]: Firmware Ver: 1.29
+[rplidar_composition-3] [INFO] [1797231143.825364615] [rplidar_node]: Hardware Rev: 7
+[rplidar_composition-3] [INFO] [1797231143.826813763] [rplidar_node]: RPLidar health status : '0'
+[rplidar_composition-3] [INFO] [1797231143.826937542] [rplidar_node]: Start
+[rplidar_composition-3] [INFO] [1797231144.369942495] [rplidar_node]: current scan mode: Sensitivity, max_distance: 12.0 m, Point number: 7.9K , angle_compensate: 2, flip_x_axis 0
+[async_slam_toolbox_node-6] [INFO] [1797231144.717950708] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-6] [INFO] [1797231145.296019560] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[async_slam_toolbox_node-6] [INFO] [1797231145.393565609] [slam_toolbox]: Activating
+[async_slam_toolbox_node-6] Registering sensor: [Custom Described Lidar]
+[async_slam_toolbox_node-6] [ERROR] [1797231625.028608138] [slam_toolbox]: Failed to write file: Exception output stream error
+[rplidar_composition-3] [INFO] [1797231625.446627973] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-5] [INFO] [1797231625.446601381] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ekf_node-2] [INFO] [1797231625.446617157] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-4] [INFO] [1797231625.450050503] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[async_slam_toolbox_node-6] [INFO] [1797231625.451249823] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[async_slam_toolbox_node-6] Save To File {'data': '/home/nvidia/amr_jazzy_ws/maps/room2'}.posegraph 
+[async_slam_toolbox_node-6] Unregistering sensor: Custom Described Lidar
+[INFO] [static_transform_publisher-4]: process has finished cleanly [pid 8335]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 8336]
+[INFO] [ekf_node-2]: process has finished cleanly [pid 8333]
+[INFO] [async_slam_toolbox_node-6]: process has finished cleanly [pid 8337]
+[INFO] [bridge-1]: process has finished cleanly [pid 8332]
+[INFO] [rplidar_composition-3]: process has finished cleanly [pid 8334]

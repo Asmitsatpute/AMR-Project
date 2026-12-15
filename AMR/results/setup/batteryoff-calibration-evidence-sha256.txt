@@ -1,0 +1,4 @@
+3c5ad0c00b3db078dc1db31024c759bcbbe946f4aa8cb1ea9f0fa1471afd1f2e  /home/nvidia/AMR/results/setup/batteryoff-calibration-latest.json
+31d38ceadb31d50a4bb2cb5df93a4dbccb5f746150f6f763cf8e9347961c782b  /home/nvidia/AMR/results/setup/batteryoff-clear-20261212-103400.json
+f64462fbfd38dd138edcc65e9a07d1dbd799907b4b968cfe9e95bf97ad6450ea  /home/nvidia/AMR/results/setup/batteryoff-calibration-20261212-103400.json
+c03e9ca97d0e41ed4bc97b479baf840a98fbc1d472c24b42bd7e182b176f5bba  /home/nvidia/AMR/results/setup/batteryoff-post-calibration-20261212-103400.json

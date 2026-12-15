@@ -1,0 +1,19 @@
+{
+  "log": "/home/nvidia/AMR/results/setup/gamepad-operator-clockfix-20261212-095814.log",
+  "status_changes": 18,
+  "max_live_control_events": 11,
+  "device_failed": false,
+  "left_x_range": [
+    0.0,
+    0.0
+  ],
+  "left_y_range": [
+    0.0,
+    0.0
+  ],
+  "buttons_seen_pressed": [
+    0,
+    2,
+    4
+  ]
+}

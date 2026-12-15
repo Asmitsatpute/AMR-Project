@@ -1,0 +1,15 @@
+{
+  "operator_approved": true,
+  "battery_connected_confirmed": true,
+  "raised_wheels_secured_clear_disconnect_ready_confirmed": true,
+  "powered_idle_passed": true,
+  "max_requested_linear_m_s": 0.05,
+  "host_command_window_s": 0.5,
+  "attempt_started": true,
+  "automatic_retry_allowed": false,
+  "created_utc": "2026-12-12T11:25:44Z",
+  "precheck": "powered-halfsecond-precheck-20261212-112539.json",
+  "guard_sha256": "5a19ffabc099c5a5b0a58d85f24a38d29c4b5f2a13fc84d0dac1751927d5e9a7",
+  "attempt_completed": true,
+  "evidence": "powered-halfsecond-validation-latest.json"
+}

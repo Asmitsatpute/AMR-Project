@@ -1,0 +1,5 @@
+usage: forward_pulse_check.py [-h] [--self-test]
+                              [--operator-approved-powered-test]
+                              [--secured-wheels-confirmed]
+                              [--battery-connected-confirmed]
+forward_pulse_check.py: error: Live test blocked: explicit powered-test, secured-wheels and battery-connected confirmations required

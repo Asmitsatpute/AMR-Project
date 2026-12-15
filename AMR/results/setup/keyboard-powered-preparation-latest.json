@@ -1,0 +1,9 @@
+{
+  "battery_connected_confirmed": true,
+  "powered_idle_passed": true,
+  "keyboard_neutral_passed": true,
+  "keyboard_publishers": 1,
+  "precheck": "keyboard-powered-precheck-20261212-114749.json",
+  "operator_approved_supervised_raised_wheel_keyboard_test": true,
+  "existing_safeguards_retained": true
+}

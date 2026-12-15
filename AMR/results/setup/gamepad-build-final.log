@@ -1,0 +1,6 @@
+Starting >>> amr_base_ros
+Finished <<< amr_base_ros [4.77s]
+Starting >>> amr_gamepad_teleop
+Finished <<< amr_gamepad_teleop [4.79s]
+
+Summary: 2 packages finished [10.2s]

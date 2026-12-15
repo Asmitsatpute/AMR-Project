@@ -1,0 +1,3 @@
+State=FAULT fault=ENCODER_MISSING calibrated=1 healthy=1
+Fault cleared; outputs remain disabled. Calibration may still be required.
+Log: /home/nvidia/AMR/results/setup/encoder-inspected-clear-20261212-120914.json

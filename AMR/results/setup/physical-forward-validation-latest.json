@@ -1,0 +1,41 @@
+{
+  "operator_requested_direct_physical_test": true,
+  "one_approved_attempt_completed": true,
+  "command_and_stop_path_passed": true,
+  "physical_movement_demonstrated": false,
+  "physical_test_inconclusive": true,
+  "max_requested_linear_m_s": 0.05,
+  "host_forwarded_request_span_ms": 199.49763499971596,
+  "host_stop_request_after_first_forward_ms": 204.44061899979715,
+  "observed_WHEELS_to_STOP_ms": 75.181115000305,
+  "WHEELS_commands": [
+    "V1 3509385716 534350219 6 WHEELS 0 1 1"
+  ],
+  "max_observed_pwm": {
+    "left": 0.0,
+    "right": 0.0
+  },
+  "encoder_delta": {
+    "left_ticks": 0,
+    "right_ticks": 0
+  },
+  "max_feedback_receive_gap_ms": 76.999951000289,
+  "recorded_states": [
+    4,
+    5,
+    6
+  ],
+  "firmware_control_period_ms": 200,
+  "interpretation": "One WHEELS request was received and acknowledged ACTIVE, followed shortly by STOP. The observed command-to-STOP interval is shorter than one 200 ms controller period; the request window cannot guarantee an output update. No PWM or encoder change was observed in sampled telemetry. This does not prove zero electrical output between telemetry samples or establish an independent physical stopping time.",
+  "final_state": "DISARMED",
+  "final_fault": "NONE",
+  "final_session": 0,
+  "all_test_children_stopped": true,
+  "no_automatic_retry": true,
+  "battery_last_confirmed": "connected; disconnection requested, not yet confirmed",
+  "evidence": {
+    "result": "/home/nvidia/AMR/results/setup/physical-forward-result-20261212-164038.json",
+    "events": "/home/nvidia/AMR/results/setup/physical-forward-events-20261212-164038.jsonl"
+  },
+  "next_gate": "Obtain fresh motor-battery-disconnected confirmation. Any longer pulse (for example a 0.5 s command window at the same 0.05 m/s request cap) requires separate explicit approval; no gains, PWM bounds or safety thresholds changed."
+}

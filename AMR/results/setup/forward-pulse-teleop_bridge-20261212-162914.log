@@ -1,0 +1,75 @@
+[INFO] [1797073158.057981934] [amr_teleop_bridge]: WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup
+[INFO] [1797073160.776872905] [amr_teleop_bridge]: IDLE: session owned; no arming or motor command sent
+[INFO] [1797073217.429604321] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797073217.578840836] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797073217.776425184] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797073221.829507131] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797073257.778900174] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797073257.928100379] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797073258.076314090] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797073262.129018287] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797073374.379878816] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797073374.529451232] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797073374.776281777] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797073378.828810362] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797073410.679760185] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797073410.829186535] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797073411.076276583] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797073415.128934285] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797073432.629108252] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797073432.779540031] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797073432.926346522] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797073433.128425042] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797073439.379325483] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797073439.528722189] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797073439.826559063] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797073443.878978484] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797073463.179234402] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797073463.328559066] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797073463.476233475] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797073464.329298903] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797073471.679166207] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797073471.828515605] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797073472.127087005] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797073476.179573640] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797073482.878921449] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797073482.979294838] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797073483.226730837] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797073487.278614473] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797073500.428803435] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797073500.578021459] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797073500.726200959] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797073501.128455546] [amr_teleop_bridge]: DISARMED: Explicit stop request
+Teleop log: /home/nvidia/AMR/results/setup/forward-pulse-bridge-20261212-162914.json
+Traceback (most recent call last):
+  File "/home/nvidia/AMR/ros2_ws/install/amr_base_ros/lib/amr_base_ros/teleop_bridge", line 33, in <module>
+    sys.exit(load_entry_point('amr-base-ros==0.1.0', 'console_scripts', 'teleop_bridge')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nvidia/AMR/ros2_ws/install/amr_base_ros/lib/python3.12/site-packages/amr_base_ros/entrypoints.py", line 21, in teleop_bridge
+    _run('teleop_bridge')
+  File "/home/nvidia/AMR/ros2_ws/install/amr_base_ros/lib/python3.12/site-packages/amr_base_ros/entrypoints.py", line 15, in _run
+    runpy.run_path(str(tools / (name + '.py')), run_name='__main__')
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/nvidia/AMR/ros2_ws/install/amr_base_ros/share/amr_base_ros/tools/teleop_bridge.py", line 277, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/home/nvidia/AMR/ros2_ws/install/amr_base_ros/share/amr_base_ros/tools/teleop_bridge.py", line 264, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+    raise handler.exception()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+    call_coroutine = take_from_wait_list(entity)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+    msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)

@@ -1,0 +1,5 @@
+Arguments (pass arguments as '<name>:=<value>'):
+
+    'duration':
+        Monitor duration in seconds; zero runs until Ctrl+C
+        (default: '0.0')

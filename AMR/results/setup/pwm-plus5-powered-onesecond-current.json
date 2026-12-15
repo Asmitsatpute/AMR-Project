@@ -1,0 +1,288 @@
+{
+  "elapsed_s": 9.87,
+  "phase": "STOPPING",
+  "started": 11979.3598301,
+  "deadline": 11980.3598301,
+  "reason": "1000 ms command window complete",
+  "failures": [],
+  "policy_failure": "",
+  "forwarded_requests": [
+    {
+      "monotonic": 11979.3598301,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.379822133,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.400298337,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.419832694,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.440441574,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.459834583,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.479812727,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.501202716,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.519788728,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.539753112,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.560396585,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.57979001,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.599961631,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.620380778,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.639871038,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.659866623,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.679845215,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.69995677,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.720075718,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.739831808,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.759824417,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.779853474,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.801031553,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.820317519,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.839797507,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.859846437,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.879870278,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.899854214,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.920314739,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.940948963,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.959912266,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.979863369,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11979.99989233,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.019877707,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.039826698,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.059848011,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.079810987,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.100968745,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.120271448,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.139809421,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.159840846,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.179784589,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.199971347,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.219940371,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.239825008,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.259828849,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.279822418,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.299846035,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.319825107,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 11980.339818804,
+      "linear_x": 0.05
+    }
+  ],
+  "stop_requested_at": 11980.359957528,
+  "mapper": {
+    "mode": "explicit-operator-single-pulse",
+    "state": "FORWARD",
+    "reason": "",
+    "device_failed": false,
+    "linear_request": 0.05
+  },
+  "bridge": "DISARMED: Explicit stop request",
+  "feedback": {
+    "time_ms": 212723.0,
+    "token": 1782521702,
+    "session": 0,
+    "sequence": 0,
+    "state": 4.0,
+    "mode": 0.0,
+    "fault": 0.0,
+    "left_ticks": 31,
+    "right_ticks": 30,
+    "left_rad_s": 0.0,
+    "right_rad_s": 0.0,
+    "left_target": 0.0,
+    "right_target": 0.0,
+    "left_pwm": 0.0,
+    "right_pwm": 0.0,
+    "yaw_deg": 1.6099,
+    "rate_rad_s": 0.0004,
+    "heading_fresh": 1.0,
+    "command_age_ms": 0.0
+  },
+  "status": {
+    "time_ms": 212597.0,
+    "token": 1782521702,
+    "state": 4.0,
+    "fault": 0.0,
+    "calibrated": 1.0,
+    "healthy": 1.0,
+    "session": 0,
+    "rejected": 0.0,
+    "max_service_ms": 32.0,
+    "max_sample_ms": 46.0,
+    "reset_bits": 4.0,
+    "first_fault": 0.0,
+    "detail": 0.0,
+    "previous_state": 0.0,
+    "fault_ms": 0.0,
+    "fault_session": 0.0,
+    "fault_sequence": 0.0,
+    "watchdog_ms": 2796.0,
+    "fault_left_target": 0.0,
+    "fault_right_target": 0.0,
+    "fault_left_ticks": 0.0,
+    "fault_right_ticks": 0.0,
+    "fault_left_speed": 0.0,
+    "fault_right_speed": 0.0,
+    "fault_left_pwm": 0.0,
+    "fault_right_pwm": 0.0,
+    "command_age_ms": 0.0,
+    "sensor_age_ms": 0.0,
+    "sample_interval_ms": 0.0,
+    "ax": 0.0,
+    "ay": 0.0,
+    "az": 0.0,
+    "gx": 0.0,
+    "gy": 0.0,
+    "gz": 0.0
+  },
+  "events_file": "/home/nvidia/AMR/results/setup/powered-onesecond-events-20261212-174614.jsonl",
+  "result_file": "/home/nvidia/AMR/results/setup/powered-onesecond-result-20261212-174614.json",
+  "children_stopped": true,
+  "passed_command_and_stop_check": true,
+  "pwm_nonzero_observed": true,
+  "encoder_delta": {
+    "left_ticks": 31,
+    "right_ticks": 30
+  },
+  "physical_stopping_time_qualified": false
+}

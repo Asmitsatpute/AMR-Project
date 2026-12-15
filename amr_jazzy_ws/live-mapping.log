@@ -1,0 +1,80 @@
+[INFO] [launch]: All log files can be found below /home/nvidia/.ros/log/2026-12-14-11-08-48-415179-nvidia-13076
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [bridge-1]: process started with pid [13092]
+[INFO] [ekf_node-2]: process started with pid [13093]
+[INFO] [rplidar_composition-3]: process started with pid [13094]
+[INFO] [static_transform_publisher-4]: process started with pid [13095]
+[INFO] [static_transform_publisher-5]: process started with pid [13096]
+[INFO] [async_slam_toolbox_node-6]: process started with pid [13097]
+[rplidar_composition-3] [INFO] [1797226729.129681006] [rplidar_node]: RPLIDAR running on ROS 2 package rplidar_ros. SDK Version: '1.12.0'
+[static_transform_publisher-4] [INFO] [1797226729.141735801] [imu_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-4] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-4] from 'base_link' to 'imu_link'
+[static_transform_publisher-5] [INFO] [1797226729.177413639] [laser_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.122500', '0.000000', '0.245000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'laser_link'
+[async_slam_toolbox_node-6] [INFO] [1797226729.295621977] [slam_toolbox]: Configuring
+[async_slam_toolbox_node-6] [INFO] [1797226729.311233142] [slam_toolbox]: Using solver plugin solver_plugins::CeresSolver
+[INFO] [launch.user]: [LifecycleLaunch] Slamtoolbox node is activating.
+[async_slam_toolbox_node-6] [INFO] [1797226729.364154307] [slam_toolbox]: Activating
+[rplidar_composition-3] [INFO] [1797226731.649336753] [rplidar_node]: RPLIDAR S/N: 85AEFA89C7E19EC8BCE499F00E795670
+[rplidar_composition-3] [INFO] [1797226731.649828933] [rplidar_node]: Firmware Ver: 1.29
+[rplidar_composition-3] [INFO] [1797226731.649867751] [rplidar_node]: Hardware Rev: 7
+[rplidar_composition-3] [INFO] [1797226731.651789109] [rplidar_node]: RPLidar health status : '0'
+[rplidar_composition-3] [INFO] [1797226731.651868952] [rplidar_node]: Start
+[rplidar_composition-3] [INFO] [1797226732.195321086] [rplidar_node]: current scan mode: Sensitivity, max_distance: 12.0 m, Point number: 7.9K , angle_compensate: 2, flip_x_axis 0
+[async_slam_toolbox_node-6] Registering sensor: [Custom Described Lidar]
+[async_slam_toolbox_node-6] [INFO] [1797226955.364722361] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226955.241 for reason 'discarding message because the queue is full'
+[bridge-1] Traceback (most recent call last):
+[bridge-1]   File "/home/nvidia/amr_jazzy_ws/install/amr_serial/lib/amr_serial/bridge", line 128, in <module>
+[bridge-1]     main()
+[bridge-1]   File "/home/nvidia/amr_jazzy_ws/install/amr_serial/lib/amr_serial/bridge", line 118, in main
+[bridge-1]     rclpy.spin(node)
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[bridge-1]     executor.spin_once()
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[bridge-1]     self._spin_once_impl(timeout_sec)
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[bridge-1]     handler, entity, node = self.wait_for_ready_callbacks(
+[bridge-1]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[bridge-1]     return next(self._cb_iter)
+[bridge-1]            ^^^^^^^^^^^^^^^^^^^
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+[bridge-1]     raise ExternalShutdownException()
+[bridge-1] rclpy.executors.ExternalShutdownException
+[ERROR] [bridge-1]: process has died [pid 13092, exit code 1, cmd '/home/nvidia/amr_jazzy_ws/install/amr_serial/lib/amr_serial/bridge --ros-args --params-file /home/nvidia/amr_jazzy_ws/gyro.yaml -r odom:=wheel/odom -r cmd_vel:=/unused_test_input'].
+[async_slam_toolbox_node-6] [INFO] [1797226958.090403587] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226957.955 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226960.681658717] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226960.546 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226963.408355026] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226963.273 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226965.999746477] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226965.864 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226968.714266849] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226968.591 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226971.440973334] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226971.305 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226974.032399789] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226973.909 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226976.758802213] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226976.623 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226979.350499870] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226979.215 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226982.077128748] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226981.941 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226984.670207400] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226984.533 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226987.382827857] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226987.260 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226990.109543378] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226989.986 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226992.701311242] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226992.578 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226995.428369147] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226995.304 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797226998.019061941] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797226997.896 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797227000.746296395] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797227000.610 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797227003.337167456] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797227003.201 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797227006.063995196] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797227005.928 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797227008.778453243] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797227008.655 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797227011.370462151] [slam_toolbox]: Message Filter dropping message: frame 'laser_link' at time 1797227011.246 for reason 'discarding message because the queue is full'
+[async_slam_toolbox_node-6] [INFO] [1797227485.979593714] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[rplidar_composition-3] [INFO] [1797227485.979606258] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[ekf_node-2] [INFO] [1797227485.979548624] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-4] [INFO] [1797227485.979686677] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[static_transform_publisher-5] [INFO] [1797227485.981301127] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[async_slam_toolbox_node-6] Unregistering sensor: Custom Described Lidar
+[INFO] [static_transform_publisher-4]: process has finished cleanly [pid 13095]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 13096]
+[INFO] [ekf_node-2]: process has finished cleanly [pid 13093]
+[INFO] [async_slam_toolbox_node-6]: process has finished cleanly [pid 13097]
+[INFO] [rplidar_composition-3]: process has finished cleanly [pid 13094]

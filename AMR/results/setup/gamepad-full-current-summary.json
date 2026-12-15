@@ -1,0 +1,94 @@
+{
+  "read_only": true,
+  "running": false,
+  "complete": true,
+  "elapsed_s": 90.5,
+  "live_events": 7391,
+  "axis_ranges_raw": [
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ],
+    [
+      -32767,
+      32767
+    ]
+  ],
+  "button_values": [
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "missing_full_range_axes": [],
+  "missing_press_release_buttons": [],
+  "events_file": "/home/nvidia/AMR/results/setup/gamepad-full-events-20261212-155547.jsonl",
+  "previous_events_files": [
+    "/home/nvidia/AMR/results/setup/gamepad-full-events-20261212-153838.jsonl"
+  ],
+  "error": null
+}

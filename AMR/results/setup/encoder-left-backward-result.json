@@ -1,0 +1,118 @@
+{
+  "operator_report": "backward-only manual left wheel rotation done",
+  "prior_left_ticks": 36,
+  "latest": {
+    "time_ms": 11317591.0,
+    "token": 3509385723,
+    "session": 0,
+    "sequence": 0,
+    "state": 7.0,
+    "mode": 0.0,
+    "fault": 7.0,
+    "left_ticks": 21,
+    "right_ticks": 72,
+    "left_rad_s": 0.0,
+    "right_rad_s": 0.0,
+    "left_target": 0.0,
+    "right_target": 0.0,
+    "left_pwm": 0.0,
+    "right_pwm": 0.0,
+    "yaw_deg": 148.0522,
+    "rate_rad_s": 8e-05,
+    "heading_fresh": 1.0,
+    "command_age_ms": 0.0
+  },
+  "recent_changes": [
+    {
+      "elapsed_s": 40.43,
+      "left_ticks": 36,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 63.75,
+      "left_ticks": 35,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 63.96,
+      "left_ticks": 34,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 64.01,
+      "left_ticks": 33,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 64.06,
+      "left_ticks": 32,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 64.12,
+      "left_ticks": 31,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 64.17,
+      "left_ticks": 30,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 64.25,
+      "left_ticks": 29,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 64.35,
+      "left_ticks": 28,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 64.45,
+      "left_ticks": 27,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 65.08,
+      "left_ticks": 26,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 65.13,
+      "left_ticks": 25,
+      "right_ticks": 75
+    },
+    {
+      "elapsed_s": 65.18,
+      "left_ticks": 24,
+      "right_ticks": 74
+    },
+    {
+      "elapsed_s": 65.26,
+      "left_ticks": 23,
+      "right_ticks": 73
+    },
+    {
+      "elapsed_s": 65.31,
+      "left_ticks": 23,
+      "right_ticks": 72
+    },
+    {
+      "elapsed_s": 65.36,
+      "left_ticks": 22,
+      "right_ticks": 72
+    },
+    {
+      "elapsed_s": 65.41,
+      "left_ticks": 21,
+      "right_ticks": 71
+    },
+    {
+      "elapsed_s": 65.51,
+      "left_ticks": 21,
+      "right_ticks": 72
+    }
+  ],
+  "source": "/home/nvidia/AMR/results/setup/encoder-passive-events-20261212-173424.jsonl"
+}

@@ -1,0 +1,5 @@
+[INFO] [1797069263.541108186] [amr_gamepad]: MONITOR ONLY: no cmd_vel, arm or stop publishers; no serial access
+[INFO] [1797069263.542457777] [amr_gamepad]: Device: Microsoft X-Box 360 pad; /dev/input/by-id/usb-D_Redgear_3E529650-joystick
+[INFO] [1797069263.595458011] [amr_gamepad]: {"mode": "monitor", "state": "LOCKED", "reason": "Move and center the stick; release A, B and LB first", "device_failed": false, "live_control_events": 0, "physical_age_s": null, "axes": [0.0, 0.0, -1.0, 0.0, 0.0, -1.0, 0.0, 0.0], "buttons": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}
+[ERROR] [1797069288.927174525] [amr_gamepad]: Queued/stale physical joystick event; restart required
+[INFO] [1797069289.045309881] [amr_gamepad]: {"mode": "monitor", "state": "LOCKED", "reason": "Queued/stale physical joystick event; restart required", "device_failed": true, "live_control_events": 0, "physical_age_s": null, "axes": [0.0, 0.0, -1.0, 0.0, 0.0, -1.0, 0.0, 0.0], "buttons": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]}

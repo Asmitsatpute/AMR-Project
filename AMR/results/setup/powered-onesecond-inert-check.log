@@ -1,0 +1,5 @@
+usage: powered_onesecond_check.py [-h] [--self-test]
+                                  [--operator-approved-powered-test]
+                                  [--secured-wheels-confirmed]
+                                  [--battery-connected-confirmed]
+powered_onesecond_check.py: error: Test blocked: explicit powered-test, secured-wheels and battery-connected confirmations required

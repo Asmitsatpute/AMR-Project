@@ -1,0 +1,10 @@
+{
+  "firmware/AmrRosBase/AmrRosBase.ino": "bda875a3704dfa3415edbbeab56a6d2d2ecd3c742bcd34c0af892b3cab798950",
+  "firmware/AmrRosBase/AngleControl.h": "0e21bf67c896f6f6cc8bd38e7e4a92796b2d0c8284a799380f739448072393b9",
+  "firmware/AmrRosBase/UnoR4PolledTx.h": "142a36560a96ac8acb480591a7eebbdbe22ed14b5eb432c1dacea63e891ee999",
+  "firmware/AmrRosBase/BoundedTx.h": "3da5121f842d00ae50ef553663dae0bc55414bf47a096ca9ab4f31397624aa63",
+  "firmware/AmrRosBase/Mpu6050.h": "d26c2d770112c757ec40ef9e0003d26bb84715483cf36ecb6249298f844f52ad",
+  "firmware/AmrRosBase/SpeedEstimator.h": "e262f21463c92b81e0ad34a58dc8609c0e0153b28b2d7f59d0ba327e6c82edd4",
+  "firmware/AmrRosBase/BaseProtocol.h": "764b443f6e990bd7374efa254378845ee4a41a3cd57dd12a8c4c52a0fc340874",
+  "firmware/AmrRosBase/BaseSafety.h": "37548ae6e2127fee5649d0f1c5ba6ee4e7829b37c41e19db7b79cc373685b92d"
+}

@@ -1,0 +1,9 @@
+log /home/nvidia/amr_velocity_ws/usb-idle-300s-1797242828.log
+preflight [b'R2', b'READY', b'0', b'0', b'0', b'0', b'0', b'0', b'0', b'0', b'1', b'1595735', b'-1197101', b'10737396', b'17054', b'64217', b'-4397', b'0', b'0', b'0', b'0', b'0', b'0', b'0']
+elapsed 60 frames 1198 writes 1200 bad 0 max gap ms 52.74
+elapsed 120 frames 2397 writes 2400 bad 0 max gap ms 52.74
+elapsed 180 frames 3595 writes 3600 bad 0 max gap ms 52.74
+elapsed 240 frames 4794 writes 4800 bad 0 max gap ms 52.74
+elapsed 300 frames 5993 writes 6000 bad 0 max gap ms 52.74
+duration 300.001s frames 5993 writes 6000 malformed 0 max_frame_gap 52.74ms gaps_over_75ms 0 max_write 3.21ms queued 0 distinct_gyro 40
+kernel events none

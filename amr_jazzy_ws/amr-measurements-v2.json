@@ -1,0 +1,28 @@
+{
+  "units": "mm",
+  "measurements": {
+    "A · Chassis length": 365,
+    "B · Chassis width": 250,
+    "C · Front edge → front axle": 85,
+    "D · Rear edge → front axle": 280,
+    "E · Rear edge → rear axle": 35,
+    "F · Right edge → LiDAR": 125,
+    "G · Outside width incl. wheels": 380,
+    "Scan height above floor": 245,
+    "LiDAR yaw (degrees)": 0
+  },
+  "drive_axle": null,
+  "mount": "Upright",
+  "closure_error_mm": 0,
+  "assumption": "LiDAR on front axle; C used for drawing; LiDAR end forward",
+  "wheelbase_using_C": 245,
+  "lidar_x_using_C": null,
+  "lidar_y": 0,
+  "deck_height": 200,
+  "total_height": 260,
+  "configured": {
+    "track": 325,
+    "drive_diameter": 100,
+    "ticks_per_rev": 96
+  }
+}

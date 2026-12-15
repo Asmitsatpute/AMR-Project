@@ -1,0 +1,18 @@
+{
+  "result": "/home/nvidia/AMR/results/setup/batteryoff-halfsecond-result-20261212-164543.json",
+  "operations": [
+    "HELLO",
+    "STOP",
+    "STOP",
+    "STOP",
+    "STOP",
+    "STOP",
+    "RELEASE",
+    "STOP",
+    "STOP",
+    "STOP",
+    "STOP"
+  ],
+  "no_arm_or_motion": true,
+  "final_disarmed_unowned": true
+}

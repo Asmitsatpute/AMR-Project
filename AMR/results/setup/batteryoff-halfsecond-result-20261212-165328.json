@@ -1,0 +1,192 @@
+{
+  "elapsed_s": 9.84,
+  "phase": "STOPPING",
+  "started": 8814.435600624,
+  "deadline": 8814.935600624,
+  "reason": "500 ms command window complete",
+  "failures": [],
+  "policy_failure": "",
+  "forwarded_requests": [
+    {
+      "monotonic": 8814.435600624,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.455398569,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.475491755,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.495394536,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.515436809,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.535413095,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.555503401,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.576084568,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.595364676,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.615289826,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.635451173,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.655444644,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.675455844,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.69540621,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.715494404,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.736267064,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.755312798,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.775369343,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.795384478,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.815524002,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.835435935,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.855428734,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.875421149,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.895432381,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.915326617,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8814.935437372,
+      "linear_x": 0.05
+    }
+  ],
+  "stop_requested_at": 8814.941538849,
+  "mapper": {
+    "mode": "explicit-operator-single-pulse",
+    "state": "FORWARD",
+    "reason": "",
+    "device_failed": false,
+    "linear_request": 0.05
+  },
+  "bridge": "DISARMED: Explicit stop request",
+  "feedback": {
+    "time_ms": 8793138.0,
+    "token": 3509385719,
+    "session": 0,
+    "sequence": 0,
+    "state": 4.0,
+    "mode": 0.0,
+    "fault": 0.0,
+    "left_ticks": 28,
+    "right_ticks": 14,
+    "left_rad_s": 0.0,
+    "right_rad_s": 0.0,
+    "left_target": 0.0,
+    "right_target": 0.0,
+    "left_pwm": 0.0,
+    "right_pwm": 0.0,
+    "yaw_deg": 54.3135,
+    "rate_rad_s": 8e-05,
+    "heading_fresh": 1.0,
+    "command_age_ms": 0.0
+  },
+  "status": {
+    "time_ms": 8793007.0,
+    "token": 3509385719,
+    "state": 4.0,
+    "fault": 0.0,
+    "calibrated": 1.0,
+    "healthy": 1.0,
+    "session": 0,
+    "rejected": 0.0,
+    "max_service_ms": 32.0,
+    "max_sample_ms": 40.0,
+    "reset_bits": 0.0,
+    "first_fault": 17.0,
+    "detail": 3.0,
+    "previous_state": 2.0,
+    "fault_ms": 3317574.0,
+    "fault_session": 0.0,
+    "fault_sequence": 0.0,
+    "watchdog_ms": 2796.0,
+    "fault_left_target": 0.0,
+    "fault_right_target": 0.0,
+    "fault_left_ticks": -1.0,
+    "fault_right_ticks": -17.0,
+    "fault_left_speed": 0.0,
+    "fault_right_speed": 0.0,
+    "fault_left_pwm": 0.0,
+    "fault_right_pwm": 0.0,
+    "command_age_ms": 0.0,
+    "sensor_age_ms": 1.0,
+    "sample_interval_ms": 20.0,
+    "ax": -0.50757,
+    "ay": -10.68652,
+    "az": 9.34098,
+    "gx": 0.01825,
+    "gy": 0.07181,
+    "gz": 0.07128
+  },
+  "events_file": "/home/nvidia/AMR/results/setup/batteryoff-halfsecond-events-20261212-165328.jsonl",
+  "result_file": "/home/nvidia/AMR/results/setup/batteryoff-halfsecond-result-20261212-165328.json",
+  "children_stopped": true,
+  "passed_command_and_stop_check": true,
+  "pwm_nonzero_observed": true,
+  "encoder_delta": {
+    "left_ticks": 0,
+    "right_ticks": 0
+  },
+  "physical_stopping_time_qualified": false
+}

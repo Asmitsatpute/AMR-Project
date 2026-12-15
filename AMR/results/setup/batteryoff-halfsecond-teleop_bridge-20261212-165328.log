@@ -1,0 +1,8 @@
+[INFO] [1797074612.133248588] [amr_teleop_bridge]: WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup
+[INFO] [1797074612.701155922] [amr_teleop_bridge]: IDLE: session owned; no arming or motor command sent
+[INFO] [1797074616.243234783] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797074616.462311327] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797074616.700686923] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797074617.468708013] [amr_teleop_bridge]: DISARMED: Zero Twist: stopped/disarmed; explicit arm required for another segment
+[INFO] [1797074617.471547706] [amr_teleop_bridge]: DISARMED: Explicit stop request
+Teleop log: /home/nvidia/AMR/results/setup/batteryoff-halfsecond-bridge-20261212-165328.json

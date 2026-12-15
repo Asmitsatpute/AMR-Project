@@ -1,0 +1,3 @@
+[INFO] [1797077260.054182946] [amr_teleop_bridge]: WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup
+[INFO] [1797077260.119854541] [amr_teleop_bridge]: IDLE: session owned; no arming or motor command sent
+Teleop log: /home/nvidia/AMR/results/setup/sticky-keyboard-bridge-20261212-120738.json

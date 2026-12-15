@@ -1,0 +1,11 @@
+PASS AMCL discovery at 0.0 0.0
+PASS scan warmup at 0.0 0.0
+PASS navigation server at 0.0 0.0
+PASS lifecycle activation at 0.0 0.0
+PASS goal response at 0.0 0.0
+PASS DWB commands motion at 0.035 -0.0
+PASS new obstacle causes detour at 0.076 -0.0
+PASS blocked route stops and waits at 0.112 0.001
+PASS clear route resumes at 0.112 0.001
+PASS action finished at 2.005 0.021
+PASS NavigateToPose succeeded

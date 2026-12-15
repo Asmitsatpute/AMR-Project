@@ -1,0 +1,31 @@
+{
+  "read_only": true,
+  "live_control_events": 0,
+  "B_press_release_observed": false,
+  "buttons": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "axes": [
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0,
+    -1.0,
+    0.0,
+    0.0
+  ],
+  "all_buttons_released": true,
+  "stick_neutral": true,
+  "events": []
+}

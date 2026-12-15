@@ -1,0 +1,4 @@
+bd697ef8f50e430046a890741ab179c9660e792785b0e36c05c94892c196a49c  /home/nvidia/AMR/results/setup/pwm-plus5-powered-onesecond-validation.json
+47e7941238ea980bb26dd724f8bded66495fbe8df9158b3aa1dc398e240ff00c  /home/nvidia/AMR/results/setup/powered-onesecond-result-20261212-174614.json
+ff3c5d8c91b98a2b976756f9a60962d8d39fa884fd8538deafc4e78ee35b54d2  /home/nvidia/AMR/results/setup/powered-onesecond-events-20261212-174614.jsonl
+d4610ea189d7bb9dbce73a5da9f77ee0e4dcd1bef2dd91ec3c44cb2eb1ce39f7  /home/nvidia/AMR/results/setup/pwm-plus5-powered-onesecond-plan.json

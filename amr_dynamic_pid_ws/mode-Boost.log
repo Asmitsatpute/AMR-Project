@@ -1,0 +1,8 @@
+[INFO] [1797249910.704522225] [rplidar_node]: RPLIDAR running on ROS 2 package rplidar_ros. SDK Version: '1.12.0'
+[INFO] [1797249913.220530844] [rplidar_node]: RPLIDAR S/N: 85AEFA89C7E19EC8BCE499F00E795670
+[INFO] [1797249913.221157325] [rplidar_node]: Firmware Ver: 1.29
+[INFO] [1797249913.221220271] [rplidar_node]: Hardware Rev: 7
+[INFO] [1797249913.222722712] [rplidar_node]: RPLidar health status : '0'
+[INFO] [1797249913.222862044] [rplidar_node]: Start
+[INFO] [1797249913.869570141] [rplidar_node]: current scan mode: Boost, max_distance: 12.0 m, Point number: 7.9K , angle_compensate: 2, flip_x_axis 0
+[INFO] [1797249924.430199548] [rclcpp]: signal_handler(SIGINT/SIGTERM)

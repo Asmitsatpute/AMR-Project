@@ -1,0 +1,4 @@
+directories:
+  data: /home/nvidia/.arduino15
+  downloads: /home/nvidia/.arduino15/staging
+  user: /home/nvidia/AMR/arduino

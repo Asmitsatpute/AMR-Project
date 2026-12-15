@@ -1,0 +1,14 @@
+[INFO] [1797246952.338112395] [rplidar_node]: RPLIDAR running on ROS 2 package rplidar_ros. SDK Version: '1.12.0'
+[INFO] [1797246954.854952560] [rplidar_node]: RPLIDAR S/N: 85AEFA89C7E19EC8BCE499F00E795670
+[INFO] [1797246954.855507143] [rplidar_node]: Firmware Ver: 1.29
+[INFO] [1797246954.855577034] [rplidar_node]: Hardware Rev: 7
+[INFO] [1797246954.857094793] [rplidar_node]: RPLidar health status : '0'
+[INFO] [1797246954.857283409] [rplidar_node]: Start
+[ERROR] [1797246955.471653694] [rplidar_node]: scan mode `ListModes' is not supported by lidar, supported modes ('5'):
+[ERROR] [1797246955.472509122] [rplidar_node]: Standard: max_distance: 12.0 m, Point number: 2.0K
+[ERROR] [1797246955.472598150] [rplidar_node]: Express: max_distance: 12.0 m, Point number: 3.9K
+[ERROR] [1797246955.472642151] [rplidar_node]: Boost: max_distance: 12.0 m, Point number: 7.9K
+[ERROR] [1797246955.472682697] [rplidar_node]: Sensitivity: max_distance: 12.0 m, Point number: 7.9K
+[ERROR] [1797246955.472723467] [rplidar_node]: Stability: max_distance: 12.0 m, Point number: 5.0K
+[INFO] [1797246955.472779917] [rplidar_node]: Stop
+[ERROR] [1797246955.973953197] [rplidar_node]: Failed to set scan mode

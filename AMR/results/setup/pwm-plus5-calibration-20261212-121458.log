@@ -1,0 +1,4 @@
+State=UNCALIBRATED fault=NONE calibrated=0 healthy=0
+Keep sensor/chassis stationary, level, +Z up.
+Calibration passed. No ARM, wheel or angle command sent.
+Log: /home/nvidia/AMR/results/setup/pwm-plus5-calibration-20261212-121458.json

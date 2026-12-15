@@ -1,0 +1,26 @@
+2026-12-12T09:26:55+00:00
+Linux nvidia 6.8.12-1021-tegra #1 SMP PREEMPT Thu Aug  6 21:56:04 PDT 2026 aarch64 aarch64 aarch64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.4 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.4 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+# R39 (release), REVISION: 2.1, GCID: 46758480, BOARD: generic, EABI: aarch64, DATE: Fri Aug  7 05:54:22 AM UTC 2026
+# KERNEL_VARIANT: oot
+arduino-cli  Version: 1.6.0 Commit: 50a0e80da Date: 2026-11-10T15:30:55Z
+ID                  Installed Latest Name
+arduino:renesas_uno 1.6.0     1.6.0  Arduino UNO R4 Boards
+
+arm-none-eabi-g++ (GNU Tools for Arm Embedded Processors 7-2018-q2-update) 7.2.1 20170904 (release) [ARM/embedded-7-branch revision 255204]
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Python 3.12.3
+cmake	3.28.3-1build7
+git	1:2.43.0-1ubuntu7.5
+python3-colcon-common-extensions	0.3.0-100
+python3-pyqt5	5.15.10+dfsg-1build6
+ros-jazzy-desktop	0.11.0-1noble.20261106.065419
+ros-jazzy-rclpy	7.1.13-1noble.20261105.191212
+micro_ros_ws/src/micro-ROS-Agent 7c932329ad5591ef23942ef1962534258c16b000
+micro_ros_ws/src/micro_ros_msgs b1ef85201e5545d3e07b73f4628bb15836062573
+micro_ros_ws/src/micro_ros_setup b8830062d221a8b4cb5ad470b47abafdf7a9496f

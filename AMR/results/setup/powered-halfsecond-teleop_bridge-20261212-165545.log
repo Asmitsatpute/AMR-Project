@@ -1,0 +1,40 @@
+[INFO] [1797074748.590455959] [amr_teleop_bridge]: WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup
+[INFO] [1797074750.843361040] [amr_teleop_bridge]: IDLE: session owned; no arming or motor command sent
+[INFO] [1797074753.850644161] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797074754.050221898] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797074754.293015079] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797074755.050779484] [amr_teleop_bridge]: DISARMED: Zero Twist: stopped/disarmed; explicit arm required for another segment
+[INFO] [1797074755.053931506] [amr_teleop_bridge]: DISARMED: Explicit stop request
+Teleop log: /home/nvidia/AMR/results/setup/powered-halfsecond-bridge-20261212-165545.json
+Traceback (most recent call last):
+  File "/home/nvidia/AMR/ros2_ws/install/amr_base_ros/lib/amr_base_ros/teleop_bridge", line 33, in <module>
+    sys.exit(load_entry_point('amr-base-ros==0.1.0', 'console_scripts', 'teleop_bridge')())
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/nvidia/AMR/ros2_ws/install/amr_base_ros/lib/python3.12/site-packages/amr_base_ros/entrypoints.py", line 21, in teleop_bridge
+    _run('teleop_bridge')
+  File "/home/nvidia/AMR/ros2_ws/install/amr_base_ros/lib/python3.12/site-packages/amr_base_ros/entrypoints.py", line 15, in _run
+    runpy.run_path(str(tools / (name + '.py')), run_name='__main__')
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "/home/nvidia/AMR/ros2_ws/install/amr_base_ros/share/amr_base_ros/tools/teleop_bridge.py", line 277, in <module>
+    if __name__ == '__main__': main()
+                               ^^^^^^
+  File "/home/nvidia/AMR/ros2_ws/install/amr_base_ros/share/amr_base_ros/tools/teleop_bridge.py", line 264, in main
+    rclpy.spin(node)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+    executor.spin_once()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+    self._spin_once_impl(timeout_sec)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 926, in _spin_once_impl
+    raise handler.exception()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+    call_coroutine = take_from_wait_list(entity)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 478, in _take_subscription
+    msg_info = sub.handle.take_message(sub.msg_type, sub.raw)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Unable to convert call argument '0' to Python object (#define PYBIND11_DETAILED_ERROR_MESSAGES or compile in debug mode for details)

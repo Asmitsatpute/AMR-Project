@@ -1,0 +1,6 @@
+6095a9cd72e97cae7a4bc30e97c75c2eac599fa5613f1f8aced589ad960df955  /home/nvidia/AMR/results/setup/physical-forward-validation-latest.json
+bbb3900e674403b3672f90eff060d58b474ba89c07e9bf71eb28064f0915f3a6  /home/nvidia/AMR/results/setup/physical-forward-result-20261212-164038.json
+83fdd4a9edff0702a7070ceca6f9dcf28080d0cf54f65c4ff668a8879bbdae4f  /home/nvidia/AMR/results/setup/physical-forward-events-20261212-164038.jsonl
+aa8f623692a2d57a807011ac0b43f42bbb96b2d2697b0d75e280896d3cde1d55  /home/nvidia/AMR/results/setup/physical-forward-plan.json
+583676cfb01d11df0dbf6637ce3e9b83f479d5dda5bd0f856d0d3a8c27475a77  /home/nvidia/AMR/results/setup/direct_forward_input.py
+8dcedaa0e160cfb6a41becff27c682c7c8b82a72ef8b7596d9d5346e1786f232  /home/nvidia/AMR/results/setup/physical_forward_pulse_check.py

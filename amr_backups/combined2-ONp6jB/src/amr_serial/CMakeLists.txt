@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.8)
+project(amr_serial)
+find_package(ament_cmake REQUIRED)
+install(PROGRAMS bridge.py DESTINATION lib/${PROJECT_NAME} RENAME bridge)
+install(FILES teleop_policy.py DESTINATION lib/${PROJECT_NAME})
+ament_package()

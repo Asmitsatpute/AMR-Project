@@ -1,0 +1,42 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+___________ test_jetson_jiffies_epoch_offset_keeps_live_event_fresh ____________
+
+    def test_jetson_jiffies_epoch_offset_keeps_live_event_fresh():
+        reader = fake_reader()
+        initialize(reader, stamp=3214740, now=3514.74)
+>       update = poll(reader, event(stamp=3214760, value=-123), now=3514.79)[0]
+
+AMR/ros2_ws/src/amr_gamepad_teleop/test/test_joystick.py:24: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+AMR/ros2_ws/src/amr_gamepad_teleop/test/test_joystick.py:65: in poll
+    return reader.poll(now)
+AMR/ros2_ws/install/amr_gamepad_teleop/lib/python3.12/site-packages/amr_gamepad_teleop/joystick.py:84: in poll
+    for kind, index, value, live, physical_at in decode(data, now):
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+data = b'\xa8\r1\x00\x85\xff\x02\x00', now = 3514.79
+
+    def decode(data, now):
+        if len(data) % EVENT.size:
+            raise InputError('Partial joystick event')
+        if len(data) // EVENT.size > 256:
+            raise InputError('Joystick event backlog')
+        result = []
+        for offset in range(0, len(data), EVENT.size):
+            stamp, value, kind, index = EVENT.unpack_from(data, offset)
+            live = not bool(kind & 0x80)
+            kind &= ~0x80
+            if kind not in (1, 2) or (kind == 1 and index >= 11) or (kind == 2 and index >= 8):
+                raise InputError('Unexpected joystick event type/index')
+            if kind == 1 and value not in (0, 1):
+                raise InputError('Invalid button value')
+            age = ((int(now * 1000) - stamp) & 0xffffffff) / 1000.
+            if live and age >= INPUT_TIMEOUT:
+>               raise InputError('Queued/stale physical joystick event')
+E               amr_gamepad_teleop.joystick.InputError: Queued/stale physical joystick event
+
+AMR/ros2_ws/install/amr_gamepad_teleop/lib/python3.12/site-packages/amr_gamepad_teleop/joystick.py:34: InputError
+=========================== short test summary info ============================
+FAILED AMR/ros2_ws/src/amr_gamepad_teleop/test/test_joystick.py::test_jetson_jiffies_epoch_offset_keeps_live_event_fresh
+1 failed, 16 deselected in 0.11s

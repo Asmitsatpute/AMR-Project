@@ -1,0 +1,2 @@
+safety: tests/test_safety.cpp:70: int main(): Assertion `LINEAR_MIN==25&&LINEAR_MAX==40&&TURN_MIN==50&&TURN_MAX==65' failed.
+/tmp/amr-pwm-change/tests/run_tests.sh: line 7: 52466 Aborted                 (core dumped) "$build/$suite"

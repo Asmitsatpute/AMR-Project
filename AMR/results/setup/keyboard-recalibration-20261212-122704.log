@@ -1,0 +1,4 @@
+State=FAULT fault=IMU_MOUNT calibrated=0 healthy=0
+FAILED: Inspect fault, then explicitly --clear-fault. No automatic acknowledgement.
+Log: /home/nvidia/AMR/results/setup/keyboard-recalibration-20261212-122704.json
+[ros2run]: Process exited with failure 1

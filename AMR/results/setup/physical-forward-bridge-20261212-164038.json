@@ -1,0 +1,186 @@
+[
+  {
+    "host_monotonic": 8038.825490895,
+    "event": "WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup"
+  },
+  {
+    "host_monotonic": 8041.7921081,
+    "feedback": {
+      "time_ms": 8019468.0,
+      "token": 3509385716,
+      "session": 0,
+      "sequence": 0,
+      "state": 4.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 28,
+      "right_ticks": 14,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": 43.9132,
+      "rate_rad_s": 0.00127,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 8041.840933384,
+    "command": "V1 3509385716 534350219 0 HELLO"
+  },
+  {
+    "host_monotonic": 8041.94220226,
+    "event": "IDLE: session owned; no arming or motor command sent"
+  },
+  {
+    "host_monotonic": 8044.958496187,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 8044.961277192,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 8045.158879927,
+    "command": "V1 3509385716 534350219 1 ARM 0"
+  },
+  {
+    "host_monotonic": 8045.160918863,
+    "event": "ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements"
+  },
+  {
+    "host_monotonic": 8045.23964638,
+    "command": "V1 3509385716 534350219 2 ARM 1"
+  },
+  {
+    "host_monotonic": 8045.308864611,
+    "feedback": {
+      "time_ms": 8022982.0,
+      "token": 3509385716,
+      "session": 534350219,
+      "sequence": 2,
+      "state": 5.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 28,
+      "right_ticks": 14,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": 43.9765,
+      "rate_rad_s": 0.00101,
+      "heading_fresh": 1.0,
+      "command_age_ms": 36.0
+    }
+  },
+  {
+    "host_monotonic": 8045.339625492,
+    "command": "V1 3509385716 534350219 3 ZERO"
+  },
+  {
+    "host_monotonic": 8045.391949145,
+    "event": "ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms"
+  },
+  {
+    "host_monotonic": 8045.489317561,
+    "command": "V1 3509385716 534350219 4 ZERO"
+  },
+  {
+    "host_monotonic": 8045.639329414,
+    "command": "V1 3509385716 534350219 5 ZERO"
+  },
+  {
+    "host_monotonic": 8045.78932165,
+    "command": "V1 3509385716 534350219 6 WHEELS 0 1 1"
+  },
+  {
+    "host_monotonic": 8045.853811654,
+    "feedback": {
+      "time_ms": 8023526.0,
+      "token": 3509385716,
+      "session": 534350219,
+      "sequence": 6,
+      "state": 6.0,
+      "mode": 1.0,
+      "fault": 0.0,
+      "left_ticks": 28,
+      "right_ticks": 14,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 1.0,
+      "right_target": 1.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": 43.9836,
+      "rate_rad_s": 0.00061,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 8045.863585876,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 8045.865657261,
+    "event": "DISARMED: Zero Twist: stopped/disarmed; explicit arm required for another segment"
+  },
+  {
+    "host_monotonic": 8045.867447999,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 8045.869038571,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 8045.878065124,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 8045.879599086,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 8045.899352335,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 8045.905547002,
+    "feedback": {
+      "time_ms": 8023576.0,
+      "token": 3509385716,
+      "session": 534350219,
+      "sequence": 6,
+      "state": 4.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 28,
+      "right_ticks": 14,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": 43.9851,
+      "rate_rad_s": 0.00061,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 8045.914509202,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 8046.21801742,
+    "command": "V1 3509385716 534350219 7 RELEASE"
+  }
+]

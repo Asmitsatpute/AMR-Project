@@ -1,0 +1,1 @@
+/home/nvidia/AMR/results/setup/agent-batteryoff-20261212-103039.log

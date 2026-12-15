@@ -1,0 +1,11 @@
+PASS: default disabled, arm/zero/session/replay, bounded actions, no reversal, first fault, disconnect, heartbeat, timer wrap, PID limits, strict protocol
+PASS: control/calibration/stops, first-fault snapshot preserved/reset, configured1.5g mount predicate over1331 vectors plus threshold boundaries
+PASS: MPU scale/sign, identity/address detection, nonblocking init, sample rate, missing/short reads, armed reprobe suppression, wrap
+PASS: exact byte stream/chunk endings, IRQ-independent completion, ready/completion deadlines, frozen-clock poll bound, disabled UART, timer wrap, frame budget, null bounds
+PASS: full sketch startup/calibration, session/arming, GPIO both turn signs, replay watchdog, zero stop, I2C fault, telemetry, disarmed teardown
+PASS: full diagnostic build forces all outputsLOW across modes; one-shot UART fault latches without rearming
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.009s
+
+OK

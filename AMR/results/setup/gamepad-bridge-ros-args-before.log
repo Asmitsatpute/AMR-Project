@@ -1,0 +1,49 @@
+F                                                                        [100%]
+=================================== FAILURES ===================================
+______ test_bridge_accepts_launch_remappings_without_losing_ros_arguments ______
+
+    def test_bridge_accepts_launch_remappings_without_losing_ros_arguments():
+        tools = Path(get_package_share_directory('amr_base_ros')) / 'tools'
+        argv = ['teleop_bridge', '--cmd-topic', '/amr/gamepad/cmd_vel',
+                '--ros-args', '-r', '/amr/teleop/arm:=/amr/gamepad/arm']
+        original = sys.path[:]
+        try:
+            sys.path.insert(0, str(tools))
+            module = runpy.run_path(str(tools / 'teleop_bridge.py'), run_name='bridge_parse_test')
+    
+            def before_init(*args, **kwargs):
+                assert sys.argv == argv, 'ROS remapping arguments were discarded before rclpy.init'
+                raise BeforeRosInit()
+    
+            with patch.object(sys, 'argv', argv), patch.object(rclpy, 'init', side_effect=before_init):
+                with pytest.raises(BeforeRosInit):
+>                   module['main']()
+
+AMR/ros2_ws/src/amr_gamepad_teleop/test/test_bridge_ros_args.py:31: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+AMR/ros2_ws/install/amr_base_ros/share/amr_base_ros/tools/teleop_bridge.py:17: in main
+    args = parser.parse_args()
+/usr/lib/python3.12/argparse.py:1911: in parse_args
+    self.error(msg % ' '.join(argv))
+/usr/lib/python3.12/argparse.py:2677: in error
+    self.exit(2, _('%(prog)s: error: %(message)s\n') % args)
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = ArgumentParser(prog='teleop_bridge', usage=None, description='ROS2 Twist to AmrRosBase adapter. Explicit arm; no autom...libration, clear or rearm.', formatter_class=<class 'argparse.HelpFormatter'>, conflict_handler='error', add_help=True)
+status = 2
+message = 'teleop_bridge: error: unrecognized arguments: --ros-args -r /amr/teleop/arm:=/amr/gamepad/arm\n'
+
+    def exit(self, status=0, message=None):
+        if message:
+            self._print_message(message, _sys.stderr)
+>       _sys.exit(status)
+E       SystemExit: 2
+
+/usr/lib/python3.12/argparse.py:2664: SystemExit
+----------------------------- Captured stderr call -----------------------------
+usage: teleop_bridge [-h] [--cmd-topic CMD_TOPIC]
+                     [--input-timeout INPUT_TIMEOUT] [--log LOG]
+teleop_bridge: error: unrecognized arguments: --ros-args -r /amr/teleop/arm:=/amr/gamepad/arm
+=========================== short test summary info ============================
+FAILED AMR/ros2_ws/src/amr_gamepad_teleop/test/test_bridge_ros_args.py::test_bridge_accepts_launch_remappings_without_losing_ros_arguments
+1 failed in 0.34s

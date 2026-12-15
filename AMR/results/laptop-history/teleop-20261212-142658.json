@@ -1,0 +1,1318 @@
+[
+  {
+    "host_monotonic": 13129.540177542,
+    "event": "WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup"
+  },
+  {
+    "host_monotonic": 13129.655959443,
+    "feedback": {
+      "time_ms": 96268.0,
+      "token": 4075656644,
+      "session": 0,
+      "sequence": 0,
+      "state": 4.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 0,
+      "right_ticks": 0,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -0.0297,
+      "rate_rad_s": 0.00077,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 13129.983664239,
+    "command": "V1 4075656644 3451502102 0 HELLO"
+  },
+  {
+    "host_monotonic": 13130.034147972,
+    "event": "IDLE: session owned; no arming or motor command sent"
+  },
+  {
+    "host_monotonic": 13159.405529734,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13159.405803315,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 13159.556401423,
+    "command": "V1 4075656644 3451502102 1 ARM 0"
+  },
+  {
+    "host_monotonic": 13159.556642765,
+    "event": "ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements"
+  },
+  {
+    "host_monotonic": 13159.633985433,
+    "command": "V1 4075656644 3451502102 2 ARM 1"
+  },
+  {
+    "host_monotonic": 13159.691371356,
+    "feedback": {
+      "time_ms": 126270.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 2,
+      "state": 5.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 0,
+      "right_ticks": 0,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -0.0713,
+      "rate_rad_s": 0.00064,
+      "heading_fresh": 1.0,
+      "command_age_ms": 36.0
+    }
+  },
+  {
+    "host_monotonic": 13159.733818931,
+    "command": "V1 4075656644 3451502102 3 ZERO"
+  },
+  {
+    "host_monotonic": 13159.834165239,
+    "event": "ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms"
+  },
+  {
+    "host_monotonic": 13159.883642296,
+    "command": "V1 4075656644 3451502102 4 ZERO"
+  },
+  {
+    "host_monotonic": 13160.033922248,
+    "command": "V1 4075656644 3451502102 5 ZERO"
+  },
+  {
+    "host_monotonic": 13160.183329696,
+    "command": "V1 4075656644 3451502102 6 ZERO"
+  },
+  {
+    "host_monotonic": 13160.283731435,
+    "command": "V1 4075656644 3451502102 7 ZERO"
+  },
+  {
+    "host_monotonic": 13160.383919591,
+    "command": "V1 4075656644 3451502102 8 ZERO"
+  },
+  {
+    "host_monotonic": 13160.533914034,
+    "command": "V1 4075656644 3451502102 9 ZERO"
+  },
+  {
+    "host_monotonic": 13160.683917247,
+    "command": "V1 4075656644 3451502102 10 ZERO"
+  },
+  {
+    "host_monotonic": 13160.833892328,
+    "command": "V1 4075656644 3451502102 11 ZERO"
+  },
+  {
+    "host_monotonic": 13160.983690767,
+    "command": "V1 4075656644 3451502102 12 ZERO"
+  },
+  {
+    "host_monotonic": 13161.133720244,
+    "command": "V1 4075656644 3451502102 13 ZERO"
+  },
+  {
+    "host_monotonic": 13161.284212967,
+    "command": "V1 4075656644 3451502102 14 ZERO"
+  },
+  {
+    "host_monotonic": 13161.433816068,
+    "command": "V1 4075656644 3451502102 15 ZERO"
+  },
+  {
+    "host_monotonic": 13161.584125126,
+    "command": "V1 4075656644 3451502102 16 ZERO"
+  },
+  {
+    "host_monotonic": 13161.733551463,
+    "command": "V1 4075656644 3451502102 17 ZERO"
+  },
+  {
+    "host_monotonic": 13161.833913722,
+    "command": "V1 4075656644 3451502102 18 ZERO"
+  },
+  {
+    "host_monotonic": 13161.983931192,
+    "command": "V1 4075656644 3451502102 19 ZERO"
+  },
+  {
+    "host_monotonic": 13162.133917609,
+    "command": "V1 4075656644 3451502102 20 ZERO"
+  },
+  {
+    "host_monotonic": 13162.162443845,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13162.16245072,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13162.162694783,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 13162.162836156,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13162.163009992,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 13162.213570745,
+    "feedback": {
+      "time_ms": 128788.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 20,
+      "state": 4.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 0,
+      "right_ticks": 0,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -0.0623,
+      "rate_rad_s": 0.00064,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 13174.676159016,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13174.676212318,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13174.676447854,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 13177.37809079,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13177.378363319,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 13177.528986733,
+    "command": "V1 4075656644 3451502102 21 ARM 0"
+  },
+  {
+    "host_monotonic": 13177.529249124,
+    "event": "ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements"
+  },
+  {
+    "host_monotonic": 13177.584026372,
+    "command": "V1 4075656644 3451502102 22 ARM 1"
+  },
+  {
+    "host_monotonic": 13177.611742705,
+    "feedback": {
+      "time_ms": 144156.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 22,
+      "state": 5.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 0,
+      "right_ticks": 0,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -0.1386,
+      "rate_rad_s": 0.00064,
+      "heading_fresh": 1.0,
+      "command_age_ms": 3.0
+    }
+  },
+  {
+    "host_monotonic": 13177.633653279,
+    "command": "V1 4075656644 3451502102 23 ZERO"
+  },
+  {
+    "host_monotonic": 13177.68407538,
+    "event": "ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms"
+  },
+  {
+    "host_monotonic": 13177.734126287,
+    "command": "V1 4075656644 3451502102 24 ZERO"
+  },
+  {
+    "host_monotonic": 13177.883810226,
+    "command": "V1 4075656644 3451502102 25 ZERO"
+  },
+  {
+    "host_monotonic": 13177.983905177,
+    "command": "V1 4075656644 3451502102 26 ZERO"
+  },
+  {
+    "host_monotonic": 13178.133571211,
+    "command": "V1 4075656644 3451502102 27 ZERO"
+  },
+  {
+    "host_monotonic": 13178.283492765,
+    "command": "V1 4075656644 3451502102 28 ZERO"
+  },
+  {
+    "host_monotonic": 13178.38393688,
+    "command": "V1 4075656644 3451502102 29 ZERO"
+  },
+  {
+    "host_monotonic": 13178.533908194,
+    "command": "V1 4075656644 3451502102 30 ZERO"
+  },
+  {
+    "host_monotonic": 13178.683488134,
+    "command": "V1 4075656644 3451502102 31 ZERO"
+  },
+  {
+    "host_monotonic": 13178.783910185,
+    "command": "V1 4075656644 3451502102 32 ZERO"
+  },
+  {
+    "host_monotonic": 13178.933725628,
+    "command": "V1 4075656644 3451502102 33 ZERO"
+  },
+  {
+    "host_monotonic": 13179.083935202,
+    "command": "V1 4075656644 3451502102 34 ZERO"
+  },
+  {
+    "host_monotonic": 13179.23372551,
+    "command": "V1 4075656644 3451502102 35 ZERO"
+  },
+  {
+    "host_monotonic": 13179.333913325,
+    "command": "V1 4075656644 3451502102 36 ZERO"
+  },
+  {
+    "host_monotonic": 13179.48391813,
+    "command": "V1 4075656644 3451502102 37 ZERO"
+  },
+  {
+    "host_monotonic": 13179.633895171,
+    "command": "V1 4075656644 3451502102 38 ZERO"
+  },
+  {
+    "host_monotonic": 13179.783943876,
+    "command": "V1 4075656644 3451502102 39 ZERO"
+  },
+  {
+    "host_monotonic": 13179.933583695,
+    "command": "V1 4075656644 3451502102 40 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13179.993481468,
+    "feedback": {
+      "time_ms": 146533.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 40,
+      "state": 6.0,
+      "mode": 1.0,
+      "fault": 0.0,
+      "left_ticks": 0,
+      "right_ticks": 0,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 2.0,
+      "right_target": 2.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -0.1481,
+      "rate_rad_s": -0.00043,
+      "heading_fresh": 1.0,
+      "command_age_ms": 19.0
+    }
+  },
+  {
+    "host_monotonic": 13180.033781203,
+    "command": "V1 4075656644 3451502102 41 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13180.133930213,
+    "command": "V1 4075656644 3451502102 42 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13180.144371818,
+    "feedback": {
+      "time_ms": 146685.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 41,
+      "state": 6.0,
+      "mode": 1.0,
+      "fault": 0.0,
+      "left_ticks": 0,
+      "right_ticks": 0,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 2.0,
+      "right_target": 2.0,
+      "left_pwm": 20.0,
+      "right_pwm": 20.0,
+      "yaw_deg": -0.1562,
+      "rate_rad_s": -0.01189,
+      "heading_fresh": 1.0,
+      "command_age_ms": 84.0
+    }
+  },
+  {
+    "host_monotonic": 13180.283647682,
+    "command": "V1 4075656644 3451502102 43 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13180.383819343,
+    "command": "V1 4075656644 3451502102 44 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13180.483893169,
+    "command": "V1 4075656644 3451502102 45 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13180.633575468,
+    "command": "V1 4075656644 3451502102 46 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13180.783658573,
+    "command": "V1 4075656644 3451502102 47 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13180.88393194,
+    "command": "V1 4075656644 3451502102 48 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13181.033817534,
+    "command": "V1 4075656644 3451502102 49 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13181.133959996,
+    "command": "V1 4075656644 3451502102 50 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13181.283927398,
+    "command": "V1 4075656644 3451502102 51 WHEELS 0 2 2"
+  },
+  {
+    "host_monotonic": 13181.321836065,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13181.322069335,
+    "event": "DISARMED: Zero Twist: stopped/disarmed; explicit arm required for another segment"
+  },
+  {
+    "host_monotonic": 13181.322119056,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13181.32224928,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 13181.322281825,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13181.32241378,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 13181.353482014,
+    "feedback": {
+      "time_ms": 147892.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 51,
+      "state": 4.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 34,
+      "right_ticks": 33,
+      "left_rad_s": 2.36719,
+      "right_rad_s": 2.31735,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -0.2874,
+      "rate_rad_s": 0.00117,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 13188.822181836,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13188.822517969,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 13188.97358876,
+    "command": "V1 4075656644 3451502102 52 ARM 0"
+  },
+  {
+    "host_monotonic": 13188.973856145,
+    "event": "ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements"
+  },
+  {
+    "host_monotonic": 13189.033785556,
+    "command": "V1 4075656644 3451502102 53 ARM 1"
+  },
+  {
+    "host_monotonic": 13189.077462112,
+    "feedback": {
+      "time_ms": 155599.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 53,
+      "state": 5.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 37,
+      "right_ticks": 36,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -0.4226,
+      "rate_rad_s": 0.00064,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 13189.083928122,
+    "command": "V1 4075656644 3451502102 54 ZERO"
+  },
+  {
+    "host_monotonic": 13189.134156239,
+    "event": "ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms"
+  },
+  {
+    "host_monotonic": 13189.233607786,
+    "command": "V1 4075656644 3451502102 55 ZERO"
+  },
+  {
+    "host_monotonic": 13189.38394098,
+    "command": "V1 4075656644 3451502102 56 ZERO"
+  },
+  {
+    "host_monotonic": 13189.533797065,
+    "command": "V1 4075656644 3451502102 57 ZERO"
+  },
+  {
+    "host_monotonic": 13189.683540429,
+    "command": "V1 4075656644 3451502102 58 ZERO"
+  },
+  {
+    "host_monotonic": 13189.784081851,
+    "command": "V1 4075656644 3451502102 59 ZERO"
+  },
+  {
+    "host_monotonic": 13189.933932061,
+    "command": "V1 4075656644 3451502102 60 ZERO"
+  },
+  {
+    "host_monotonic": 13190.083605538,
+    "command": "V1 4075656644 3451502102 61 ZERO"
+  },
+  {
+    "host_monotonic": 13190.183919969,
+    "command": "V1 4075656644 3451502102 62 ZERO"
+  },
+  {
+    "host_monotonic": 13190.3339196,
+    "command": "V1 4075656644 3451502102 63 ZERO"
+  },
+  {
+    "host_monotonic": 13190.476527052,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13190.476534747,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13190.476817303,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 13190.53207373,
+    "feedback": {
+      "time_ms": 157054.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 63,
+      "state": 4.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 37,
+      "right_ticks": 36,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -0.4196,
+      "rate_rad_s": 0.0009,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 13190.627658171,
+    "command": "V1 4075656644 3451502102 64 ARM 0"
+  },
+  {
+    "host_monotonic": 13190.627932977,
+    "event": "ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements"
+  },
+  {
+    "host_monotonic": 13190.683953841,
+    "command": "V1 4075656644 3451502102 65 ARM 1"
+  },
+  {
+    "host_monotonic": 13190.709008786,
+    "feedback": {
+      "time_ms": 157227.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 65,
+      "state": 5.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 37,
+      "right_ticks": 36,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -0.4172,
+      "rate_rad_s": 0.00104,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 13190.73392663,
+    "command": "V1 4075656644 3451502102 66 ZERO"
+  },
+  {
+    "host_monotonic": 13190.784195112,
+    "event": "ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms"
+  },
+  {
+    "host_monotonic": 13190.883649553,
+    "command": "V1 4075656644 3451502102 67 ZERO"
+  },
+  {
+    "host_monotonic": 13190.983929115,
+    "command": "V1 4075656644 3451502102 68 ZERO"
+  },
+  {
+    "host_monotonic": 13191.133633967,
+    "command": "V1 4075656644 3451502102 69 ZERO"
+  },
+  {
+    "host_monotonic": 13191.283514662,
+    "command": "V1 4075656644 3451502102 70 ZERO"
+  },
+  {
+    "host_monotonic": 13191.433398557,
+    "command": "V1 4075656644 3451502102 71 ZERO"
+  },
+  {
+    "host_monotonic": 13191.533553043,
+    "command": "V1 4075656644 3451502102 72 ZERO"
+  },
+  {
+    "host_monotonic": 13191.683650169,
+    "command": "V1 4075656644 3451502102 73 ZERO"
+  },
+  {
+    "host_monotonic": 13191.833626511,
+    "command": "V1 4075656644 3451502102 74 ZERO"
+  },
+  {
+    "host_monotonic": 13191.983913914,
+    "command": "V1 4075656644 3451502102 75 ZERO"
+  },
+  {
+    "host_monotonic": 13192.133918646,
+    "command": "V1 4075656644 3451502102 76 ZERO"
+  },
+  {
+    "host_monotonic": 13192.283716112,
+    "command": "V1 4075656644 3451502102 77 ZERO"
+  },
+  {
+    "host_monotonic": 13192.433926021,
+    "command": "V1 4075656644 3451502102 78 ZERO"
+  },
+  {
+    "host_monotonic": 13192.58392157,
+    "command": "V1 4075656644 3451502102 79 ZERO"
+  },
+  {
+    "host_monotonic": 13192.733645408,
+    "command": "V1 4075656644 3451502102 80 ZERO"
+  },
+  {
+    "host_monotonic": 13192.833740434,
+    "command": "V1 4075656644 3451502102 81 ZERO"
+  },
+  {
+    "host_monotonic": 13192.934126079,
+    "command": "V1 4075656644 3451502102 82 ZERO"
+  },
+  {
+    "host_monotonic": 13193.083933287,
+    "command": "V1 4075656644 3451502102 83 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13193.168636655,
+    "feedback": {
+      "time_ms": 159683.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 83,
+      "state": 6.0,
+      "mode": 2.0,
+      "fault": 0.0,
+      "left_ticks": 37,
+      "right_ticks": 36,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.975,
+      "right_target": -0.975,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -0.3889,
+      "rate_rad_s": -0.00069,
+      "heading_fresh": 1.0,
+      "command_age_ms": 19.0
+    }
+  },
+  {
+    "host_monotonic": 13193.233668464,
+    "command": "V1 4075656644 3451502102 84 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13193.374473386,
+    "feedback": {
+      "time_ms": 159888.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 84,
+      "state": 6.0,
+      "mode": 2.0,
+      "fault": 0.0,
+      "left_ticks": 37,
+      "right_ticks": 36,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.975,
+      "right_target": -0.975,
+      "left_pwm": 45.0,
+      "right_pwm": 45.0,
+      "yaw_deg": -0.4,
+      "rate_rad_s": -0.00762,
+      "heading_fresh": 1.0,
+      "command_age_ms": 104.0
+    }
+  },
+  {
+    "host_monotonic": 13193.383924119,
+    "command": "V1 4075656644 3451502102 85 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13193.533922776,
+    "command": "V1 4075656644 3451502102 86 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13193.683939859,
+    "command": "V1 4075656644 3451502102 87 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13193.789844933,
+    "feedback": {
+      "time_ms": 160304.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 87,
+      "state": 6.0,
+      "mode": 2.0,
+      "fault": 0.0,
+      "left_ticks": 38,
+      "right_ticks": 35,
+      "left_rad_s": 0.00545,
+      "right_rad_s": -0.32562,
+      "left_target": 0.975,
+      "right_target": -0.975,
+      "left_pwm": 46.0,
+      "right_pwm": 45.0,
+      "yaw_deg": -1.203,
+      "rate_rad_s": -0.02974,
+      "heading_fresh": 1.0,
+      "command_age_ms": 80.0
+    }
+  },
+  {
+    "host_monotonic": 13193.83424785,
+    "command": "V1 4075656644 3451502102 88 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13193.983859274,
+    "command": "V1 4075656644 3451502102 89 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13193.992937183,
+    "feedback": {
+      "time_ms": 160506.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 88,
+      "state": 6.0,
+      "mode": 2.0,
+      "fault": 0.0,
+      "left_ticks": 40,
+      "right_ticks": 35,
+      "left_rad_s": 0.36638,
+      "right_rad_s": 0.0,
+      "left_target": 0.975,
+      "right_target": -0.975,
+      "left_pwm": 45.0,
+      "right_pwm": 47.0,
+      "yaw_deg": -1.7829,
+      "rate_rad_s": -0.06092,
+      "heading_fresh": 1.0,
+      "command_age_ms": 133.0
+    }
+  },
+  {
+    "host_monotonic": 13194.133690515,
+    "command": "V1 4075656644 3451502102 90 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13194.169221687,
+    "feedback": {
+      "time_ms": 160681.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 90,
+      "state": 6.0,
+      "mode": 2.0,
+      "fault": 0.0,
+      "left_ticks": 41,
+      "right_ticks": 34,
+      "left_rad_s": 0.50388,
+      "right_rad_s": -0.13265,
+      "left_target": 0.975,
+      "right_target": -0.975,
+      "left_pwm": 45.0,
+      "right_pwm": 46.0,
+      "yaw_deg": -2.3977,
+      "rate_rad_s": -0.04986,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 13194.233878954,
+    "command": "V1 4075656644 3451502102 91 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13194.383921181,
+    "command": "V1 4075656644 3451502102 92 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13194.533581309,
+    "command": "V1 4075656644 3451502102 93 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13194.684172671,
+    "command": "V1 4075656644 3451502102 94 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13194.792156832,
+    "feedback": {
+      "time_ms": 161303.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 94,
+      "state": 6.0,
+      "mode": 2.0,
+      "fault": 0.0,
+      "left_ticks": 49,
+      "right_ticks": 32,
+      "left_rad_s": 0.84299,
+      "right_rad_s": -0.28619,
+      "left_target": 0.975,
+      "right_target": -0.975,
+      "left_pwm": 45.0,
+      "right_pwm": 45.0,
+      "yaw_deg": -5.3401,
+      "rate_rad_s": -0.11527,
+      "heading_fresh": 1.0,
+      "command_age_ms": 82.0
+    }
+  },
+  {
+    "host_monotonic": 13194.83383519,
+    "command": "V1 4075656644 3451502102 95 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13194.983922006,
+    "command": "V1 4075656644 3451502102 96 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13195.133828318,
+    "command": "V1 4075656644 3451502102 97 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13195.23393058,
+    "command": "V1 4075656644 3451502102 98 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13195.38394177,
+    "command": "V1 4075656644 3451502102 99 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13195.533659806,
+    "command": "V1 4075656644 3451502102 100 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13195.683659897,
+    "command": "V1 4075656644 3451502102 101 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13195.783936358,
+    "command": "V1 4075656644 3451502102 102 WHEELS 1 0.975 -0.975"
+  },
+  {
+    "host_monotonic": 13195.926852584,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13195.927129834,
+    "event": "DISARMED: Zero Twist: stopped/disarmed; explicit arm required for another segment"
+  },
+  {
+    "host_monotonic": 13195.927183598,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13195.927327422,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 13195.927366253,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13195.927504654,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 13195.997950951,
+    "feedback": {
+      "time_ms": 162507.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 102,
+      "state": 4.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 59,
+      "right_ticks": 26,
+      "left_rad_s": 0.3719,
+      "right_rad_s": -0.34423,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -9.9765,
+      "rate_rad_s": -0.01282,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 13199.433761207,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13199.434023685,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 13199.584178314,
+    "command": "V1 4075656644 3451502102 103 ARM 0"
+  },
+  {
+    "host_monotonic": 13199.584420796,
+    "event": "ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements"
+  },
+  {
+    "host_monotonic": 13199.633469072,
+    "command": "V1 4075656644 3451502102 104 ARM 1"
+  },
+  {
+    "host_monotonic": 13199.684635064,
+    "feedback": {
+      "time_ms": 166188.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 104,
+      "state": 5.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 59,
+      "right_ticks": 26,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -9.9058,
+      "rate_rad_s": 0.0001,
+      "heading_fresh": 1.0,
+      "command_age_ms": 27.0
+    }
+  },
+  {
+    "host_monotonic": 13199.733922606,
+    "command": "V1 4075656644 3451502102 105 ZERO"
+  },
+  {
+    "host_monotonic": 13199.834186782,
+    "event": "ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms"
+  },
+  {
+    "host_monotonic": 13199.883742945,
+    "command": "V1 4075656644 3451502102 106 ZERO"
+  },
+  {
+    "host_monotonic": 13200.03362078,
+    "command": "V1 4075656644 3451502102 107 ZERO"
+  },
+  {
+    "host_monotonic": 13200.13411058,
+    "command": "V1 4075656644 3451502102 108 ZERO"
+  },
+  {
+    "host_monotonic": 13200.283697295,
+    "command": "V1 4075656644 3451502102 109 ZERO"
+  },
+  {
+    "host_monotonic": 13200.433916749,
+    "command": "V1 4075656644 3451502102 110 ZERO"
+  },
+  {
+    "host_monotonic": 13200.58356864,
+    "command": "V1 4075656644 3451502102 111 ZERO"
+  },
+  {
+    "host_monotonic": 13200.68416611,
+    "command": "V1 4075656644 3451502102 112 ZERO"
+  },
+  {
+    "host_monotonic": 13200.834014856,
+    "command": "V1 4075656644 3451502102 113 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13200.897279524,
+    "feedback": {
+      "time_ms": 167399.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 113,
+      "state": 6.0,
+      "mode": 2.0,
+      "fault": 0.0,
+      "left_ticks": 59,
+      "right_ticks": 26,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": -0.975,
+      "right_target": 0.975,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -9.9082,
+      "rate_rad_s": -0.00096,
+      "heading_fresh": 1.0,
+      "command_age_ms": 36.0
+    }
+  },
+  {
+    "host_monotonic": 13200.983915884,
+    "command": "V1 4075656644 3451502102 114 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13201.001544324,
+    "feedback": {
+      "time_ms": 167502.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 113,
+      "state": 6.0,
+      "mode": 2.0,
+      "fault": 0.0,
+      "left_ticks": 58,
+      "right_ticks": 26,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": -0.975,
+      "right_target": 0.975,
+      "left_pwm": 45.0,
+      "right_pwm": 45.0,
+      "yaw_deg": -9.9036,
+      "rate_rad_s": 0.00637,
+      "heading_fresh": 1.0,
+      "command_age_ms": 139.0
+    }
+  },
+  {
+    "host_monotonic": 13201.133917407,
+    "command": "V1 4075656644 3451502102 115 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13201.28390025,
+    "command": "V1 4075656644 3451502102 116 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13201.433913657,
+    "command": "V1 4075656644 3451502102 117 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13201.583911757,
+    "command": "V1 4075656644 3451502102 118 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13201.733938999,
+    "command": "V1 4075656644 3451502102 119 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13201.883927584,
+    "command": "V1 4075656644 3451502102 120 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13202.003534669,
+    "feedback": {
+      "time_ms": 168503.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 120,
+      "state": 6.0,
+      "mode": 2.0,
+      "fault": 0.0,
+      "left_ticks": 38,
+      "right_ticks": 32,
+      "left_rad_s": -1.0227,
+      "right_rad_s": 0.0,
+      "left_target": -0.975,
+      "right_target": 0.975,
+      "left_pwm": 45.0,
+      "right_pwm": 46.0,
+      "yaw_deg": -0.9757,
+      "rate_rad_s": 0.14626,
+      "heading_fresh": 1.0,
+      "command_age_ms": 67.0
+    }
+  },
+  {
+    "host_monotonic": 13202.033922661,
+    "command": "V1 4075656644 3451502102 121 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13202.183698333,
+    "command": "V1 4075656644 3451502102 122 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13202.209379907,
+    "feedback": {
+      "time_ms": 168708.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 122,
+      "state": 6.0,
+      "mode": 2.0,
+      "fault": 0.0,
+      "left_ticks": 34,
+      "right_ticks": 33,
+      "left_rad_s": -1.29501,
+      "right_rad_s": 0.10091,
+      "left_target": -0.975,
+      "right_target": 0.975,
+      "left_pwm": 45.0,
+      "right_pwm": 45.0,
+      "yaw_deg": 1.2871,
+      "rate_rad_s": 0.24552,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 13202.333559386,
+    "command": "V1 4075656644 3451502102 123 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13202.433834993,
+    "command": "V1 4075656644 3451502102 124 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13202.534251622,
+    "command": "V1 4075656644 3451502102 125 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13202.683580981,
+    "command": "V1 4075656644 3451502102 126 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13202.783853077,
+    "command": "V1 4075656644 3451502102 127 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13202.883929392,
+    "command": "V1 4075656644 3451502102 128 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13203.033925694,
+    "command": "V1 4075656644 3451502102 129 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13203.183434218,
+    "command": "V1 4075656644 3451502102 130 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13203.283640131,
+    "command": "V1 4075656644 3451502102 131 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13203.38392411,
+    "command": "V1 4075656644 3451502102 132 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13203.533653392,
+    "command": "V1 4075656644 3451502102 133 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13203.683581126,
+    "command": "V1 4075656644 3451502102 134 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13203.833659365,
+    "command": "V1 4075656644 3451502102 135 WHEELS 1 -0.975 0.975"
+  },
+  {
+    "host_monotonic": 13203.886064107,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13203.886332721,
+    "event": "DISARMED: Zero Twist: stopped/disarmed; explicit arm required for another segment"
+  },
+  {
+    "host_monotonic": 13203.886382216,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13203.886538935,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 13203.886575732,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13203.886711841,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 13203.944914739,
+    "feedback": {
+      "time_ms": 170441.0,
+      "token": 4075656644,
+      "session": 3451502102,
+      "sequence": 135,
+      "state": 4.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": -24,
+      "right_ticks": 36,
+      "left_rad_s": -1.50929,
+      "right_rad_s": 0.13716,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": 24.477,
+      "rate_rad_s": 0.18663,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 13205.770960336,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13205.771230155,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 13205.771290072,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13205.771473416,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 13507.233776679,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 13507.45180484,
+    "command": "V1 4075656644 3451502102 136 RELEASE"
+  }
+]

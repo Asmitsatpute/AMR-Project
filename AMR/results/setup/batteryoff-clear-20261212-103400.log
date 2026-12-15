@@ -1,0 +1,3 @@
+State=FAULT fault=IMU_MOUNT calibrated=0 healthy=0
+Fault cleared; outputs remain disabled. Calibration may still be required.
+Log: /home/nvidia/AMR/results/setup/batteryoff-clear-20261212-103400.json

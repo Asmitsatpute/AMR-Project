@@ -1,0 +1,38 @@
+# SOURCE-ONLY PARAMETER FRAGMENT. Not a complete Nav2 launch configuration.
+# No upload, active ROS parameter change, or movement is performed by this file.
+# Merge only into a separately reviewed Nav2 bringup with working TF, odometry,
+# localization, costmaps, controller plugin, collision checks and a safe base adapter.
+# RigBetel Acrux comparison: ros2-humble commit d61e23be444ed9015014c1b1f3abc4a40cbb9866.
+controller_server:
+  ros__parameters:
+    controller_frequency: 20.0 # Hz; Acrux value. Does not change MCU's200ms wheel PID.
+    progress_checker_plugins: ["progress_checker"] # ROS2 Jazzy plural parameter.
+    goal_checker_plugins: ["goal_checker"]
+    progress_checker:
+      plugin: "nav2_controller::SimpleProgressChecker"
+      required_movement_radius: 0.5 # metres; Acrux/Nav2 default. Provisional for our slower AMR.
+      movement_time_allowance: 10.0 # seconds WITHOUT required progress, not total driving time.
+    goal_checker:
+      # Also require measured robot velocity near zero, not position/yaw alone.
+      plugin: "nav2_controller::StoppedGoalChecker"
+      xy_goal_tolerance: 0.05 # metres; our tighter estimated goal radius.
+      yaw_goal_tolerance: 0.017453292519943295 # radians =1degree.
+      stateful: false # Recheck position during final rotation rather than latch XY success.
+      trans_stopped_velocity: 0.01 # m/s; derived from existing0.2rad/s wheel-stationary gate at0.05m radius.
+      rot_stopped_velocity: 0.05 # rad/s; matches existing gyro stationary gate. Validate both with measured noise/coast.
+
+velocity_smoother:
+  ros__parameters:
+    smoothing_frequency: 20.0
+    velocity_timeout: 0.5 # seconds; host-side extra protection. MCU watchdog remains necessary.
+    max_velocity: [0.15, 0.0, 0.45] # m/s,m/s,rad/s; retain OUR lower bounds, not Acrux0.5/0.8.
+    min_velocity: [0.0, 0.0, -0.45] # Forward translation only; bidirectional rotation.
+    # Acceleration/deceleration and feedback mode intentionally omitted until measured.
+    # The adapter MUST also enforce |v +/- omega*TRACK/2| /RADIUS <=3rad/s
+    # using common scaling, and must handle explicit STOP/settle/rearm mode changes.
+
+# Do not load this simultaneously with a separate velocity-command owner.
+# No diff_drive_controller block: this MCU already owns wheel PID; a ROS2
+# hardware-interface plugin and the required base command adapter do not yet exist.
+# No nav2 behavior spin timeout is set here: time_allowance belongs to the Spin
+# action request/BT node, not this parameter file. See spin_example.xml.

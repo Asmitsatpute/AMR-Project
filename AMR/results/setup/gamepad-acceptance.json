@@ -1,0 +1,185 @@
+{
+  "receiver": {
+    "usb_id": "045e:028e",
+    "serial": "3E529650",
+    "driver": "xpad",
+    "device": "/dev/input/by-id/usb-D_Redgear_3E529650-joystick",
+    "kernel_name": "Microsoft X-Box 360 pad",
+    "axes": 8,
+    "buttons": 11
+  },
+  "ros_tests": {
+    "amr_gamepad_teleop": 52,
+    "amr_base_ros": 6,
+    "failures": 0
+  },
+  "firmware_offline_tests": {
+    "native_suites": 6,
+    "python_tests": 9,
+    "passed": true
+  },
+  "real_device_monitor": {
+    "duration_seconds": 8,
+    "isolated_ros_domain": 173,
+    "no_robot_command_publishers": true,
+    "live_control_events_observed": 0
+  },
+  "physical_mapping_verified": true,
+  "handset_pairing_verified": true,
+  "radio_loss_verified": false,
+  "robot_serial_opened": false,
+  "agent_started": false,
+  "bridge_started": false,
+  "firmware_uploaded": false,
+  "motor_commands_sent": false,
+  "limits": {
+    "forward_m_s": 0.1,
+    "yaw_rad_s": 0.3,
+    "physical_event_timeout_s": 0.25,
+    "reverse_translation": false
+  },
+  "known_limitation": "Steady held stick can time out; continuous wireless holds are not qualified.",
+  "next_gate": "Fresh battery-disconnected and visual stop confirmation. Turning drive/encoder issue remains unresolved; no automatic powered retry or continuous/floor driving.",
+  "sources": [
+    "https://images-eu.ssl-images-amazon.com/images/I/81-ZT2lO1eS.pdf",
+    "https://docs.ros.org/en/jazzy/p/joy/"
+  ],
+  "clock_alignment_fix": {
+    "cause": "joydev jiffies timestamps about 300 s behind CLOCK_MONOTONIC",
+    "measured_offset_ms": 299996,
+    "anchor": "fresh-open JS_EVENT_INIT; never a handset heartbeat",
+    "physical_event_timeout_s": 0.25,
+    "quantization_allowance_ms": 8,
+    "before_fix_regression_failed": true,
+    "after_fix_tests_passed": true,
+    "operator_mapping_still_pending": false
+  },
+  "operator_check": {
+    "live_events": 7391,
+    "all_8_axes_full_range": true,
+    "all_11_buttons_press_release": true,
+    "robot_commands_sent": false
+  },
+  "full_mapping_evidence": "gamepad-verified-mapping.json",
+  "battery_disconnection_confirmed": true,
+  "passive_robot_integration": {
+    "effective_ros_domain": 0,
+    "agent_running": true,
+    "fault": "IMU_MOUNT",
+    "outputs_zero": true,
+    "evidence": "batteryoff-integration-status.json",
+    "commands_sent": false
+  },
+  "batteryoff_fault_clear_and_gyro_calibration": {
+    "authorized": true,
+    "passed": true,
+    "state": "DISARMED",
+    "fault": "NONE",
+    "outputs_zero": true,
+    "evidence": "batteryoff-calibration-latest.json",
+    "arm_or_motion_requested": false
+  },
+  "batteryoff_controller_zero_validation": {
+    "passed": true,
+    "evidence": "gamepad-zero-validation-latest.json",
+    "handshakes": 3,
+    "LB_release_stop": true,
+    "B_stop": true,
+    "targets_pwm_zero": true,
+    "no_wheel_angle_commands": true,
+    "session_released": true,
+    "controls_stopped": true
+  },
+  "first_powered_pulse_plan": {
+    "approved": true,
+    "prepared": true,
+    "started": false,
+    "battery_connected_confirmed": false,
+    "evidence": "forward-pulse-plan.json"
+  },
+  "first_powered_pulse_result": {
+    "attempt_completed": true,
+    "command_stop_path_passed": true,
+    "physical_movement_demonstrated": false,
+    "inconclusive": true,
+    "evidence": "physical-forward-validation-latest.json"
+  },
+  "batteryoff_halfsecond_pwm_stop_validation": {
+    "passed": true,
+    "evidence": "batteryoff-halfsecond-validation-latest.json",
+    "PWM_observed": {
+      "left": 20.0,
+      "right": 20.0
+    },
+    "controls_stopped": true
+  },
+  "powered_halfsecond_validation": {
+    "completed": true,
+    "command_stop_path_passed": true,
+    "encoder_delta": {
+      "left_ticks": 2,
+      "right_ticks": 1
+    },
+    "visual_confirmation_pending": true,
+    "evidence": "powered-halfsecond-validation-latest.json"
+  },
+  "powered_onesecond_plan": {
+    "approved": true,
+    "prepared": true,
+    "attempt_started": false,
+    "evidence": "powered-onesecond-plan.json"
+  },
+  "powered_onesecond_validation": {
+    "completed": true,
+    "command_stop_path_passed": true,
+    "encoder_delta": {
+      "left_ticks": 27,
+      "right_ticks": 27
+    },
+    "visual_confirmation_pending": true,
+    "controls_stopped": true,
+    "evidence": "powered-onesecond-validation-latest.json"
+  },
+  "PWM_plus5_source_change": {
+    "compiled": true,
+    "uploaded": true,
+    "powered_tested": false,
+    "evidence": "pwm-plus5-upload-validation.json"
+  },
+  "sticky_keyboard": {
+    "installed": true,
+    "tests_passed": true,
+    "evidence": "sticky-keyboard-validation.json",
+    "hardware_blocker": "ENCODER_MISSING"
+  },
+  "encoder_fault_reset": {
+    "battery_off": true,
+    "fault_cleared": true,
+    "underlying_cause_fixed": false,
+    "evidence": "encoder-fault-reset-status.json"
+  },
+  "pwm_plus5_postupload_calibration": {
+    "passed": true,
+    "outputs_zero": true,
+    "evidence": "pwm-plus5-calibration-latest.json"
+  },
+  "increased_PWM_forward_validation": {
+    "completed": true,
+    "passed": true,
+    "encoder_delta": {
+      "left_ticks": 31,
+      "right_ticks": 30
+    },
+    "evidence": "pwm-plus5-powered-onesecond-validation.json",
+    "turning_qualified": false
+  },
+  "sticky_keyboard_operator_session": {
+    "requested_by_operator": true,
+    "bridge_started": true,
+    "initially_idle": true,
+    "automatic_arm_or_motion": false,
+    "additional_test_sequences_started": false,
+    "turning_fault_not_proven_resolved": true,
+    "bridge_log": "sticky-operator-bridge-20261212-121734.log"
+  }
+}

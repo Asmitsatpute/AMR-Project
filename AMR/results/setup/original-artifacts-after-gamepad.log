@@ -1,0 +1,4 @@
+arduino/build/AmrRosBase/AmrRosBase.ino.elf: OK
+arduino/build/AmrRosBase/AmrRosBase.ino.bin: OK
+micro_ros_ws/install/micro_ros_agent/lib/micro_ros_agent/micro_ros_agent: OK
+backups/initial-source-snapshot.tar.gz: OK

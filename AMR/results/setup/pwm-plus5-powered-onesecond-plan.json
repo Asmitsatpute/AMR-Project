@@ -1,0 +1,25 @@
+{
+  "operator_requested_physical_movement": true,
+  "battery_connected_confirmed": true,
+  "raised_secured_wheels_disconnect_ready_previously_confirmed": true,
+  "new_linear_PWM": [
+    25,
+    40
+  ],
+  "new_angular_PWM": [
+    50,
+    65
+  ],
+  "max_requested_linear_m_s": 0.05,
+  "command_window_s": 1.0,
+  "attempt_started": true,
+  "automatic_repeat_allowed": false,
+  "additional_guard_PWM_ceiling": 35,
+  "note": "Historical direct-input guard retains stricter35 PWM ceiling for this low-speed forward test; firmware upper limit40 is not requested or qualified. No turning test.",
+  "precheck": "pwm-plus5-powered-precheck-20261212-121608.json",
+  "guard_sha256": "196c3b65cdf130b49c3802c0a0597be42ce82cfe886b22a68d45fc28778a06c7",
+  "input_sha256": "a37e8e0be907a2a118d48c2a0654071e7f2051c7997dbfb6b69663aaf2b3837c",
+  "previous_result_file": "/home/nvidia/AMR/results/setup/powered-onesecond-result-20261212-165951.json",
+  "attempt_completed": true,
+  "evidence": "pwm-plus5-powered-onesecond-validation.json"
+}

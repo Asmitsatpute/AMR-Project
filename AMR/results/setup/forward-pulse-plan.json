@@ -1,0 +1,23 @@
+{
+  "operator_approved": true,
+  "scope": "Exactly one operator-triggered straight-forward pulse; no automatic ARM or motion",
+  "max_requested_linear_m_s": 0.05,
+  "command_window_s": 0.2,
+  "hard_realtime_stop_guaranteed": false,
+  "physical_stopping_time_qualified": false,
+  "turns_allowed": false,
+  "reverse_allowed": false,
+  "one_shot_no_replay": true,
+  "guard_preparation_passed": true,
+  "pure_policy_tests_passed": 10,
+  "inert_without_confirmation_flags": true,
+  "battery_last_confirmed": "connected",
+  "battery_connected_confirmation_received": true,
+  "raised_wheels_chassis_secured_clear_area_independent_disconnect_confirmed": true,
+  "test_started": true,
+  "motion_sent": false,
+  "guard_script": "/home/nvidia/AMR/results/setup/forward_pulse_check.py",
+  "guard_sha256": "9f0acf5b32710f49173718e20cfb3b9c3d7ea9e03be34b057990af0deacea78d",
+  "next_gate": "Operator connects motor battery only with secured raised wheels and disconnect ready; disconnect immediately on uncommanded movement. Confirm battery connected before live guard/bridge startup. Check powered idle telemetry before any arm request.",
+  "powered_idle_passed": true
+}

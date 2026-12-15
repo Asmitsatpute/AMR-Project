@@ -1,0 +1,23 @@
+[INFO] [1797076080.079586074] [amr_teleop_bridge]: WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup
+[INFO] [1797076080.445536390] [amr_teleop_bridge]: IDLE: session owned; no arming or motor command sent
+[INFO] [1797076110.612811329] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797076110.763330792] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797076111.045572667] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797076116.060843631] [amr_teleop_bridge]: DISARMED: Zero Twist: stopped/disarmed; explicit arm required for another segment
+[INFO] [1797076116.064801434] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797076116.066895154] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797076126.222574930] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797076126.225208633] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797076127.499833768] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797076127.649051053] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797076127.895765279] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797076135.195956322] [amr_teleop_bridge]: DISARMED: Firmware fault/session loss: NONE
+[INFO] [1797076141.505912994] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797076141.509304669] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797076142.534974782] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797076142.684849236] [amr_teleop_bridge]: ARM REJECTED: inspect fault/calibrate battery-off; bridge never clears/calibrates automatically
+[INFO] [1797076147.226913894] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797076147.375897412] [amr_teleop_bridge]: ARM REJECTED: inspect fault/calibrate battery-off; bridge never clears/calibrates automatically
+[INFO] [1797076152.237355636] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797076152.240084478] [amr_teleop_bridge]: DISARMED: Explicit stop request
+Teleop log: /home/nvidia/AMR/results/setup/keyboard-powered-bridge-20261212-114749.json

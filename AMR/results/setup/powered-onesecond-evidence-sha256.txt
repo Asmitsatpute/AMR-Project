@@ -1,0 +1,6 @@
+9613ee0b5d35b07e20ccc26ac30e07474144d8885e6a42b9e7a73f285c8ca0b7  /home/nvidia/AMR/results/setup/powered-onesecond-validation-latest.json
+28c253b34483e952f267214f46390d6eb9dd4ca8540eb5f0a46b05625a716f81  /home/nvidia/AMR/results/setup/powered-onesecond-result-20261212-165951.json
+e3ca0f68b84c2d988b26c1650421fb8a33026bd55b779e3afbfb9281cd204d24  /home/nvidia/AMR/results/setup/powered-onesecond-events-20261212-165951.jsonl
+3b377e6c50ee38c4f8780a494c17bedbac6d17364977dc5c306c0a9b2ec9bdc0  /home/nvidia/AMR/results/setup/powered-onesecond-plan.json
+196c3b65cdf130b49c3802c0a0597be42ce82cfe886b22a68d45fc28778a06c7  /home/nvidia/AMR/results/setup/powered_onesecond_check.py
+a37e8e0be907a2a118d48c2a0654071e7f2051c7997dbfb6b69663aaf2b3837c  /home/nvidia/AMR/results/setup/direct_forward_onesecond_input.py

@@ -1,0 +1,2 @@
+State=FAULT fault=IMU_MOUNT calibrated=0 healthy=0
+Log: /home/nvidia/AMR/results/setup/batteryoff-passive-20261212-103155.json

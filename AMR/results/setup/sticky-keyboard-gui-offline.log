@@ -1,0 +1,1 @@
+PASS: fake publishers only; hold mode preserved; sticky release persists; startup zero/no arm, explicit handshake, repeated key, different-key STOP, K/Space/Escape, focus-loss/fault/close STOP

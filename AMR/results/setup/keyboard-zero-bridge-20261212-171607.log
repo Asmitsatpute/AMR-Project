@@ -1,0 +1,8 @@
+[INFO] [1797075969.821693854] [amr_teleop_bridge]: WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup
+[INFO] [1797075970.389088084] [amr_teleop_bridge]: IDLE: session owned; no arming or motor command sent
+[INFO] [1797075981.404178683] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797075981.555280435] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797075981.739798738] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797075986.524192266] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797075986.526903859] [amr_teleop_bridge]: DISARMED: Explicit stop request
+Teleop log: /home/nvidia/AMR/results/setup/keyboard-zero-bridge-20261212-171607.json

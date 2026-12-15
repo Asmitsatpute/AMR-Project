@@ -1,0 +1,401 @@
+[INFO] [launch]: All log files can be found below /home/nvidia/.ros/log/2026-12-14-18-33-22-651492-nvidia-15747
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [static_transform_publisher-1]: process started with pid [15764]
+[INFO] [static_transform_publisher-2]: process started with pid [15765]
+[INFO] [bridge-3]: process started with pid [15766]
+[INFO] [ekf_node-4]: process started with pid [15767]
+[INFO] [rplidar_composition-5]: process started with pid [15768]
+[INFO] [map_server-6]: process started with pid [15769]
+[INFO] [amcl-7]: process started with pid [15770]
+[INFO] [controller_server-8]: process started with pid [15771]
+[INFO] [planner_server-9]: process started with pid [15772]
+[INFO] [behavior_server-10]: process started with pid [15773]
+[INFO] [bt_navigator-11]: process started with pid [15774]
+[INFO] [lifecycle_manager-12]: process started with pid [15779]
+[rplidar_composition-5] [INFO] [1797253402.967960332] [rplidar_node]: RPLIDAR running on ROS 2 package rplidar_ros. SDK Version: '1.12.0'
+[static_transform_publisher-1] [INFO] [1797253403.057618502] [imu_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-1] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-1] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-1] from 'base_link' to 'imu_link'
+[bt_navigator-11] [INFO] [1797253403.084663010] [bt_navigator]: 
+[bt_navigator-11] 	bt_navigator lifecycle node launched. 
+[bt_navigator-11] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-11] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-11] [INFO] [1797253403.089628314] [bt_navigator]: Creating
+[static_transform_publisher-2] [INFO] [1797253403.091251852] [laser_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-2] translation: ('0.122500', '0.000000', '0.245000')
+[static_transform_publisher-2] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-2] from 'base_link' to 'laser_link'
+[planner_server-9] [INFO] [1797253403.250865604] [planner_server]: 
+[planner_server-9] 	planner_server lifecycle node launched. 
+[planner_server-9] 	Waiting on external lifecycle transitions to activate
+[planner_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-9] [INFO] [1797253403.254413456] [planner_server]: Creating
+[lifecycle_manager-12] [INFO] [1797253403.300314542] [dynamic_manager]: Creating
+[controller_server-8] [INFO] [1797253403.317752548] [controller_server]: 
+[controller_server-8] 	controller_server lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-8] [INFO] [1797253403.339491870] [controller_server]: Creating controller server
+[lifecycle_manager-12] [INFO] [1797253403.368120875] [dynamic_manager]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[amcl-7] [INFO] [1797253403.412976680] [amcl]: 
+[amcl-7] 	amcl lifecycle node launched. 
+[amcl-7] 	Waiting on external lifecycle transitions to activate
+[amcl-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-7] [INFO] [1797253403.417374127] [amcl]: Creating
+[planner_server-9] [INFO] [1797253403.450987828] [global_costmap.global_costmap]: 
+[planner_server-9] 	global_costmap lifecycle node launched. 
+[planner_server-9] 	Waiting on external lifecycle transitions to activate
+[planner_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-9] [INFO] [1797253403.461412052] [global_costmap.global_costmap]: Creating Costmap
+[map_server-6] [INFO] [1797253403.465959743] [map_server]: 
+[map_server-6] 	map_server lifecycle node launched. 
+[map_server-6] 	Waiting on external lifecycle transitions to activate
+[map_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-6] [INFO] [1797253403.466411149] [map_server]: Creating
+[controller_server-8] [INFO] [1797253403.506440951] [local_costmap.local_costmap]: 
+[controller_server-8] 	local_costmap lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-8] [INFO] [1797253403.511270666] [local_costmap.local_costmap]: Creating Costmap
+[behavior_server-10] [INFO] [1797253403.527097743] [behavior_server]: 
+[behavior_server-10] 	behavior_server lifecycle node launched. 
+[behavior_server-10] 	Waiting on external lifecycle transitions to activate
+[behavior_server-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[lifecycle_manager-12] [INFO] [1797253403.534385518] [dynamic_manager]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-12] [INFO] [1797253403.534558004] [dynamic_manager]: [34m[1mConfiguring map_server[0m[0m
+[map_server-6] [INFO] [1797253403.537757878] [map_server]: Configuring
+[map_server-6] [INFO] [1797253403.538019134] [map_io]: Loading yaml file: /home/nvidia/amr_dynamic_ws/maps/room2.yaml
+[map_server-6] [INFO] [1797253403.538754484] [map_io]: resolution: 0.05
+[map_server-6] [INFO] [1797253403.538781941] [map_io]: origin[0]: -7.825
+[map_server-6] [INFO] [1797253403.538792949] [map_io]: origin[1]: -14.055
+[map_server-6] [INFO] [1797253403.538799030] [map_io]: origin[2]: 0
+[map_server-6] [INFO] [1797253403.538805462] [map_io]: free_thresh: 0.196
+[map_server-6] [INFO] [1797253403.538811094] [map_io]: occupied_thresh: 0.65
+[map_server-6] [INFO] [1797253403.538820790] [map_io]: mode: trinary
+[map_server-6] [INFO] [1797253403.538832215] [map_io]: negate: 0
+[map_server-6] [INFO] [1797253403.541664557] [map_io]: Loading image_file: /home/nvidia/amr_dynamic_ws/maps/room2.pgm
+[map_server-6] [INFO] [1797253403.544413089] [map_io]: Read map /home/nvidia/amr_dynamic_ws/maps/room2.pgm: 218 X 309 map @ 0.05 m/cell
+[lifecycle_manager-12] [INFO] [1797253403.576450135] [dynamic_manager]: [34m[1mConfiguring amcl[0m[0m
+[amcl-7] [INFO] [1797253403.577518135] [amcl]: Configuring
+[amcl-7] [INFO] [1797253403.577850049] [amcl]: initTransforms
+[amcl-7] [INFO] [1797253403.605113252] [amcl]: initPubSub
+[amcl-7] [INFO] [1797253403.629001568] [amcl]: Subscribed to map topic.
+[lifecycle_manager-12] [INFO] [1797253403.644596893] [dynamic_manager]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-8] [INFO] [1797253403.645571419] [controller_server]: Configuring controller interface
+[controller_server-8] [INFO] [1797253403.645657246] [controller_server]: getting progress checker plugins..
+[controller_server-8] [INFO] [1797253403.646173774] [controller_server]: getting goal checker plugins..
+[controller_server-8] [INFO] [1797253403.646541401] [controller_server]: Controller frequency set to 12.0000Hz
+[controller_server-8] [INFO] [1797253403.646683869] [local_costmap.local_costmap]: Configuring
+[controller_server-8] [INFO] [1797253403.673561845] [local_costmap.local_costmap]: Using plugin "obstacles"
+[controller_server-8] [INFO] [1797253403.684567846] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-8] [INFO] [1797253403.695010981] [local_costmap.local_costmap]: Initialized plugin "obstacles"
+[controller_server-8] [INFO] [1797253403.695156298] [local_costmap.local_costmap]: Using plugin "inflation"
+[controller_server-8] [INFO] [1797253403.697057284] [local_costmap.local_costmap]: Initialized plugin "inflation"
+[controller_server-8] [INFO] [1797253403.753228060] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-8] [INFO] [1797253403.754009428] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-8] [INFO] [1797253403.755008211] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-8] [INFO] [1797253403.758077393] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-8] [INFO] [1797253403.763644283] [controller_server]: Created controller : FollowPath of type dwb_core::DWBLocalPlanner
+[controller_server-8] [INFO] [1797253403.767042915] [controller_server]: Setting transform_tolerance to 0.300000
+[controller_server-8] [INFO] [1797253403.791661877] [controller_server]: Using critic "RotateToGoal" (dwb_critics::RotateToGoalCritic)
+[controller_server-8] [INFO] [1797253403.792838265] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253403.793107202] [controller_server]: Using critic "Oscillation" (dwb_critics::OscillationCritic)
+[controller_server-8] [INFO] [1797253403.793678035] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253403.793860313] [controller_server]: Using critic "ObstacleFootprint" (dwb_critics::ObstacleFootprintCritic)
+[controller_server-8] [INFO] [1797253403.794119937] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253403.794331303] [controller_server]: Using critic "BaseObstacle" (dwb_critics::BaseObstacleCritic)
+[controller_server-8] [INFO] [1797253403.794561582] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253403.794717843] [controller_server]: Using critic "PathAlign" (dwb_critics::PathAlignCritic)
+[controller_server-8] [INFO] [1797253403.795328710] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253403.795511595] [controller_server]: Using critic "GoalAlign" (dwb_critics::GoalAlignCritic)
+[controller_server-8] [INFO] [1797253403.796004026] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253403.796183936] [controller_server]: Using critic "PathDist" (dwb_critics::PathDistCritic)
+[controller_server-8] [INFO] [1797253403.796574092] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253403.796775890] [controller_server]: Using critic "GoalDist" (dwb_critics::GoalDistCritic)
+[controller_server-8] [INFO] [1797253403.797145149] [controller_server]: Critic plugin initialized
+[controller_server-8] [INFO] [1797253403.797201535] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-12] [INFO] [1797253403.819132511] [dynamic_manager]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-9] [INFO] [1797253403.820072763] [planner_server]: Configuring
+[planner_server-9] [INFO] [1797253403.820210496] [global_costmap.global_costmap]: Configuring
+[planner_server-9] [INFO] [1797253403.844301249] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-9] [INFO] [1797253403.855244112] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-9] [INFO] [1797253403.861106340] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-9] [INFO] [1797253403.861235368] [global_costmap.global_costmap]: Using plugin "obstacles"
+[planner_server-9] [INFO] [1797253403.862352586] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-9] [INFO] [1797253403.873960782] [global_costmap.global_costmap]: Initialized plugin "obstacles"
+[planner_server-9] [INFO] [1797253403.874089714] [global_costmap.global_costmap]: Using plugin "inflation"
+[planner_server-9] [INFO] [1797253403.875237621] [global_costmap.global_costmap]: Initialized plugin "inflation"
+[planner_server-9] [INFO] [1797253403.937293089] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-9] [INFO] [1797253403.937450822] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1797253403.938675499] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-12] [INFO] [1797253403.967079057] [dynamic_manager]: [34m[1mConfiguring behavior_server[0m[0m
+[behavior_server-10] [INFO] [1797253403.968013614] [behavior_server]: Configuring
+[behavior_server-10] [INFO] [1797253403.985805903] [behavior_server]: Creating behavior plugin wait of type nav2_behaviors::Wait
+[behavior_server-10] [INFO] [1797253404.012743240] [behavior_server]: Configuring wait
+[lifecycle_manager-12] [INFO] [1797253404.036840201] [dynamic_manager]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-11] [INFO] [1797253404.037770758] [bt_navigator]: Configuring
+[bt_navigator-11] [INFO] [1797253404.062459802] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-11] [WARN] [1797253404.075900629] [bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-11] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[lifecycle_manager-12] [INFO] [1797253404.262325313] [dynamic_manager]: [34m[1mActivating map_server[0m[0m
+[map_server-6] [INFO] [1797253404.264693386] [map_server]: Activating
+[map_server-6] [INFO] [1797253404.266594436] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797253404.267004977] [amcl]: Received a 218 X 309 map @ 0.050 m/pix
+[planner_server-9] [INFO] [1797253404.267052850] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 218 X 309 at 0.050000 m/pix
+[lifecycle_manager-12] [INFO] [1797253404.384793447] [dynamic_manager]: Server map_server connected with bond.
+[lifecycle_manager-12] [INFO] [1797253404.385007086] [dynamic_manager]: [34m[1mActivating amcl[0m[0m
+[amcl-7] [INFO] [1797253404.386112495] [amcl]: Activating
+[amcl-7] [INFO] [1797253404.386237971] [amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1797253404.507081863] [dynamic_manager]: Server amcl connected with bond.
+[lifecycle_manager-12] [INFO] [1797253404.507233900] [dynamic_manager]: [34m[1mActivating controller_server[0m[0m
+[controller_server-8] [INFO] [1797253404.509824667] [controller_server]: Activating
+[controller_server-8] [INFO] [1797253404.509999265] [local_costmap.local_costmap]: Activating
+[controller_server-8] [INFO] [1797253404.510038946] [local_costmap.local_costmap]: Checking transform
+[controller_server-8] [INFO] [1797253404.510193030] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1797253405.010298102] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rplidar_composition-5] [INFO] [1797253405.487360738] [rplidar_node]: RPLIDAR S/N: 85AEFA89C7E19EC8BCE499F00E795670
+[rplidar_composition-5] [INFO] [1797253405.487536871] [rplidar_node]: Firmware Ver: 1.29
+[rplidar_composition-5] [INFO] [1797253405.487569096] [rplidar_node]: Hardware Rev: 7
+[rplidar_composition-5] [INFO] [1797253405.488986068] [rplidar_node]: RPLidar health status : '0'
+[rplidar_composition-5] [INFO] [1797253405.489036629] [rplidar_node]: Start
+[controller_server-8] [INFO] [1797253405.510416740] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1797253406.010390413] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rplidar_composition-5] [INFO] [1797253406.032662998] [rplidar_node]: current scan mode: Sensitivity, max_distance: 12.0 m, Point number: 7.9K , angle_compensate: 2, flip_x_axis 0
+[controller_server-8] [INFO] [1797253406.510391251] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1797253407.011312085] [local_costmap.local_costmap]: start
+[controller_server-8] [INFO] [1797253407.169781190] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1797253407.299114940] [dynamic_manager]: Server controller_server connected with bond.
+[lifecycle_manager-12] [INFO] [1797253407.299447174] [dynamic_manager]: [34m[1mActivating planner_server[0m[0m
+[planner_server-9] [INFO] [1797253407.301772077] [planner_server]: Activating
+[planner_server-9] [INFO] [1797253407.302135416] [global_costmap.global_costmap]: Activating
+[planner_server-9] [INFO] [1797253407.302221019] [global_costmap.global_costmap]: Checking transform
+[planner_server-9] [INFO] [1797253407.302546533] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797253407.392577127] [amcl]: createLaserObject
+[amcl-7] [WARN] [1797253407.452463888] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253407.802684108] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253408.302561450] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253408.802596267] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253409.302556903] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253409.492301555] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253409.802580261] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253410.302573247] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253410.802623162] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253411.302618738] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253411.591835036] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253411.802583943] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253412.302551226] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253412.802573486] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253413.302588096] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253413.691836759] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253413.802570351] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253414.302562941] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253414.802552745] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253415.302560532] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253415.692387832] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253415.802550813] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253416.302572069] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253416.802550155] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253417.302568048] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253417.791759913] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253417.802564307] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253418.302580917] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253418.802567092] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253419.302552338] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253419.802573615] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253419.891695312] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253420.302564970] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253420.802552355] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253421.302570172] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253421.802590419] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253421.991748286] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253422.302568231] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253422.802569082] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253423.302560683] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253423.802576668] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253424.092142842] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253424.302596363] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253424.802572567] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253425.302559042] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253425.802566316] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253426.193082924] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253426.302596213] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253426.802558299] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253427.302563776] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253427.802566020] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253428.291837119] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253428.302595271] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253428.802592935] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253429.302577830] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253429.802554051] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253430.302565759] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253430.325532602] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253430.802612890] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253431.302563346] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253431.802581930] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253432.302583839] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253432.425247637] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253432.802583027] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253433.302556197] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253433.802584663] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253434.302583590] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253434.525174331] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253434.802575892] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253435.302568384] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253435.802590092] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253436.302571029] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253436.525600340] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253436.802583165] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253437.302537474] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253437.802610985] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253438.302558315] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253438.625416675] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253438.802584429] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253439.302562381] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253439.802596365] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253440.302559080] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253440.725355226] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253440.802594693] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253441.302591871] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253441.802590520] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253442.302575151] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253442.802591621] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253442.825881000] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253443.302581785] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253443.802588460] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253444.302609693] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253444.802581292] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253444.925242809] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253445.302601627] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253445.802594567] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253446.302552465] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253446.802617917] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253446.925609650] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253447.302583300] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253447.802560842] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253448.302559279] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253448.802560051] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253449.024990416] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253449.302569269] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253449.802549461] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253450.302587605] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253450.802553298] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253451.025783781] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253451.302582319] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253451.802650092] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253452.302585635] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253452.802573498] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797253453.125075948] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797253453.302552400] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253453.802555173] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797253454.302565496] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797253454.527415351] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797253454.528329587] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797253454.527765 but the latest data is at time 1797253454.513367, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797253454.528450711] [amcl]: Setting pose (1797253454.528445): 1.807 -0.384 -1.059
+[planner_server-9] [INFO] [1797253454.803051577] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1797253454.773117 but the earliest data is at time 1797253455.078904, when looking up transform from frame [base_link] to frame [map]
+[planner_server-9] [INFO] [1797253455.303372435] [global_costmap.global_costmap]: start
+[planner_server-9] [INFO] [1797253455.561464608] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1797253455.568177419] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1797253455.690956212] [dynamic_manager]: Server planner_server connected with bond.
+[lifecycle_manager-12] [INFO] [1797253455.691310462] [dynamic_manager]: [34m[1mActivating behavior_server[0m[0m
+[behavior_server-10] [INFO] [1797253455.693957551] [behavior_server]: Activating
+[behavior_server-10] [INFO] [1797253455.694191318] [behavior_server]: Activating wait
+[behavior_server-10] [INFO] [1797253455.694326362] [behavior_server]: Creating bond (behavior_server) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1797253455.825830315] [dynamic_manager]: Server behavior_server connected with bond.
+[lifecycle_manager-12] [INFO] [1797253455.826176373] [dynamic_manager]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-11] [INFO] [1797253455.828592638] [bt_navigator]: Activating
+[bt_navigator-11] [INFO] [1797253455.919091221] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-12] [INFO] [1797253456.034055760] [dynamic_manager]: Server bt_navigator connected with bond.
+[lifecycle_manager-12] [INFO] [1797253456.034393338] [dynamic_manager]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-12] [INFO] [1797253456.034469181] [dynamic_manager]: [34m[1mCreating bond timer...[0m[0m
+[amcl-7] [INFO] [1797253462.181213102] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797253462.181936548] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797253462.181600 but the latest data is at time 1797253462.123240, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797253462.182045063] [amcl]: Setting pose (1797253462.182037): 1.184 0.105 -1.547
+[bt_navigator-11] [INFO] [1797253479.286917195] [bt_navigator]: Begin navigating from current location (1.14, 0.09) to (1.29, -4.17)
+[controller_server-8] [INFO] [1797253479.311795578] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [WARN] [1797253479.312187237] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[controller_server-8] [WARN] [1797253479.312249159] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-8] [INFO] [1797253479.729983296] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253480.063296806] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253480.396613866] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253480.813396963] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253481.146608772] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253481.479986856] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253481.896616571] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253482.229958941] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253482.563305566] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253482.896623391] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253483.313277838] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253483.646626254] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253483.979968077] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253484.396614394] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253484.729973816] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253485.063299284] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253485.479972031] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253485.813293818] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253486.146615061] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253486.563303837] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253486.896630711] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253487.229964559] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797253487.397330336] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797253487.397979604] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797253487.421601211] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797253488.422635648] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797253488.460340623] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797253488.878870699] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253489.212205407] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253489.545536404] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253489.962234966] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253490.295855377] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253490.628897178] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253491.045520824] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253491.378848008] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253491.712167800] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253492.128828884] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253492.462182339] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253492.795800986] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253493.128890081] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253493.545588122] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253493.878832772] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253494.212180752] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253494.628869415] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253494.962209906] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253495.295607517] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253495.712194574] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253496.045547320] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253496.378874367] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797253496.462648310] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797253496.463276617] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797253496.479947038] [behavior_server]: Running wait
+[behavior_server-10] [INFO] [1797253497.480675304] [behavior_server]: wait completed successfully
+[controller_server-8] [INFO] [1797253497.519373971] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797253497.937951420] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253498.271289312] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253498.604633444] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253499.021287056] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253499.354622834] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253499.687972437] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253500.104624606] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253500.437935198] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253500.771258558] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253501.187945734] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253501.521262083] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253501.854611650] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253502.187942368] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253502.604988879] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253502.937928640] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253503.271241818] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253503.687921660] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253504.021243702] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253504.354620817] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253504.771279984] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253505.104652809] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797253505.437951840] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797253505.521711730] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797253505.522343077] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[behavior_server-10] [INFO] [1797253505.539978903] [behavior_server]: Running wait
+[bt_navigator-11] [ERROR] [1797253505.799328033] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for wait in node halt!
+[bt_navigator-11] [INFO] [1797253505.801567716] [bt_navigator]: [navigate_to_pose] [ActionServer] Client requested to cancel the goal. Cancelling.
+[bt_navigator-11] [INFO] [1797253505.802406269] [bt_navigator]: Goal canceled
+[behavior_server-10] [INFO] [1797253505.840436947] [behavior_server]: Canceling wait
+[behavior_server-10] [INFO] [1797253505.840840895] [behavior_server]: [wait] [ActionServer] Client requested to cancel the goal. Cancelling.

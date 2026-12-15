@@ -1,0 +1,903 @@
+[INFO] [launch]: All log files can be found below /home/nvidia/.ros/log/2026-12-14-12-30-32-286449-nvidia-9524
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [bridge-1]: process started with pid [9528]
+[INFO] [ekf_node-2]: process started with pid [9529]
+[INFO] [rplidar_composition-3]: process started with pid [9530]
+[INFO] [static_transform_publisher-4]: process started with pid [9531]
+[INFO] [static_transform_publisher-5]: process started with pid [9532]
+[INFO] [map_server-6]: process started with pid [9533]
+[INFO] [amcl-7]: process started with pid [9534]
+[INFO] [controller_server-8]: process started with pid [9535]
+[INFO] [planner_server-9]: process started with pid [9544]
+[INFO] [bt_navigator-10]: process started with pid [9545]
+[INFO] [lifecycle_manager-11]: process started with pid [9572]
+[static_transform_publisher-4] [INFO] [1797231632.594256065] [imu_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-4] translation: ('0.000000', '0.000000', '0.000000')
+[static_transform_publisher-4] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-4] from 'base_link' to 'imu_link'
+[rplidar_composition-3] [INFO] [1797231632.618269357] [rplidar_node]: RPLIDAR running on ROS 2 package rplidar_ros. SDK Version: '1.12.0'
+[static_transform_publisher-5] [INFO] [1797231632.634577605] [laser_link_mount]: Spinning until stopped - publishing transform
+[static_transform_publisher-5] translation: ('0.122500', '0.000000', '0.245000')
+[static_transform_publisher-5] rotation: ('0.000000', '0.000000', '0.000000', '1.000000')
+[static_transform_publisher-5] from 'base_link' to 'laser_link'
+[map_server-6] [INFO] [1797231632.775298349] [map_server]: 
+[map_server-6] 	map_server lifecycle node launched. 
+[map_server-6] 	Waiting on external lifecycle transitions to activate
+[map_server-6] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[map_server-6] [INFO] [1797231632.775714005] [map_server]: Creating
+[amcl-7] [INFO] [1797231632.780494576] [amcl]: 
+[amcl-7] 	amcl lifecycle node launched. 
+[amcl-7] 	Waiting on external lifecycle transitions to activate
+[amcl-7] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[amcl-7] [INFO] [1797231632.795727380] [amcl]: Creating
+[lifecycle_manager-11] [INFO] [1797231632.841678660] [navigation_manager]: Creating
+[lifecycle_manager-11] [INFO] [1797231632.867539892] [navigation_manager]: [34m[1mCreating and initializing lifecycle service clients[0m[0m
+[controller_server-8] [INFO] [1797231632.896032566] [controller_server]: 
+[controller_server-8] 	controller_server lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-9] [INFO] [1797231632.924752348] [planner_server]: 
+[planner_server-9] 	planner_server lifecycle node launched. 
+[planner_server-9] 	Waiting on external lifecycle transitions to activate
+[planner_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-9] [INFO] [1797231632.932614770] [planner_server]: Creating
+[controller_server-8] [INFO] [1797231632.933393761] [controller_server]: Creating controller server
+[lifecycle_manager-11] [INFO] [1797231633.002801971] [navigation_manager]: [34m[1mStarting managed nodes bringup...[0m[0m
+[lifecycle_manager-11] [INFO] [1797231633.002987318] [navigation_manager]: [34m[1mConfiguring map_server[0m[0m
+[map_server-6] [INFO] [1797231633.004220622] [map_server]: Configuring
+[map_server-6] [INFO] [1797231633.005452294] [map_io]: Loading yaml file: /home/nvidia/amr_jazzy_ws/maps/room2.yaml
+[map_server-6] [INFO] [1797231633.006293302] [map_io]: resolution: 0.05
+[map_server-6] [INFO] [1797231633.006367959] [map_io]: origin[0]: -7.825
+[map_server-6] [INFO] [1797231633.006385048] [map_io]: origin[1]: -14.055
+[map_server-6] [INFO] [1797231633.009290031] [map_io]: origin[2]: 0
+[map_server-6] [INFO] [1797231633.009315984] [map_io]: free_thresh: 0.196
+[map_server-6] [INFO] [1797231633.009323216] [map_io]: occupied_thresh: 0.65
+[map_server-6] [INFO] [1797231633.009343216] [map_io]: mode: trinary
+[map_server-6] [INFO] [1797231633.009356560] [map_io]: negate: 0
+[map_server-6] [INFO] [1797231633.009982492] [map_io]: Loading image_file: /home/nvidia/amr_jazzy_ws/maps/room2.pgm
+[map_server-6] [INFO] [1797231633.021564762] [map_io]: Read map /home/nvidia/amr_jazzy_ws/maps/room2.pgm: 218 X 309 map @ 0.05 m/cell
+[bt_navigator-10] [INFO] [1797231633.025497125] [bt_navigator]: 
+[bt_navigator-10] 	bt_navigator lifecycle node launched. 
+[bt_navigator-10] 	Waiting on external lifecycle transitions to activate
+[bt_navigator-10] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[bt_navigator-10] [INFO] [1797231633.027696911] [bt_navigator]: Creating
+[planner_server-9] [INFO] [1797231633.033961511] [global_costmap.global_costmap]: 
+[planner_server-9] 	global_costmap lifecycle node launched. 
+[planner_server-9] 	Waiting on external lifecycle transitions to activate
+[planner_server-9] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[planner_server-9] [INFO] [1797231633.047227781] [global_costmap.global_costmap]: Creating Costmap
+[controller_server-8] [INFO] [1797231633.079423597] [local_costmap.local_costmap]: 
+[controller_server-8] 	local_costmap lifecycle node launched. 
+[controller_server-8] 	Waiting on external lifecycle transitions to activate
+[controller_server-8] 	See https://design.ros2.org/articles/node_lifecycle.html for more information.
+[controller_server-8] [INFO] [1797231633.080938442] [local_costmap.local_costmap]: Creating Costmap
+[lifecycle_manager-11] [INFO] [1797231633.088076690] [navigation_manager]: [34m[1mConfiguring amcl[0m[0m
+[amcl-7] [INFO] [1797231633.088994884] [amcl]: Configuring
+[amcl-7] [INFO] [1797231633.089290345] [amcl]: initTransforms
+[amcl-7] [INFO] [1797231633.127526661] [amcl]: initPubSub
+[amcl-7] [INFO] [1797231633.181706161] [amcl]: Subscribed to map topic.
+[lifecycle_manager-11] [INFO] [1797231633.200923489] [navigation_manager]: [34m[1mConfiguring controller_server[0m[0m
+[controller_server-8] [INFO] [1797231633.201881107] [controller_server]: Configuring controller interface
+[controller_server-8] [INFO] [1797231633.201969493] [controller_server]: getting progress checker plugins..
+[controller_server-8] [INFO] [1797231633.203219821] [controller_server]: getting goal checker plugins..
+[controller_server-8] [INFO] [1797231633.204412516] [controller_server]: Controller frequency set to 10.0000Hz
+[controller_server-8] [INFO] [1797231633.204583175] [local_costmap.local_costmap]: Configuring
+[controller_server-8] [INFO] [1797231633.223749013] [local_costmap.local_costmap]: Using plugin "obstacles"
+[controller_server-8] [INFO] [1797231633.270246447] [local_costmap.local_costmap]: Subscribed to Topics: scan
+[controller_server-8] [INFO] [1797231633.280915739] [local_costmap.local_costmap]: Initialized plugin "obstacles"
+[controller_server-8] [INFO] [1797231633.281051710] [local_costmap.local_costmap]: Using plugin "inflation"
+[controller_server-8] [INFO] [1797231633.282522458] [local_costmap.local_costmap]: Initialized plugin "inflation"
+[controller_server-8] [INFO] [1797231633.358692267] [controller_server]: Created progress_checker : progress_checker of type nav2_controller::SimpleProgressChecker
+[controller_server-8] [INFO] [1797231633.360934326] [controller_server]: Controller Server has progress_checker  progress checkers available.
+[controller_server-8] [INFO] [1797231633.364057073] [controller_server]: Created goal checker : goal_checker of type nav2_controller::SimpleGoalChecker
+[controller_server-8] [INFO] [1797231633.365720081] [controller_server]: Controller Server has goal_checker  goal checkers available.
+[controller_server-8] [INFO] [1797231633.374945602] [controller_server]: Created controller : FollowPath of type nav2_regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1797231633.394137361] [controller_server]: Controller Server has FollowPath  controllers available.
+[lifecycle_manager-11] [INFO] [1797231633.426820354] [navigation_manager]: [34m[1mConfiguring planner_server[0m[0m
+[planner_server-9] [INFO] [1797231633.427987608] [planner_server]: Configuring
+[planner_server-9] [INFO] [1797231633.428137819] [global_costmap.global_costmap]: Configuring
+[planner_server-9] [INFO] [1797231633.449060971] [global_costmap.global_costmap]: Using plugin "static_layer"
+[planner_server-9] [INFO] [1797231633.460286018] [global_costmap.global_costmap]: Subscribing to the map topic (/map) with transient local durability
+[planner_server-9] [INFO] [1797231633.466211891] [global_costmap.global_costmap]: Initialized plugin "static_layer"
+[planner_server-9] [INFO] [1797231633.466369303] [global_costmap.global_costmap]: Using plugin "obstacles"
+[planner_server-9] [INFO] [1797231633.467770225] [global_costmap.global_costmap]: Subscribed to Topics: scan
+[planner_server-9] [INFO] [1797231633.478088215] [global_costmap.global_costmap]: Initialized plugin "obstacles"
+[planner_server-9] [INFO] [1797231633.478217433] [global_costmap.global_costmap]: Using plugin "inflation"
+[planner_server-9] [INFO] [1797231633.479595860] [global_costmap.global_costmap]: Initialized plugin "inflation"
+[planner_server-9] [INFO] [1797231633.541622934] [planner_server]: Created global planner plugin GridBased of type nav2_navfn_planner::NavfnPlanner
+[planner_server-9] [INFO] [1797231633.541786905] [planner_server]: Configuring plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1797231633.543168628] [planner_server]: Planner Server has GridBased  planners available.
+[lifecycle_manager-11] [INFO] [1797231633.571619988] [navigation_manager]: [34m[1mConfiguring bt_navigator[0m[0m
+[bt_navigator-10] [INFO] [1797231633.572584134] [bt_navigator]: Configuring
+[bt_navigator-10] [INFO] [1797231633.593396180] [bt_navigator]: Creating navigator id navigate_to_pose of type nav2_bt_navigator::NavigateToPoseNavigator
+[bt_navigator-10] [WARN] [1797231633.625293591] [bt_navigator]: Error_code parameters were not set. Using default values of: follow_path_error_code compute_path_error_code
+[bt_navigator-10] Make sure these match your BT and there are not other sources of error codes youreported to your application
+[lifecycle_manager-11] [INFO] [1797231634.046556144] [navigation_manager]: [34m[1mActivating map_server[0m[0m
+[map_server-6] [INFO] [1797231634.047553347] [map_server]: Activating
+[map_server-6] [INFO] [1797231634.050078995] [map_server]: Creating bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797231634.051636977] [amcl]: Received a 218 X 309 map @ 0.050 m/pix
+[planner_server-9] [INFO] [1797231634.051701266] [global_costmap.global_costmap]: StaticLayer: Resizing costmap to 218 X 309 at 0.050000 m/pix
+[lifecycle_manager-11] [INFO] [1797231634.176877513] [navigation_manager]: Server map_server connected with bond.
+[lifecycle_manager-11] [INFO] [1797231634.177225168] [navigation_manager]: [34m[1mActivating amcl[0m[0m
+[amcl-7] [INFO] [1797231634.178899952] [amcl]: Activating
+[amcl-7] [INFO] [1797231634.179213910] [amcl]: Creating bond (amcl) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1797231634.303282840] [navigation_manager]: Server amcl connected with bond.
+[lifecycle_manager-11] [INFO] [1797231634.303705952] [navigation_manager]: [34m[1mActivating controller_server[0m[0m
+[controller_server-8] [INFO] [1797231634.305543427] [controller_server]: Activating
+[controller_server-8] [INFO] [1797231634.305728486] [local_costmap.local_costmap]: Activating
+[controller_server-8] [INFO] [1797231634.305782343] [local_costmap.local_costmap]: Checking transform
+[controller_server-8] [INFO] [1797231634.305955755] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1797231634.806266431] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rplidar_composition-3] [INFO] [1797231635.135916405] [rplidar_node]: RPLIDAR S/N: 85AEFA89C7E19EC8BCE499F00E795670
+[rplidar_composition-3] [INFO] [1797231635.136278588] [rplidar_node]: Firmware Ver: 1.29
+[rplidar_composition-3] [INFO] [1797231635.136329533] [rplidar_node]: Hardware Rev: 7
+[rplidar_composition-3] [INFO] [1797231635.137770104] [rplidar_node]: RPLidar health status : '0'
+[rplidar_composition-3] [INFO] [1797231635.137844281] [rplidar_node]: Start
+[controller_server-8] [INFO] [1797231635.306142116] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[rplidar_composition-3] [INFO] [1797231635.681610429] [rplidar_node]: current scan mode: Sensitivity, max_distance: 12.0 m, Point number: 7.9K , angle_compensate: 2, flip_x_axis 0
+[controller_server-8] [INFO] [1797231635.806146437] [local_costmap.local_costmap]: Timed out waiting for transform from base_link to odom to become available, tf error: Invalid frame ID "odom" passed to canTransform argument target_frame - frame does not exist
+[controller_server-8] [INFO] [1797231636.307003662] [local_costmap.local_costmap]: start
+[controller_server-8] [INFO] [1797231636.513768689] [controller_server]: Activating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1797231636.514134776] [controller_server]: Creating bond (controller_server) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1797231636.629682865] [navigation_manager]: Server controller_server connected with bond.
+[lifecycle_manager-11] [INFO] [1797231636.630018647] [navigation_manager]: [34m[1mActivating planner_server[0m[0m
+[planner_server-9] [INFO] [1797231636.632015165] [planner_server]: Activating
+[planner_server-9] [INFO] [1797231636.632360100] [global_costmap.global_costmap]: Activating
+[planner_server-9] [INFO] [1797231636.632443749] [global_costmap.global_costmap]: Checking transform
+[planner_server-9] [INFO] [1797231636.632769067] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797231637.033690975] [amcl]: createLaserObject
+[amcl-7] [WARN] [1797231637.091671886] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797231637.132896990] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231637.632808515] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231638.132787429] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231638.632854016] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231639.132799860] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797231639.200266484] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797231639.632782208] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231640.133049261] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231640.632769159] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231641.132828804] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797231641.299956989] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797231641.632833494] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231642.132762851] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231642.632806377] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231643.132843531] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797231643.300320258] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797231643.632883428] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231644.132830584] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231644.632791235] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231645.132791979] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797231645.333405418] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797231645.632784202] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231646.132779782] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231646.632764344] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231647.132793416] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797231647.433537684] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797231647.632801615] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231648.132816850] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231648.632796460] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231649.132796739] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797231649.467186485] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797231649.632789776] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231650.132806235] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231650.632731323] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231651.132725210] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [WARN] [1797231651.600120431] [amcl]: AMCL cannot publish a pose or update the transform. Please set the initial pose...
+[planner_server-9] [INFO] [1797231651.632740688] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231652.132906438] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231652.632807246] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[planner_server-9] [INFO] [1797231653.132801780] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Invalid frame ID "map" passed to canTransform argument target_frame - frame does not exist
+[amcl-7] [INFO] [1797231653.275292914] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797231653.276044160] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797231653.275627 but the latest data is at time 1797231653.237061, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797231653.276150434] [amcl]: Setting pose (1797231653.276143): -1.017 -11.763 3.072
+[planner_server-9] [INFO] [1797231653.633181818] [global_costmap.global_costmap]: Timed out waiting for transform from base_link to map to become available, tf error: Lookup would require extrapolation into the past.  Requested time 1797231653.585977 but the earliest data is at time 1797231653.811106, when looking up transform from frame [base_link] to frame [map]
+[planner_server-9] [INFO] [1797231654.133730719] [global_costmap.global_costmap]: start
+[planner_server-9] [INFO] [1797231655.142170429] [planner_server]: Activating plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1797231655.148848473] [planner_server]: Creating bond (planner_server) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1797231655.269715518] [navigation_manager]: Server planner_server connected with bond.
+[lifecycle_manager-11] [INFO] [1797231655.270081797] [navigation_manager]: [34m[1mActivating bt_navigator[0m[0m
+[bt_navigator-10] [INFO] [1797231655.271899079] [bt_navigator]: Activating
+[bt_navigator-10] [INFO] [1797231655.350436089] [bt_navigator]: Creating bond (bt_navigator) to lifecycle manager.
+[lifecycle_manager-11] [INFO] [1797231655.463107142] [navigation_manager]: Server bt_navigator connected with bond.
+[lifecycle_manager-11] [INFO] [1797231655.463445548] [navigation_manager]: [34m[1mManaged nodes are active[0m[0m
+[lifecycle_manager-11] [INFO] [1797231655.463515662] [navigation_manager]: [34m[1mCreating bond timer...[0m[0m
+[bt_navigator-10] [INFO] [1797231695.126159630] [bt_navigator]: Begin navigating from current location (-1.02, -11.77) to (1.00, -1.89)
+[controller_server-8] [INFO] [1797231695.153335025] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [WARN] [1797231695.153679895] [controller_server]: No goal checker was specified in parameter 'current_goal_checker'. Server will use only plugin loaded goal_checker . This warning will appear once.
+[controller_server-8] [WARN] [1797231695.153740760] [controller_server]: No progress checker was specified in parameter 'current_progress_checker'. Server will use only plugin loaded progress_checker . This warning will appear once.
+[controller_server-8] [INFO] [1797231696.254216961] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231697.254230272] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231698.254212269] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231699.354205621] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231700.354207840] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231701.354217946] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231702.354199588] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231703.454226660] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231704.454223277] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231705.454211814] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231706.554206127] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231707.554224200] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231708.554205617] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231709.554184618] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231710.654281265] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231711.654221482] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231712.654223061] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231713.754194310] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231714.754215763] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797231715.254919008] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797231715.255551435] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[bt_navigator-10] [WARN] [1797231715.278431195] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-10] [ERROR] [1797231715.279368555] [bt_navigator]: Goal failed
+[bridge-1] Traceback (most recent call last):
+[bridge-1]   File "/home/nvidia/amr_jazzy_ws/install/amr_serial/lib/amr_serial/bridge", line 128, in <module>
+[bridge-1]     main()
+[bridge-1]   File "/home/nvidia/amr_jazzy_ws/install/amr_serial/lib/amr_serial/bridge", line 118, in main
+[bridge-1]     rclpy.spin(node)
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/__init__.py", line 247, in spin
+[bridge-1]     executor.spin_once()
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 934, in spin_once
+[bridge-1]     self._spin_once_impl(timeout_sec)
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 915, in _spin_once_impl
+[bridge-1]     handler, entity, node = self.wait_for_ready_callbacks(
+[bridge-1]                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 885, in wait_for_ready_callbacks
+[bridge-1]     return next(self._cb_iter)
+[bridge-1]            ^^^^^^^^^^^^^^^^^^^
+[bridge-1]   File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 793, in _wait_for_ready_callbacks
+[bridge-1]     raise ExternalShutdownException()
+[bridge-1] rclpy.executors.ExternalShutdownException
+[controller_server-8] [INFO] [1797231784.293594745] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231783.992 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [INFO] [1797231784.293594681] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231783.992 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[ERROR] [bridge-1]: process has died [pid 9528, exit code 1, cmd '/home/nvidia/amr_jazzy_ws/install/amr_serial/lib/amr_serial/bridge --ros-args --params-file /home/nvidia/amr_jazzy_ws/gyro.yaml -r odom:=wheel/odom -r cmd_vel:=/disconnected_motor_input'].
+[amcl-7] [INFO] [1797231815.794873884] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797231815.795501894] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797231815.795202 but the latest data is at time 1797231815.724455, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797231815.795598568] [amcl]: Setting pose (1797231815.795593): -1.016 -11.739 -3.093
+[amcl-7] [INFO] [1797231821.657431022] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797231821.658741603] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797231821.658451 but the latest data is at time 1797231821.624448, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797231821.658852069] [amcl]: Setting pose (1797231821.658846): -1.016 -11.739 2.868
+[amcl-7] [INFO] [1797231828.350636979] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797231828.351230685] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797231828.350968 but the latest data is at time 1797231828.284780, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797231828.351319806] [amcl]: Setting pose (1797231828.351312): -1.035 -11.734 -3.124
+[bt_navigator-10] [INFO] [1797231833.978944909] [bt_navigator]: Begin navigating from current location (-1.03, -11.76) to (0.90, -6.34)
+[controller_server-8] [INFO] [1797231834.002859028] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797231835.103615423] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231836.103644469] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231837.103644101] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231838.203632080] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231839.203636437] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231840.203608308] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231841.203613518] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231842.303661281] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231843.303625871] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231844.303626617] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231845.403644730] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231846.403638488] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231847.403625680] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231848.403626244] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231849.503622606] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231850.503620791] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231851.503612891] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231852.603648948] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231853.603594413] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231854.603796614] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231855.603601843] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231856.703622773] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231857.703625308] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231858.703606588] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231859.803651792] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231860.803638407] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231861.803638842] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231862.803613800] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231863.903619013] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231864.903623722] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231865.903624266] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231867.003594488] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231868.003636816] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231869.003631011] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231870.003612912] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231871.103616779] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231872.103621200] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231873.103633746] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231874.203740608] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231875.203630358] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231876.203624810] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231877.203627738] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231878.303633300] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231879.303615643] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231880.303611646] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231881.403619242] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231882.403616198] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231883.403603293] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231884.403616464] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231885.503657612] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231886.503627127] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231887.503605854] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231888.603638700] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231889.603792142] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231890.603622024] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231891.603594016] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231892.703936162] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231893.703639439] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231894.703632860] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231895.803606348] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231896.803619186] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231897.803617045] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231898.803608403] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231899.903606517] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231900.903610029] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231901.903622177] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231903.003617463] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231904.003605028] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231905.003614382] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231906.003680822] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231907.103625596] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231908.103603068] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231909.103636441] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231910.203600596] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231911.203620299] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231912.203601950] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231913.203612494] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231914.303661949] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231915.303622630] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231916.303603372] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231917.403614416] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797231918.403602000] [controller_server]: Passing new path to controller.
+[planner_server-9] [WARN] [1797231919.352065429] [planner_server]: GridBased plugin failed to plan from (2.08, -6.74) to (0.90, -6.34): "Failed to create plan with tolerance of: 0.150000"
+[planner_server-9] [WARN] [1797231919.352298073] [planner_server]: [compute_path_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-10] [ERROR] [1797231919.391318793] [bt_navigator_navigate_to_pose_rclcpp_node]: Failed to get result for follow_path in node halt!
+[bt_navigator-10] [WARN] [1797231919.391848753] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-10] [ERROR] [1797231919.392119222] [bt_navigator]: Goal failed
+[controller_server-8] [INFO] [1797231919.403587117] [controller_server]: Cancellation was successful. Stopping the robot.
+[controller_server-8] [INFO] [1797231919.403748592] [controller_server]: [follow_path] [ActionServer] Client requested to cancel the goal. Cancelling.
+[planner_server-9] [INFO] [1797231920.132531929] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231919.831 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-8] [INFO] [1797231920.132530905] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231919.831 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [INFO] [1797231924.653028775] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231924.351 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-8] [INFO] [1797231924.653028839] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231924.351 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231927.134293348] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[planner_server-9] [WARN] [1797231928.134273544] [global_costmap.global_costmap]: Sensor origin at (3.72, -6.59) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [INFO] [1797231928.927350113] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231928.626 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-8] [INFO] [1797231928.927350433] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231928.626 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231929.134294858] [global_costmap.global_costmap]: Sensor origin at (3.79, -6.72) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231930.134165735] [global_costmap.global_costmap]: Sensor origin at (3.67, -7.73) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[controller_server-8] [INFO] [1797231933.189114274] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231932.887 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [INFO] [1797231933.189116194] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231932.887 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-8] [INFO] [1797231937.193454761] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231936.892 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [INFO] [1797231937.193456009] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231936.892 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-8] [INFO] [1797231941.454613669] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231941.153 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [INFO] [1797231941.454613157] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231941.153 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231943.134151504] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[planner_server-9] [WARN] [1797231943.134274866] [global_costmap.global_costmap]: Sensor origin at (3.60, -5.44) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[controller_server-8] [INFO] [1797231945.729069608] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231945.427 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [INFO] [1797231945.729071624] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231945.427 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231948.134177602] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[planner_server-9] [WARN] [1797231948.134419846] [global_costmap.global_costmap]: Sensor origin at (4.12, -7.80) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231949.134279027] [global_costmap.global_costmap]: Sensor origin at (3.65, -10.86) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [INFO] [1797231949.990901687] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231949.689 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-8] [INFO] [1797231949.991042553] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231949.689 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231950.134297729] [global_costmap.global_costmap]: Sensor origin at (3.14, -10.85) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[controller_server-8] [INFO] [1797231954.265160193] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231953.963 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [INFO] [1797231954.265160129] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231953.963 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231955.134293441] [global_costmap.global_costmap]: Sensor origin at (4.11, -8.22) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231958.134260794] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[planner_server-9] [INFO] [1797231958.526858715] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231958.225 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-8] [INFO] [1797231958.527028958] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231958.225 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231961.134316480] [global_costmap.global_costmap]: Sensor origin at (4.33, -8.52) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231962.134456629] [global_costmap.global_costmap]: Sensor origin at (3.57, -9.52) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [INFO] [1797231962.789306714] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231962.488 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-8] [INFO] [1797231962.789307962] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231962.488 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231963.134310692] [global_costmap.global_costmap]: Sensor origin at (3.26, -13.54) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231965.134294975] [global_costmap.global_costmap]: Sensor origin at (4.67, -5.50) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231966.134272905] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[planner_server-9] [WARN] [1797231966.134535469] [global_costmap.global_costmap]: Sensor origin at (-1.31, 2.03) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [INFO] [1797231967.050523904] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231966.749 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-8] [INFO] [1797231967.050522656] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231966.749 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231968.134229976] [global_costmap.global_costmap]: Sensor origin at (-2.53, 1.54) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231969.134308734] [global_costmap.global_costmap]: Sensor origin at (4.71, -9.40) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231970.134382786] [global_costmap.global_costmap]: Sensor origin at (3.89, -4.12) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [INFO] [1797231971.067252761] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231970.765 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231971.134301089] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[controller_server-8] [INFO] [1797231973.191788013] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231972.890 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [INFO] [1797231975.328048562] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231975.027 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231976.134134533] [global_costmap.global_costmap]: Sensor origin at (4.97, -6.35) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231977.134221724] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[planner_server-9] [WARN] [1797231977.134392063] [global_costmap.global_costmap]: Sensor origin at (-0.02, 2.60) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[controller_server-8] [INFO] [1797231977.453406690] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797231977.152 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[planner_server-9] [WARN] [1797231979.134294274] [global_costmap.global_costmap]: Sensor origin at (136.12, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231980.134297074] [global_costmap.global_costmap]: Sensor origin at (136.12, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231981.134283423] [global_costmap.global_costmap]: Sensor origin at (136.12, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231982.134256331] [global_costmap.global_costmap]: Sensor origin at (136.12, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231983.134221717] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[planner_server-9] [WARN] [1797231983.134515322] [global_costmap.global_costmap]: Sensor origin at (136.13, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231984.134385376] [global_costmap.global_costmap]: Sensor origin at (136.13, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231985.134277477] [global_costmap.global_costmap]: Sensor origin at (136.13, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231986.134235370] [global_costmap.global_costmap]: Sensor origin at (136.13, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231987.134239309] [global_costmap.global_costmap]: Sensor origin at (136.13, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231988.134231503] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[planner_server-9] [WARN] [1797231988.134496627] [global_costmap.global_costmap]: Sensor origin at (136.13, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231989.134257615] [global_costmap.global_costmap]: Sensor origin at (136.13, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231990.134246221] [global_costmap.global_costmap]: Sensor origin at (136.13, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[planner_server-9] [WARN] [1797231991.134268234] [global_costmap.global_costmap]: Sensor origin at (136.13, -77.83) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[amcl-7] [INFO] [1797231991.221716339] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797231991.222326812] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797231991.222052 but the latest data is at time 1797231991.172476, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797231991.222488479] [amcl]: Setting pose (1797231991.222480): 0.706 -0.144 -1.513
+[amcl-7] [INFO] [1797231996.711955831] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797231996.712551072] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797231996.712299 but the latest data is at time 1797231996.681799, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797231996.712645794] [amcl]: Setting pose (1797231996.712638): 0.841 -0.222 -1.621
+[amcl-7] [INFO] [1797232003.161025258] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797232003.161684980] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797232003.161376 but the latest data is at time 1797232003.092529, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797232003.161786134] [amcl]: Setting pose (1797232003.161777): 0.473 -0.124 -1.574
+[amcl-7] [INFO] [1797232010.158671708] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797232010.159267334] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797232010.159008 but the latest data is at time 1797232010.091892, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797232010.159359271] [amcl]: Setting pose (1797232010.159353): 0.454 -0.163 -1.664
+[bt_navigator-10] [INFO] [1797232015.460023483] [bt_navigator]: Begin navigating from current location (0.45, -0.07) to (1.00, -5.64)
+[controller_server-8] [INFO] [1797232015.483361132] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797232016.584009624] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232017.584013517] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232018.584026496] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232019.684005309] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232020.684015246] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232021.684007389] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232022.684001483] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232023.784023427] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232024.784010958] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232025.784033080] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232026.884008203] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232027.884016146] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232028.884010584] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232029.883991772] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232030.984016650] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232031.984010092] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232032.983998797] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232034.084008438] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232035.084032853] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797232035.484420129] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797232035.484994474] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[bt_navigator-10] [WARN] [1797232035.510744320] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-10] [ERROR] [1797232035.511290505] [bt_navigator]: Goal failed
+[ekf_node-2] [INFO] [1797232088.303192915] [ekf_filter_node]: Received set_pose request with value
+[ekf_node-2] header:
+[ekf_node-2]   stamp:
+[ekf_node-2]     sec: 1797232088
+[ekf_node-2]     nanosec: 301330197
+[ekf_node-2]   frame_id: "odom"
+[ekf_node-2] pose:
+[ekf_node-2]   pose:
+[ekf_node-2]     position:
+[ekf_node-2]       x: 0.00000
+[ekf_node-2]       y: 0.00000
+[ekf_node-2]       z: 0.00000
+[ekf_node-2]     orientation:
+[ekf_node-2]       x: 0.00000
+[ekf_node-2]       y: 0.00000
+[ekf_node-2]       z: 0.00000
+[ekf_node-2]       w: 1.00000
+[ekf_node-2]   covariance:
+[ekf_node-2]   - 0.0100000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.0100000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.00000
+[ekf_node-2]   - 0.0100000
+[ekf_node-2] 
+[planner_server-9] [WARN] [1797232089.134195932] [nav2_costmap_2d]: Robot is out of bounds of the costmap
+[planner_server-9] [WARN] [1797232089.134326206] [global_costmap.global_costmap]: Sensor origin at (4.19, -112.11) is out of map bounds (-7.83, -14.05) to (3.05, 1.37). The costmap cannot raytrace for it.
+[amcl-7] [INFO] [1797232089.372325052] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797232089.372707650] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797232089.372536 but the latest data is at time 1797232089.342507, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797232089.372787939] [amcl]: Setting pose (1797232089.372782): 0.451 -0.068 -1.624
+[planner_server-9] [INFO] [1797232118.427350635] [global_costmap.global_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797232118.125 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[controller_server-8] [INFO] [1797232118.427350859] [local_costmap.local_costmap]: Message Filter dropping message: frame 'laser_link' at time 1797232118.125 for reason 'the timestamp on the message is earlier than all the data in the transform cache'
+[amcl-7] [INFO] [1797232145.139516515] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797232145.140132077] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797232145.139884 but the latest data is at time 1797232145.112703, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797232145.140246639] [amcl]: Setting pose (1797232145.140243): 0.474 -0.066 -1.574
+[amcl-7] [INFO] [1797232150.358405993] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797232150.359042611] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797232150.358741 but the latest data is at time 1797232150.312851, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797232150.359132532] [amcl]: Setting pose (1797232150.359123): 0.454 -0.008 -1.723
+[amcl-7] [INFO] [1797232156.181221985] [amcl]: initialPoseReceived
+[amcl-7] [WARN] [1797232156.181851339] [amcl]: Failed to transform initial pose in time (Lookup would require extrapolation into the future.  Requested time 1797232156.181547 but the latest data is at time 1797232156.122836, when looking up transform from frame [base_link] to frame [odom])
+[amcl-7] [INFO] [1797232156.181951916] [amcl]: Setting pose (1797232156.181946): 0.435 -0.046 -1.601
+[bt_navigator-10] [INFO] [1797232167.640743389] [bt_navigator]: Begin navigating from current location (0.46, -0.00) to (0.99, -1.62)
+[controller_server-8] [INFO] [1797232167.663592643] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797232168.764324427] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232169.764369800] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232170.764277986] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232171.864367582] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232172.864343320] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232173.864392372] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232174.864269036] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232175.964286053] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232176.964328639] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232177.964371064] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232179.064267630] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232180.064444489] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232181.064381216] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232182.064253429] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232183.164428398] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232184.164596487] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232185.164313688] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232186.264315245] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232187.264275106] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232188.264406425] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232189.264446222] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232190.364290527] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232191.364342900] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232192.364242662] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232193.464434971] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232194.464398029] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232195.464267197] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232196.464266927] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232197.564252864] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232198.564426004] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232199.564284003] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232200.664304178] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232201.664270146] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232202.664268946] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232203.664414116] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232204.764336337] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232205.764453826] [controller_server]: Passing new path to controller.
+[bt_navigator-10] [INFO] [1797232206.641791184] [bt_navigator]: Received goal preemption request
+[bt_navigator-10] [INFO] [1797232206.642462202] [bt_navigator]: Begin navigating from current location (0.93, -1.75) to (1.00, -4.56)
+[controller_server-8] [INFO] [1797232206.764276622] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232207.864372028] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232208.864279401] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232209.864298807] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232210.864273605] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232211.964265072] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232212.964408831] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232213.964457133] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232215.064292117] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232216.064468451] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232217.064283596] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232218.064255543] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232219.164270145] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232220.164315821] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232221.164355096] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232222.264263487] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232223.264271209] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232224.264389461] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232225.264259260] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232226.364313668] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232227.364285196] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232228.364282389] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232229.464381405] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232230.464483207] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232231.464453806] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232232.464336596] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232233.564468219] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232234.564414337] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232235.564494698] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232236.664281578] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232237.664335762] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232238.664295671] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232239.664270941] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232240.764382626] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232241.764276229] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232242.764815123] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232243.764300080] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232244.864353427] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232245.864573723] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232246.864282298] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232247.964315612] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232248.964257439] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232249.964362724] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232250.964395112] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232252.064270695] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232253.064328234] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232254.064278156] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232255.164292492] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232256.164304302] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232257.164446579] [controller_server]: Passing new path to controller.
+[controller_server-8] [ERROR] [1797232257.364689617] [controller_server]: Failed to make progress
+[controller_server-8] [WARN] [1797232257.365372795] [controller_server]: [follow_path] [ActionServer] Aborting handle.
+[bt_navigator-10] [WARN] [1797232257.391395570] [bt_navigator]: [navigate_to_pose] [ActionServer] Aborting handle.
+[bt_navigator-10] [ERROR] [1797232257.392135742] [bt_navigator]: Goal failed
+[bt_navigator-10] [INFO] [1797232338.961150321] [bt_navigator]: Begin navigating from current location (1.05, -4.68) to (0.69, -0.28)
+[controller_server-8] [INFO] [1797232338.983473742] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797232340.084114761] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232341.084108382] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232342.084094867] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232343.184107140] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232344.184094681] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232345.184090702] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232346.184104963] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232347.284129907] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232348.284103336] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232349.284106940] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232350.384111948] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232351.384087936] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232352.384105716] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232353.384111849] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232354.484081624] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232355.484089100] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232356.484076735] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232357.484083219] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232358.584094210] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232359.584078070] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232360.584069225] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232361.684094488] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232362.684078283] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232363.684089758] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232364.684074385] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232365.784104704] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232366.784101138] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232367.784093189] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232368.884083155] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232369.884118534] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232370.884107224] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232371.884107051] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232372.984089208] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232373.984093610] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232374.984086300] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232375.984113551] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232377.084086204] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232378.084091566] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232379.084075071] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232380.184122893] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232381.184105726] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232382.184083791] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232383.184079937] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232384.284093262] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232385.284097343] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232386.284104080] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232387.384081884] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232388.384104590] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232389.384097439] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232390.384055375] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232391.484070235] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232392.484085612] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232393.484069533] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232394.584084841] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232395.584091130] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232396.584101322] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232397.584070778] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232398.684078214] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232399.684079574] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232400.584233582] [controller_server]: Reached the goal!
+[bt_navigator-10] [INFO] [1797232400.612329637] [bt_navigator]: Goal succeeded
+[bt_navigator-10] [INFO] [1797232445.024681151] [bt_navigator]: Begin navigating from current location (0.65, -0.33) to (-1.89, -6.80)
+[controller_server-8] [INFO] [1797232445.048112589] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797232446.148770368] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232447.148750413] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232448.148732795] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232449.248754595] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232450.248764625] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232451.248734910] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232452.248728267] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232453.348730739] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232454.348756865] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232455.348736910] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232456.448754102] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232457.448763236] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232458.448763153] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232459.448730173] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232460.548761094] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232461.548747250] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232462.548758111] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232463.648756455] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232464.648754196] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232465.648750113] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232466.648742957] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232467.748745045] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232468.748742817] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232469.748743470] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232470.848729365] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232471.848739138] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232472.848754543] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232473.848725883] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232474.948753666] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232475.948732462] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232476.948725851] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232478.048744994] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232479.048756622] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232480.048761627] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232481.048728422] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232482.148755630] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232483.148749562] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232484.148745478] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232485.248751373] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232486.248760441] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232487.248752773] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232488.248734224] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232489.348729591] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232490.348757315] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232491.348759567] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232492.448764214] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232493.448754273] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232494.448766125] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232495.448747737] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232496.548755583] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232497.548729643] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232498.548721974] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232499.648760061] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232500.648767657] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232501.648765268] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232502.148882076] [controller_server]: Reached the goal!
+[bt_navigator-10] [INFO] [1797232502.175993539] [bt_navigator]: Goal succeeded
+[bt_navigator-10] [INFO] [1797232512.305842274] [bt_navigator]: Begin navigating from current location (-1.88, -6.82) to (0.45, -11.51)
+[controller_server-8] [INFO] [1797232512.327909755] [controller_server]: Received a goal, begin computing control effort.
+[controller_server-8] [INFO] [1797232513.428314503] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232514.428310098] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232515.428304829] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232516.528287874] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232517.528289549] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232518.528281848] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232519.528273123] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232520.628303881] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232521.628308916] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232522.628295999] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232523.728288549] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232524.728287407] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232525.728278746] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232526.728275269] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232527.828305291] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232528.828296949] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232529.828280288] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232530.928300038] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232531.928303952] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232532.928303739] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232533.928260197] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232535.028303275] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232536.028309142] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232537.028296448] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232538.128269765] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232539.128300752] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232540.128271578] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232541.128219139] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232542.228292650] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232543.228291508] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232544.228274878] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232545.328284259] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232546.328284686] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232547.328279800] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232548.328289762] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232549.428300200] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232550.428308914] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232551.428283868] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232552.528299233] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232553.528272523] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232554.528284597] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232555.528255487] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232556.628290212] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232557.628291086] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232558.628275896] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232559.728273725] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232560.728299559] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232561.728292209] [controller_server]: Passing new path to controller.
+[bt_navigator-10] [INFO] [1797232561.767592887] [bt_navigator]: Received goal preemption request
+[bt_navigator-10] [INFO] [1797232561.768196385] [bt_navigator]: Begin navigating from current location (0.46, -11.65) to (1.07, -0.76)
+[controller_server-8] [INFO] [1797232562.828312758] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232563.828305728] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232564.828301098] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232565.828287508] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232566.928323001] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232567.928304930] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232568.928294092] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232569.928275606] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232571.028285658] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232572.028283844] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232573.028309743] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232574.128306099] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232575.128302301] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232576.128305190] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232577.128226319] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232578.228288628] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232579.228289854] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232580.228274216] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232581.328281164] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232582.328285526] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232583.328278047] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232584.428286340] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232585.428300205] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232586.428292375] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232587.428294080] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232588.528283716] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232589.528311598] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232590.528301880] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232591.528268353] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232592.628301478] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232593.628304527] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232594.628305849] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232595.728287004] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232596.728295718] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232597.728285807] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232598.728269112] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232599.828299773] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232600.828321639] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232601.828292144] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232602.828286425] [controller_server]: Passing new path to controller.
+[controller_server-8] [INFO] [1797232603.028483089] [controller_server]: Reached the goal!
+[bt_navigator-10] [INFO] [1797232603.056954222] [bt_navigator]: Goal succeeded
+[bt_navigator-10] [INFO] [1797233335.069984906] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-10] [INFO] [1797233335.070207153] [bt_navigator]: Running Nav2 LifecycleNode rcl preshutdown (bt_navigator)
+[rplidar_composition-3] [INFO] [1797233335.070037164] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[bt_navigator-10] [INFO] [1797233335.070496027] [bt_navigator]: Deactivating
+[bt_navigator-10] [INFO] [1797233335.070590270] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[ekf_node-2] [INFO] [1797233335.070446681] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-8] [INFO] [1797233335.071113968] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[controller_server-8] [INFO] [1797233335.071275445] [controller_server]: Running Nav2 LifecycleNode rcl preshutdown (controller_server)
+[controller_server-8] [INFO] [1797233335.071486748] [controller_server]: Deactivating
+[controller_server-8] [INFO] [1797233335.071561823] [controller_server]: Deactivating controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1797233335.071658242] [local_costmap.local_costmap]: Deactivating
+[static_transform_publisher-5] [INFO] [1797233335.071281749] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-9] [INFO] [1797233335.071819559] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[planner_server-9] [INFO] [1797233335.071987181] [planner_server]: Running Nav2 LifecycleNode rcl preshutdown (planner_server)
+[planner_server-9] [INFO] [1797233335.072175347] [planner_server]: Deactivating
+[planner_server-9] [INFO] [1797233335.072292183] [global_costmap.global_costmap]: Deactivating
+[static_transform_publisher-4] [INFO] [1797233335.072468093] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-11] [INFO] [1797233335.069983818] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[lifecycle_manager-11] [INFO] [1797233335.076500036] [navigation_manager]: Running Nav2 LifecycleManager rcl preshutdown (navigation_manager)
+[lifecycle_manager-11] [INFO] [1797233335.076594439] [navigation_manager]: [34m[1mTerminating bond timer...[0m[0m
+[map_server-6] [INFO] [1797233335.077067127] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[map_server-6] [INFO] [1797233335.077283902] [map_server]: Running Nav2 LifecycleNode rcl preshutdown (map_server)
+[map_server-6] [INFO] [1797233335.077485189] [map_server]: Deactivating
+[map_server-6] [INFO] [1797233335.077527302] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[map_server-6] [INFO] [1797233335.088371281] [map_server]: Cleaning up
+[map_server-6] [INFO] [1797233335.088555191] [map_server]: Destroying bond (map_server) to lifecycle manager.
+[amcl-7] [INFO] [1797233335.079680494] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[amcl-7] [INFO] [1797233335.080012505] [amcl]: Running Nav2 LifecycleNode rcl preshutdown (amcl)
+[amcl-7] [INFO] [1797233335.080178815] [amcl]: Deactivating
+[amcl-7] [INFO] [1797233335.080238849] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[bt_navigator-10] [INFO] [1797233335.091337172] [bt_navigator]: Cleaning up
+[amcl-7] [INFO] [1797233335.101403749] [amcl]: Cleaning up
+[controller_server-8] [INFO] [1797233335.110242957] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[controller_server-8] [INFO] [1797233335.124426567] [controller_server]: Cleaning up
+[controller_server-8] [INFO] [1797233335.124564300] [controller_server]: Cleaning up controller: FollowPath of type regulated_pure_pursuit_controller::RegulatedPurePursuitController
+[controller_server-8] [INFO] [1797233335.124760338] [local_costmap.local_costmap]: Cleaning up
+[planner_server-9] [INFO] [1797233335.134378996] [planner_server]: Deactivating plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1797233335.134560122] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[amcl-7] [INFO] [1797233335.144841714] [amcl]: Destroying bond (amcl) to lifecycle manager.
+[map_server-6] [INFO] [1797233335.147262979] [map_server]: Destroying
+[planner_server-9] [INFO] [1797233335.147803957] [planner_server]: Cleaning up
+[amcl-7] [INFO] [1797233335.186830031] [amcl]: Destroying
+[lifecycle_manager-11] [INFO] [1797233335.240109637] [navigation_manager]: Destroying navigation_manager
+[planner_server-9] [INFO] [1797233335.243551288] [global_costmap.global_costmap]: Cleaning up
+[planner_server-9] [INFO] [1797233335.263735419] [planner_server]: Cleaning up plugin GridBased of type NavfnPlanner
+[planner_server-9] [INFO] [1797233335.265000613] [planner_server]: Destroying plugin GridBased of type NavfnPlanner
+[controller_server-8] [INFO] [1797233335.297870609] [controller_server]: Destroying bond (controller_server) to lifecycle manager.
+[bt_navigator-10] [INFO] [1797233335.300688719] [bt_navigator]: Completed Cleaning up
+[bt_navigator-10] [INFO] [1797233335.300885302] [bt_navigator]: Destroying bond (bt_navigator) to lifecycle manager.
+[INFO] [static_transform_publisher-4]: process has finished cleanly [pid 9531]
+[planner_server-9] [INFO] [1797233335.311379157] [planner_server]: Destroying bond (planner_server) to lifecycle manager.
+[controller_server-8] [INFO] [1797233335.312577629] [local_costmap.local_costmap]: Destroying
+[planner_server-9] [INFO] [1797233335.321348578] [global_costmap.global_costmap]: Destroying
+[bt_navigator-10] [INFO] [1797233335.321639916] [bt_navigator]: Destroying
+[controller_server-8] [INFO] [1797233335.347113984] [controller_server]: Destroying
+[INFO] [ekf_node-2]: process has finished cleanly [pid 9529]
+[INFO] [static_transform_publisher-5]: process has finished cleanly [pid 9532]
+[planner_server-9] [INFO] [1797233335.361122165] [planner_server]: Destroying
+[INFO] [map_server-6]: process has finished cleanly [pid 9533]
+[INFO] [lifecycle_manager-11]: process has finished cleanly [pid 9572]
+[INFO] [amcl-7]: process has finished cleanly [pid 9534]
+[INFO] [bt_navigator-10]: process has finished cleanly [pid 9545]
+[INFO] [planner_server-9]: process has finished cleanly [pid 9544]
+[INFO] [controller_server-8]: process has finished cleanly [pid 9535]
+[INFO] [rplidar_composition-3]: process has finished cleanly [pid 9530]

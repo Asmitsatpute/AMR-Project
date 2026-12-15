@@ -1,0 +1,18 @@
+pose x y yaw / cmd v w: 0.0 0.0 0.0 0.0 0.0
+PASS AMCL discovery at 0.0 0.0
+PASS scan warmup at 0.0 0.0
+PASS navigation server at 0.0 0.0
+pose x y yaw / cmd v w: 0.0 0.0 0.0 0.0 0.0
+PASS lifecycle activation at 0.0 0.0
+PASS rear goal response at 0.0 0.0
+pose x y yaw / cmd v w: -0.014 0.0 -0.0 -0.04 -0.0
+PASS backing up at -0.082 0.001
+pose x y yaw / cmd v w: -0.094 0.002 -0.056 -0.04 0.135
+pose x y yaw / cmd v w: -0.174 0.002 0.034 -0.04 -0.0
+pose x y yaw / cmd v w: -0.254 -0.003 0.027 -0.04 -0.135
+pose x y yaw / cmd v w: -0.333 0.004 -0.166 -0.04 -0.045
+pose x y yaw / cmd v w: -0.412 0.016 -0.112 -0.04 -0.045
+pose x y yaw / cmd v w: -0.492 0.015 0.061 -0.04 -0.135
+pose x y yaw / cmd v w: -0.572 0.008 0.097 -0.04 -0.0
+PASS rear goal finished at -0.596 0.006
+PASS reverse goal, minimum commanded vx: -0.04

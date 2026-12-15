@@ -1,0 +1,4 @@
+c3bb775902e557ffd2e95151628993cb19006a78b5e71c1dc5a22f167b39562e  /home/nvidia/AMR/results/setup/gamepad-verified-mapping.json
+0cd0747a7c6a9273d2a06dfa1d4655c1c6c911d809cf5056cb5379909a26f91d  /home/nvidia/AMR/results/setup/gamepad-full-current-summary.json
+876a8dc842aa6abdc7d32bf06029985925f6595de7b72c818f2e7b8998cd5bca  /home/nvidia/AMR/results/setup/gamepad-full-events-20261212-153838.jsonl
+1c79a449ee9cb16621f0377ee57c12d9430de02f13986f16a34871babb6e2e01  /home/nvidia/AMR/results/setup/gamepad-full-events-20261212-155547.jsonl

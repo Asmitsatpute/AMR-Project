@@ -1,0 +1,50 @@
+{
+  "passed": true,
+  "battery_disconnected_confirmed": true,
+  "handshakes": 3,
+  "stop_events": {
+    "1": "LB release",
+    "2": "LB release",
+    "3": "B STOP"
+  },
+  "firmware_operation_counts": {
+    "HELLO": 1,
+    "STOP": 11,
+    "ARM": 6,
+    "ZERO": 71
+  },
+  "no_wheel_angle_commands": true,
+  "all_recorded_targets_and_pwm_zero": true,
+  "recorded_states": [
+    4,
+    5
+  ],
+  "left_ticks_range": [
+    28,
+    28
+  ],
+  "right_ticks_range": [
+    14,
+    14
+  ],
+  "final_state": "DISARMED",
+  "final_fault": "NONE",
+  "final_session": 0,
+  "healthy": true,
+  "calibrated": true,
+  "controller_and_bridge_stopped": true,
+  "command_publishers_remaining": 0,
+  "agent_left_running": true,
+  "effective_ros_domain": 0,
+  "initial_harness_cleanup_passed": false,
+  "cleanup_issue": "nohup/background shell inherited SIGINT ignored; child shutdown handlers did not run. Both children terminated, known test-owned session released separately after fresh disarmed/zero/token/owner checks. Diagnostic launcher now restores default SIGINT for children.",
+  "evidence": {
+    "test_result": "/home/nvidia/AMR/results/setup/gamepad-zero-result-20261212-160916.json",
+    "events": "/home/nvidia/AMR/results/setup/gamepad-zero-events-20261212-160916.jsonl",
+    "owned_session_release": "/home/nvidia/AMR/results/setup/gamepad-zero-session-cleanup.json",
+    "signal_proof": "/home/nvidia/AMR/results/setup/gamepad-zero-signal-proof.log"
+  },
+  "radio_loss_qualified": false,
+  "powered_motion_tested": false,
+  "next_gate": "Keep battery disconnected. Powered testing requires separate explicit approval and a physically secured wheels-raised setup with independent motor-power disconnect. No floor operation authorized."
+}

@@ -1,0 +1,8 @@
+/home/nvidia/.arduino15/packages/arduino/tools/arm-none-eabi-gcc/7-2017q4/bin/arm-none-eabi-ar: unable to rename '/home/nvidia/.cache/arduino/sketches/BE22C6E80300EF485EB280FF5E1CA397/core/core.a'; reason: No such file or directory
+
+[92mUsed library[0m [92mVersion[0m [90mPath[0m
+[93mAmrWire32[0m    1.0.0   [90m/home/nvidia/amr_jazzy_ws/libraries/AmrWire32[0m
+
+[92mUsed platform[0m       [92mVersion[0m [90mPath[0m
+[93marduino:renesas_uno[0m 1.6.0   [90m/home/nvidia/.arduino15/packages/arduino/hardware/renesas_uno/1.6.0[0m
+Error during build: exit status 1

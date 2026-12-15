@@ -1,0 +1,228 @@
+{
+  "operator_report": "left-only check done",
+  "capture": {
+    "read_only": true,
+    "running": true,
+    "elapsed_s": 40.42,
+    "samples": 756,
+    "first": {
+      "time_ms": 11237050.0,
+      "token": 3509385723,
+      "session": 0,
+      "sequence": 0,
+      "state": 7.0,
+      "mode": 0.0,
+      "fault": 7.0,
+      "left_ticks": 2,
+      "right_ticks": 74,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": 146.3503,
+      "rate_rad_s": -0.00072,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    },
+    "latest": {
+      "time_ms": 11277376.0,
+      "token": 3509385723,
+      "session": 0,
+      "sequence": 0,
+      "state": 7.0,
+      "mode": 0.0,
+      "fault": 7.0,
+      "left_ticks": 36,
+      "right_ticks": 75,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": 146.8273,
+      "rate_rad_s": -0.00032,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    },
+    "minimum": {
+      "left_ticks": 2,
+      "right_ticks": 74
+    },
+    "maximum": {
+      "left_ticks": 36,
+      "right_ticks": 75
+    },
+    "changes": [
+      {
+        "elapsed_s": 0.044,
+        "left_ticks": 2,
+        "right_ticks": 74
+      },
+      {
+        "elapsed_s": 25.019,
+        "left_ticks": 3,
+        "right_ticks": 74
+      },
+      {
+        "elapsed_s": 25.405,
+        "left_ticks": 3,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 25.609,
+        "left_ticks": 4,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 25.722,
+        "left_ticks": 5,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 25.773,
+        "left_ticks": 6,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 25.877,
+        "left_ticks": 7,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 25.979,
+        "left_ticks": 8,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 26.032,
+        "left_ticks": 9,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 26.081,
+        "left_ticks": 10,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 26.159,
+        "left_ticks": 11,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 26.261,
+        "left_ticks": 12,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 26.313,
+        "left_ticks": 13,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 26.363,
+        "left_ticks": 14,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 26.418,
+        "left_ticks": 15,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 26.622,
+        "left_ticks": 16,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 26.681,
+        "left_ticks": 17,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 26.731,
+        "left_ticks": 19,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 26.935,
+        "left_ticks": 20,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 27.035,
+        "left_ticks": 21,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 27.249,
+        "left_ticks": 22,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 27.51,
+        "left_ticks": 23,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 27.69,
+        "left_ticks": 24,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 27.792,
+        "left_ticks": 25,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 28.051,
+        "left_ticks": 26,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 28.154,
+        "left_ticks": 28,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 28.216,
+        "left_ticks": 29,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 28.268,
+        "left_ticks": 30,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 28.32,
+        "left_ticks": 31,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 28.375,
+        "left_ticks": 32,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 28.423,
+        "left_ticks": 33,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 28.477,
+        "left_ticks": 35,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 28.526,
+        "left_ticks": 36,
+        "right_ticks": 75
+      }
+    ],
+    "error": null,
+    "events_file": "/home/nvidia/AMR/results/setup/encoder-passive-events-20261212-173424.jsonl"
+  }
+}

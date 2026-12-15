@@ -1,0 +1,3 @@
+[INFO] [1797078149.166939663] [amr_teleop_bridge]: WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup
+[INFO] [1797078149.883144877] [amr_teleop_bridge]: IDLE: session owned; no arming or motor command sent
+Teleop log: /home/nvidia/AMR/results/setup/sticky-operator-bridge-20261212-122227.json

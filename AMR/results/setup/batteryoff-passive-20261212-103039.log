@@ -1,0 +1,3 @@
+FAILED: Expected fresh acknowledgement not received
+Log: /home/nvidia/AMR/results/setup/batteryoff-passive-20261212-103039.json
+[ros2run]: Process exited with failure 1

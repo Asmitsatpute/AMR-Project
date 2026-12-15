@@ -1,0 +1,37 @@
+PASS: default disabled, arm/zero/session/replay, bounded actions, no reversal, first fault, disconnect, heartbeat, timer wrap, PID limits, strict protocol
+PASS: control/calibration/stops, first-fault snapshot preserved/reset, configured1.5g mount predicate over1331 vectors plus threshold boundaries
+PASS: MPU scale/sign, identity/address detection, nonblocking init, sample rate, missing/short reads, armed reprobe suppression, wrap
+PASS: exact byte stream/chunk endings, IRQ-independent completion, ready/completion deadlines, frozen-clock poll bound, disabled UART, timer wrap, frame budget, null bounds
+PASS: full sketch startup/calibration, session/arming, GPIO both turn signs, replay watchdog, zero stop, I2C fault, telemetry, disarmed teardown
+PASS: full diagnostic build forces all outputsLOW across modes; one-shot UART fault latches without rearming
+.........
+----------------------------------------------------------------------
+Ran 9 tests in 0.009s
+
+OK
+Starting >>> amr_base_ros
+Finished <<< amr_base_ros [5.34s]
+
+Summary: 1 package finished [6.06s]
+Starting >>> amr_base_ros
+============================= test session starts ==============================
+platform linux -- Python 3.12.3, pytest-7.4.4, pluggy-1.4.0
+cachedir: /home/nvidia/AMR/ros2_ws/build/amr_base_ros/.pytest_cache
+rootdir: /home/nvidia/AMR/ros2_ws/src/amr_base_ros
+plugins: ament-xmllint-0.17.5, ament-copyright-0.17.5, ament-flake8-0.17.5, ament-pep257-0.17.5, launch-testing-3.4.13, launch-testing-ros-0.26.13, ament-lint-0.17.5, cov-4.1.0, colcon-core-0.21.3
+collected 6 items
+
+test/test_entrypoints.py ......                                          [100%]
+
+-- generated xml file: /home/nvidia/AMR/ros2_ws/build/amr_base_ros/pytest.xml --
+============================== 6 passed in 0.09s ===============================
+Finished <<< amr_base_ros [2.33s]
+
+Summary: 1 package finished [3.08s]
+Summary: 6 tests, 0 errors, 0 failures, 0 skipped
+amr_base_ros base_check
+amr_base_ros imu_stationary_check
+amr_base_ros teleop_bridge
+amr_base_ros teleop_keyboard
+amr_base_ros watch_data
+Installed tools match canonical source: PASS

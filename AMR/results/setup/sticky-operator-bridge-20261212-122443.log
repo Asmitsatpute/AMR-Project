@@ -1,0 +1,48 @@
+[INFO] [1797078285.039335329] [amr_teleop_bridge]: WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup
+[INFO] [1797078285.506063490] [amr_teleop_bridge]: IDLE: session owned; no arming or motor command sent
+[INFO] [1797078290.702971109] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078290.705563017] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797078294.661092339] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078294.811605818] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797078295.005677399] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797078301.492409503] [amr_teleop_bridge]: DISARMED: Zero Twist: stopped/disarmed; explicit arm required for another segment
+[INFO] [1797078301.496065279] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078301.498064083] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797078308.567276088] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078308.717556730] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797078308.905992517] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797078311.764528140] [amr_teleop_bridge]: DISARMED: Zero Twist: stopped/disarmed; explicit arm required for another segment
+[INFO] [1797078311.768480563] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078311.770602635] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797078330.949496590] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078331.100286752] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797078331.256068629] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797078334.124571688] [amr_teleop_bridge]: DISARMED: Zero Twist: stopped/disarmed; explicit arm required for another segment
+[INFO] [1797078334.128221128] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078334.130295071] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797078334.400841749] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078334.403030255] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797078336.937729941] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078337.087054849] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797078337.356075408] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797078340.283151150] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078340.433494741] [amr_teleop_bridge]: ARMING: remain at zero through ARM0/ARM1/ZERO acknowledgements
+[INFO] [1797078340.706288424] [amr_teleop_bridge]: ARMED_IDLE: send a NEW nonzero Twist;5s to start; zero after movement disarms
+[INFO] [1797078344.218404157] [amr_teleop_bridge]: DISARMED: Zero Twist: stopped/disarmed; explicit arm required for another segment
+[INFO] [1797078344.222434951] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078344.224623584] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797078354.413999674] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078354.563011904] [amr_teleop_bridge]: ARM REJECTED: stationary disarmed firmware required
+[INFO] [1797078359.577374888] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078359.725543896] [amr_teleop_bridge]: ARM REJECTED: inspect fault/calibrate battery-off; bridge never clears/calibrates automatically
+[INFO] [1797078363.125024519] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078363.127624524] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797078363.331585204] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078363.334008947] [amr_teleop_bridge]: DISARMED: Explicit stop request
+[INFO] [1797078365.788794291] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078365.938679056] [amr_teleop_bridge]: ARM REJECTED: inspect fault/calibrate battery-off; bridge never clears/calibrates automatically
+[INFO] [1797078367.581975972] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078367.731754303] [amr_teleop_bridge]: ARM REJECTED: inspect fault/calibrate battery-off; bridge never clears/calibrates automatically
+[INFO] [1797078373.168818274] [amr_teleop_bridge]: DISARMED: Explicit arm=false
+[INFO] [1797078373.171053949] [amr_teleop_bridge]: DISARMED: Explicit stop request
+Teleop log: /home/nvidia/AMR/results/setup/sticky-operator-bridge-20261212-122443.json

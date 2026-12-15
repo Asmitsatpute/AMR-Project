@@ -1,0 +1,7 @@
+{
+  "capture": "/home/nvidia/AMR/results/setup/gamepad-radio-loss-events-20261212-170812.jsonl",
+  "LB_forward_intervals_s": [],
+  "still_held_since": null,
+  "longest_held_input_silence_s": 0.0,
+  "shutdown_verified": false
+}

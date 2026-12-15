@@ -1,0 +1,88 @@
+Performing 1200-bps touch reset on serial port /dev/ttyACM0
+"/home/nvidia/.arduino15/packages/arduino/tools/bossac/1.9.1-arduino5/bossac" -d --port=ttyACM0 -U -e -w "/home/nvidia/AMR/arduino/build/AmrRosBase-pwm-plus5/AmrRosBase.ino.bin" -R
+Set binary mode
+version()=Arduino Bootloader (SAM-BA extended) 2.0 [Arduino:IKXYZ]
+Connected at 921600 baud
+identifyChip()=nRF52840-QIAA
+write(addr=0,size=0x34)
+writeWord(addr=0x30,value=0x400)
+writeWord(addr=0x20,value=0)
+Erase flash
+chipErase(addr=0)
+
+Done in 0.001 seconds
+Write 142408 bytes to flash (35 pages)
+[                              ] 0% (0/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0, size=0x1000)
+write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x1000, size=0x1000)
+[=                             ] 5% (2/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x2000, size=0x1000)
+[==                            ] 8% (3/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x3000, size=0x1000)
+[===                           ] 11% (4/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x4000, size=0x1000)
+[====                          ] 14% (5/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x5000, size=0x1000)
+[=====                         ] 17% (6/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x6000, size=0x1000)
+[======                        ] 20% (7/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x7000, size=0x1000)
+[======                        ] 22% (8/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x8000, size=0x1000)
+[=======                       ] 25% (9/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x9000, size=0x1000)
+[========                      ] 28% (10/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0xa000, size=0x1000)
+[=========                     ] 31% (11/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0xb000, size=0x1000)
+[==========                    ] 34% (12/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0xc000, size=0x1000)
+[===========                   ] 37% (13/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0xd000, size=0x1000)
+[============                  ] 40% (14/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0xe000, size=0x1000)
+[============                  ] 42% (15/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0xf000, size=0x1000)
+[=============                 ] 45% (16/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x10000, size=0x1000)
+[==============                ] 48% (17/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x11000, size=0x1000)
+[===============               ] 51% (18/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x12000, size=0x1000)
+[================              ] 54% (19/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x13000, size=0x1000)
+[=================             ] 57% (20/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x14000, size=0x1000)
+[==================            ] 60% (21/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x15000, size=0x1000)
+[==================            ] 62% (22/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x16000, size=0x1000)
+[===================           ] 65% (23/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x17000, size=0x1000)
+[====================          ] 68% (24/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x18000, size=0x1000)
+[=====================         ] 71% (25/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x19000, size=0x1000)
+[======================        ] 74% (26/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x1a000, size=0x1000)
+[=======================       ] 77% (27/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x1b000, size=0x1000)
+[========================      ] 80% (28/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x1c000, size=0x1000)
+[========================      ] 82% (29/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x1d000, size=0x1000)
+[=========================     ] 85% (30/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x1e000, size=0x1000)
+[==========================    ] 88% (31/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x1f000, size=0x1000)
+[===========================   ] 91% (32/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x20000, size=0x1000)
+[============================  ] 94% (33/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x21000, size=0x1000)
+[============================= ] 97% (34/35 pages)write(addr=0x34,size=0x1000)
+writeBuffer(scr_addr=0x34, dst_addr=0x22000, size=0x1000)
+[==============================] 100% (35/35 pages)
+Done in 8.575 seconds
+reset()
+New upload port: /dev/ttyACM0 (serial)

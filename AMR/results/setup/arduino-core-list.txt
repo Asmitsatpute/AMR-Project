@@ -1,0 +1,3 @@
+ID                  Installed Latest Name
+arduino:renesas_uno 1.6.0     1.6.0  Arduino UNO R4 Boards
+

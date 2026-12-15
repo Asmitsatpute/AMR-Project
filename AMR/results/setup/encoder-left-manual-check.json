@@ -1,0 +1,289 @@
+{
+  "operator_report": "left wheel forward/back manual rotation completed; motor battery disconnected",
+  "capture": {
+    "read_only": true,
+    "running": true,
+    "elapsed_s": 45.68,
+    "samples": 855,
+    "first": {
+      "time_ms": 10578558.0,
+      "token": 3509385723,
+      "session": 0,
+      "sequence": 0,
+      "state": 7.0,
+      "mode": 0.0,
+      "fault": 7.0,
+      "left_ticks": 39,
+      "right_ticks": 110,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": 133.4096,
+      "rate_rad_s": 8e-05,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    },
+    "latest": {
+      "time_ms": 10624152.0,
+      "token": 3509385723,
+      "session": 0,
+      "sequence": 0,
+      "state": 7.0,
+      "mode": 0.0,
+      "fault": 7.0,
+      "left_ticks": 2,
+      "right_ticks": 74,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": 134.8293,
+      "rate_rad_s": 0.00034,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    },
+    "minimum": {
+      "left_ticks": 2,
+      "right_ticks": 74
+    },
+    "maximum": {
+      "left_ticks": 62,
+      "right_ticks": 132
+    },
+    "changes": [
+      {
+        "elapsed_s": 0.041,
+        "left_ticks": 39,
+        "right_ticks": 110
+      },
+      {
+        "elapsed_s": 12.998,
+        "left_ticks": 40,
+        "right_ticks": 110
+      },
+      {
+        "elapsed_s": 13.204,
+        "left_ticks": 40,
+        "right_ticks": 111
+      },
+      {
+        "elapsed_s": 13.308,
+        "left_ticks": 41,
+        "right_ticks": 111
+      },
+      {
+        "elapsed_s": 13.359,
+        "left_ticks": 42,
+        "right_ticks": 113
+      },
+      {
+        "elapsed_s": 13.412,
+        "left_ticks": 44,
+        "right_ticks": 114
+      },
+      {
+        "elapsed_s": 13.473,
+        "left_ticks": 46,
+        "right_ticks": 116
+      },
+      {
+        "elapsed_s": 13.521,
+        "left_ticks": 48,
+        "right_ticks": 118
+      },
+      {
+        "elapsed_s": 13.575,
+        "left_ticks": 50,
+        "right_ticks": 120
+      },
+      {
+        "elapsed_s": 13.624,
+        "left_ticks": 52,
+        "right_ticks": 122
+      },
+      {
+        "elapsed_s": 13.678,
+        "left_ticks": 54,
+        "right_ticks": 124
+      },
+      {
+        "elapsed_s": 13.727,
+        "left_ticks": 57,
+        "right_ticks": 126
+      },
+      {
+        "elapsed_s": 13.78,
+        "left_ticks": 59,
+        "right_ticks": 129
+      },
+      {
+        "elapsed_s": 13.83,
+        "left_ticks": 61,
+        "right_ticks": 130
+      },
+      {
+        "elapsed_s": 13.883,
+        "left_ticks": 62,
+        "right_ticks": 132
+      },
+      {
+        "elapsed_s": 14.116,
+        "left_ticks": 61,
+        "right_ticks": 132
+      },
+      {
+        "elapsed_s": 14.164,
+        "left_ticks": 61,
+        "right_ticks": 131
+      },
+      {
+        "elapsed_s": 14.218,
+        "left_ticks": 60,
+        "right_ticks": 131
+      },
+      {
+        "elapsed_s": 14.267,
+        "left_ticks": 59,
+        "right_ticks": 129
+      },
+      {
+        "elapsed_s": 14.321,
+        "left_ticks": 58,
+        "right_ticks": 128
+      },
+      {
+        "elapsed_s": 14.369,
+        "left_ticks": 56,
+        "right_ticks": 126
+      },
+      {
+        "elapsed_s": 14.424,
+        "left_ticks": 54,
+        "right_ticks": 125
+      },
+      {
+        "elapsed_s": 14.486,
+        "left_ticks": 51,
+        "right_ticks": 122
+      },
+      {
+        "elapsed_s": 14.539,
+        "left_ticks": 49,
+        "right_ticks": 120
+      },
+      {
+        "elapsed_s": 14.59,
+        "left_ticks": 46,
+        "right_ticks": 117
+      },
+      {
+        "elapsed_s": 14.644,
+        "left_ticks": 44,
+        "right_ticks": 115
+      },
+      {
+        "elapsed_s": 14.696,
+        "left_ticks": 41,
+        "right_ticks": 112
+      },
+      {
+        "elapsed_s": 14.749,
+        "left_ticks": 39,
+        "right_ticks": 110
+      },
+      {
+        "elapsed_s": 14.797,
+        "left_ticks": 36,
+        "right_ticks": 107
+      },
+      {
+        "elapsed_s": 14.851,
+        "left_ticks": 33,
+        "right_ticks": 105
+      },
+      {
+        "elapsed_s": 14.9,
+        "left_ticks": 30,
+        "right_ticks": 102
+      },
+      {
+        "elapsed_s": 14.973,
+        "left_ticks": 26,
+        "right_ticks": 98
+      },
+      {
+        "elapsed_s": 15.021,
+        "left_ticks": 23,
+        "right_ticks": 95
+      },
+      {
+        "elapsed_s": 15.074,
+        "left_ticks": 20,
+        "right_ticks": 92
+      },
+      {
+        "elapsed_s": 15.122,
+        "left_ticks": 17,
+        "right_ticks": 89
+      },
+      {
+        "elapsed_s": 15.175,
+        "left_ticks": 15,
+        "right_ticks": 86
+      },
+      {
+        "elapsed_s": 15.225,
+        "left_ticks": 12,
+        "right_ticks": 84
+      },
+      {
+        "elapsed_s": 15.278,
+        "left_ticks": 10,
+        "right_ticks": 82
+      },
+      {
+        "elapsed_s": 15.326,
+        "left_ticks": 8,
+        "right_ticks": 80
+      },
+      {
+        "elapsed_s": 15.379,
+        "left_ticks": 6,
+        "right_ticks": 78
+      },
+      {
+        "elapsed_s": 15.429,
+        "left_ticks": 5,
+        "right_ticks": 76
+      },
+      {
+        "elapsed_s": 15.49,
+        "left_ticks": 4,
+        "right_ticks": 76
+      },
+      {
+        "elapsed_s": 15.545,
+        "left_ticks": 4,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 15.852,
+        "left_ticks": 3,
+        "right_ticks": 75
+      },
+      {
+        "elapsed_s": 16.017,
+        "left_ticks": 2,
+        "right_ticks": 74
+      }
+    ],
+    "error": null,
+    "events_file": "/home/nvidia/AMR/results/setup/encoder-passive-events-20261212-172325.jsonl"
+  },
+  "interpretation": "Manual encoder check only; powered intermittent stall/feedback issue remains under investigation."
+}

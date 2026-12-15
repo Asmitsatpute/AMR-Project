@@ -1,0 +1,24 @@
+{
+  "sticky_entrypoint": "ros2 run amr_base_ros teleop_keyboard_sticky",
+  "hold_mode_preserved": true,
+  "sticky_key_release_continues": true,
+  "initial_arm_required": true,
+  "focus_loss_stop": true,
+  "stop_keys": [
+    "K",
+    "Space",
+    "Escape"
+  ],
+  "explicit_rearm_after_stop": true,
+  "direction_change_stops": true,
+  "automatic_fault_clear": false,
+  "reverse_enabled": false,
+  "GUI_offline_tests_passed": true,
+  "native_suites_passed": 6,
+  "python_tests_passed": 9,
+  "ROS_package_build_test_passed": true,
+  "firmware_uploaded": false,
+  "powered_motion_started": false,
+  "current_hardware_blocker": "ENCODER_MISSING retained; bridge stopped",
+  "documentation": "STICKY_KEYBOARD.md"
+}

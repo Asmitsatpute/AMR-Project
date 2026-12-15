@@ -1,0 +1,37 @@
+{
+  "single_powered_test_completed": true,
+  "operator_approved": true,
+  "battery_connected_confirmed_for_attempt": true,
+  "max_requested_linear_m_s": 0.05,
+  "command_window_s": 0.5,
+  "host_stop_after_first_forward_ms": 500.06461199882324,
+  "observed_WHEELS_to_STOP_ms": 358.10104700067313,
+  "WHEELS_count": 3,
+  "max_observed_pwm": {
+    "left": 20.0,
+    "right": 20.0
+  },
+  "encoder_delta": {
+    "left_ticks": 2,
+    "right_ticks": 1
+  },
+  "max_feedback_receive_gap_ms": 82.32236200092302,
+  "command_and_stop_path_passed": true,
+  "final_state": "DISARMED",
+  "final_fault": "NONE",
+  "final_session": 0,
+  "final_targets_pwm_zero": true,
+  "test_children_stopped": true,
+  "visual_wheel_direction_stop_confirmation_pending": false,
+  "physical_stopping_time_qualified": false,
+  "continuous_controller_driving_qualified": false,
+  "radio_loss_qualified": false,
+  "historical_powered_stall_root_cause_proven": false,
+  "battery_last_report": "disconnected",
+  "no_automatic_repeat": true,
+  "result_file": "/home/nvidia/AMR/results/setup/powered-halfsecond-result-20261212-165545.json",
+  "events_file": "/home/nvidia/AMR/results/setup/powered-halfsecond-events-20261212-165545.jsonl",
+  "next_gate": "Fresh battery-disconnected confirmation plus operator visual wheel-direction/stop report. Separate authorization required for additional powered controller checks; no floor/continuous driving authorized.",
+  "operator_visually_confirmed_both_wheels_forward_and_stopped": true,
+  "battery_disconnected_confirmed_after_test": true
+}

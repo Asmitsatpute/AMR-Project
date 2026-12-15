@@ -1,0 +1,6 @@
+6aa0019ea640a6a1f15c804e32987f6233506a8e0162afd12b8082e4ebf692fb  /home/nvidia/AMR/results/setup/gamepad-zero-validation-latest.json
+c0931b1aa1b161284d1825bd404e8b5d7297a4e084ff75ba026091936a1e98c6  /home/nvidia/AMR/results/setup/gamepad-zero-result-20261212-160916.json
+46f977a658ea425859d60ec78346ad305ebdaa2e9b52f142d74f7326514b2276  /home/nvidia/AMR/results/setup/gamepad-zero-events-20261212-160916.jsonl
+8916dfdbb2a25d78ce39ec39a7aaec08f7010364c2fd3d36649f0cf53f2770fd  /home/nvidia/AMR/results/setup/gamepad-zero-session-cleanup.json
+e1453a5b269c51df1b8111721d9369764ee7cfaeec96dd91314158096fc10b56  /home/nvidia/AMR/results/setup/gamepad-zero-signal-proof.log
+65cbb578eb14fba8b7f47a48a7ab62abf19ef6170591828b07823fb569f74de9  /home/nvidia/AMR/results/setup/gamepad_zero_check.py

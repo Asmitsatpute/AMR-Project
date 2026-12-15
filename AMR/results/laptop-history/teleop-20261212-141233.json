@@ -1,0 +1,206 @@
+[
+  {
+    "host_monotonic": 12406.432674064,
+    "event": "WAITING: explicit ARM false/true and fresh zero Twist required; no motion on startup"
+  },
+  {
+    "host_monotonic": 12406.510142107,
+    "feedback": {
+      "time_ms": 507719.0,
+      "token": 2189914483,
+      "session": 0,
+      "sequence": 0,
+      "state": 4.0,
+      "mode": 0.0,
+      "fault": 0.0,
+      "left_ticks": 0,
+      "right_ticks": 0,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -2.2909,
+      "rate_rad_s": 0.00145,
+      "heading_fresh": 1.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 12406.826360655,
+    "command": "V1 2189914483 650733382 0 HELLO"
+  },
+  {
+    "host_monotonic": 12406.926718291,
+    "event": "IDLE: session owned; no arming or motor command sent"
+  },
+  {
+    "host_monotonic": 12462.746727316,
+    "feedback": {
+      "time_ms": 563899.0,
+      "token": 2189914483,
+      "session": 650733382,
+      "sequence": 0,
+      "state": 7.0,
+      "mode": 0.0,
+      "fault": 17.0,
+      "left_ticks": 1,
+      "right_ticks": 1,
+      "left_rad_s": 0.0,
+      "right_rad_s": 0.0,
+      "left_target": 0.0,
+      "right_target": 0.0,
+      "left_pwm": 0.0,
+      "right_pwm": 0.0,
+      "yaw_deg": -2.226,
+      "rate_rad_s": -0.00202,
+      "heading_fresh": 0.0,
+      "command_age_ms": 0.0
+    }
+  },
+  {
+    "host_monotonic": 12533.158639912,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12533.158917869,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 12533.30959965,
+    "event": "ARM REJECTED: inspect fault/calibrate battery-off; bridge never clears/calibrates automatically"
+  },
+  {
+    "host_monotonic": 12538.279906458,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12538.28014812,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 12538.280197302,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12538.280347495,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 12546.330195953,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12546.330491267,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 12546.330562431,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12546.330713745,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 12554.289146816,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12554.289379146,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 12554.44015641,
+    "event": "ARM REJECTED: inspect fault/calibrate battery-off; bridge never clears/calibrates automatically"
+  },
+  {
+    "host_monotonic": 12556.568844425,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12556.569104987,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 12556.569172167,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12556.569324468,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 12559.237650883,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12559.237936942,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 12559.388920636,
+    "event": "ARM REJECTED: inspect fault/calibrate battery-off; bridge never clears/calibrates automatically"
+  },
+  {
+    "host_monotonic": 12563.320477394,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12563.320748826,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 12563.320810671,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12563.320960112,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 12606.637114003,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12606.637398382,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 12606.637468615,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12606.637621014,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 12607.692547283,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12607.692816272,
+    "event": "DISARMED: Explicit arm=false"
+  },
+  {
+    "host_monotonic": 12607.692879651,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12607.693045536,
+    "event": "DISARMED: Explicit stop request"
+  },
+  {
+    "host_monotonic": 12643.044389039,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12643.226682047,
+    "command": "STOP"
+  },
+  {
+    "host_monotonic": 12643.395274522,
+    "command": "V1 2189914483 650733382 1 RELEASE"
+  }
+]

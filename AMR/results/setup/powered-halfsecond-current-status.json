@@ -1,0 +1,188 @@
+{
+  "elapsed_s": 10.97,
+  "phase": "STOPPING",
+  "started": 8952.023221764,
+  "deadline": 8952.523221764,
+  "reason": "500 ms command window complete",
+  "failures": [],
+  "policy_failure": "",
+  "forwarded_requests": [
+    {
+      "monotonic": 8952.023221764,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.043504939,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.063225698,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.083182719,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.103251136,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.123180797,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.14346762,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.16331363,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.183155257,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.203282235,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.22315295,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.243243991,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.263273911,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.283210356,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.30317877,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.323129647,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.34312747,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.363159598,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.383153997,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.403375281,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.423154954,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.443382063,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.463126407,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.483134022,
+      "linear_x": 0.05
+    },
+    {
+      "monotonic": 8952.503295465,
+      "linear_x": 0.05
+    }
+  ],
+  "stop_requested_at": 8952.523286376,
+  "mapper": {
+    "mode": "explicit-operator-single-pulse",
+    "state": "FORWARD",
+    "reason": "",
+    "device_failed": false,
+    "linear_request": 0.05
+  },
+  "bridge": "DISARMED: Explicit stop request",
+  "feedback": {
+    "time_ms": 8930715.0,
+    "token": 3509385720,
+    "session": 0,
+    "sequence": 0,
+    "state": 4.0,
+    "mode": 0.0,
+    "fault": 0.0,
+    "left_ticks": 30,
+    "right_ticks": 15,
+    "left_rad_s": 0.0,
+    "right_rad_s": 0.0,
+    "left_target": 0.0,
+    "right_target": 0.0,
+    "left_pwm": 0.0,
+    "right_pwm": 0.0,
+    "yaw_deg": 56.3183,
+    "rate_rad_s": 0.00021,
+    "heading_fresh": 1.0,
+    "command_age_ms": 0.0
+  },
+  "status": {
+    "time_ms": 8930483.0,
+    "token": 3509385720,
+    "state": 4.0,
+    "fault": 0.0,
+    "calibrated": 1.0,
+    "healthy": 1.0,
+    "session": 0,
+    "rejected": 0.0,
+    "max_service_ms": 32.0,
+    "max_sample_ms": 40.0,
+    "reset_bits": 0.0,
+    "first_fault": 17.0,
+    "detail": 3.0,
+    "previous_state": 2.0,
+    "fault_ms": 3317574.0,
+    "fault_session": 0.0,
+    "fault_sequence": 0.0,
+    "watchdog_ms": 2796.0,
+    "fault_left_target": 0.0,
+    "fault_right_target": 0.0,
+    "fault_left_ticks": -1.0,
+    "fault_right_ticks": -17.0,
+    "fault_left_speed": 0.0,
+    "fault_right_speed": 0.0,
+    "fault_left_pwm": 0.0,
+    "fault_right_pwm": 0.0,
+    "command_age_ms": 0.0,
+    "sensor_age_ms": 1.0,
+    "sample_interval_ms": 20.0,
+    "ax": -0.50757,
+    "ay": -10.68652,
+    "az": 9.34098,
+    "gx": 0.01825,
+    "gy": 0.07181,
+    "gz": 0.07128
+  },
+  "events_file": "/home/nvidia/AMR/results/setup/powered-halfsecond-events-20261212-165545.jsonl",
+  "result_file": "/home/nvidia/AMR/results/setup/powered-halfsecond-result-20261212-165545.json",
+  "children_stopped": true,
+  "passed_command_and_stop_check": true,
+  "pwm_nonzero_observed": true,
+  "encoder_delta": {
+    "left_ticks": 2,
+    "right_ticks": 1
+  },
+  "physical_stopping_time_qualified": false
+}
